@@ -3,3 +3,5 @@ episodes/*/clips/
 !assets/**/*.mp4
 __pycache__/
 out/
+episodes/*/vo/*.wav
+episodes/*/shots/
