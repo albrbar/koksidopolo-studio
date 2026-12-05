@@ -5,9 +5,13 @@ Usage:
     python pipeline/episode.py episodes/ep01/manifest.json
 
 Each shot is a video clip (from Canva, Wan, etc.) or a still image (animated
-with a slow push-in). The script adds the opening/closing cards, cross-fades,
-per-shot sound effects, an ambience bed and the copyright line, then writes
-an H.264/AAC MP4 ready for TikTok / Reels / Shorts.
+with a slow push-in). The script adds the opening/closing cards, optional
+cross-fades, per-shot sound effects, an optional ambience bed, an optional
+voiceover track (timed lines), and the copyright line, then writes an
+H.264/AAC MP4 ready for TikTok / Reels / Shorts.
+
+Manifest keys used here: title, output, crossfade (0 = hard cuts), transition,
+open_card, shots[], voiceover[] ({file, at, vol}), ambience[], end_card.
 
 All rights reserved (c) Qumt Foundation - Dr. Rajab Al-Barbar
 """
@@ -15,9 +19,9 @@ import json, os, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-W, H, FPS = 1080, 1920, 25
+W, H, FPS = 1080, 1920, 30
 FONT = os.path.join(ROOT, 'assets/fonts/Amiri-Bold.ttf')
-COPYRIGHT = 'جميع الحقوق محفوظة © مؤسسة قمت – د. رجب البربار'
+COPYRIGHT = 'جميع الحقوق محفوظة (c) مؤسسة قمت - د. رجب البربار'
 IMG_EXT = ('.jpg', '.jpeg', '.png', '.webp')
 
 
@@ -53,7 +57,7 @@ def shot_clip(src, out, dur):
     fit = (f'scale={W}:{H}:force_original_aspect_ratio=increase,'
            f'crop={W}:{H},setsar=1,fps={FPS},format=yuv420p')
     if src.lower().endswith(IMG_EXT):
-        n = int(dur * FPS)
+        n = int(round(dur * FPS))
         vf = (f'scale={W*2}:{H*2}:force_original_aspect_ratio=increase,crop={W*2}:{H*2},'
               f"zoompan=z='1+0.10*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
               f':d={n}:s={W}x{H}:fps={FPS},setsar=1,format=yuv420p')
@@ -78,7 +82,7 @@ def main(manifest_path):
     tmp = tempfile.mkdtemp(prefix='ep_')
     parts, durs, sfx = [], [], []
 
-    G, C, S = (214, 180, 110), (240, 228, 200), (165, 155, 135)
+    G, C = (214, 180, 110), (240, 228, 200)
     if m.get('open_card'):
         p = os.path.join(tmp, 'open.mp4')
         card_clip(p, [(t, sz, G if i == 0 else C) for i, (t, sz) in enumerate(m['open_card']['lines'])],
@@ -88,12 +92,11 @@ def main(manifest_path):
     for i, s in enumerate(m['shots']):
         src = rel(s['src'])
         if not os.path.exists(src):
-            print(f'[skip] missing shot {i+1}: {s["src"]}')
-            continue
+            sys.exit(f'missing shot {i+1}: {s["src"]}')
         d = s.get('dur') or min(probe_dur(src) or 5, 5)
         p = os.path.join(tmp, f's{i:02d}.mp4')
         shot_clip(src, p, d)
-        start = sum(durs) - xf * len(durs)
+        start = sum(durs) - (xf * (len(durs) - 1) if xf > 0 else 0)
         for fx in s.get('sfx', []):
             sfx.append((os.path.join(ROOT, 'assets/sfx', fx['file']),
                         start + fx.get('at', 0), fx.get('vol', 0.8)))
@@ -108,28 +111,40 @@ def main(manifest_path):
     if len(parts) < 2:
         sys.exit('need at least two parts')
 
-    # video: xfade chain + copyright overlay
-    ins, fc, last, off = [], [], '[0:v]', 0.0
+    # video: cross-fade chain, or hard concat when crossfade is 0, then copyright overlay
+    ins, fc = [], []
     for p in parts:
         ins += ['-i', p]
-    for i in range(1, len(parts)):
-        off += durs[i - 1] - xf
+    if xf > 0:
+        last, off = '[0:v]', 0.0
         tr = m.get('transition', 'fade')
-        fc.append(f'{last}[{i}:v]xfade=transition={tr}:duration={xf}:offset={off:.3f}[v{i}]')
-        last = f'[v{i}]'
-    total = sum(durs) - xf * (len(durs) - 1)
+        for i in range(1, len(parts)):
+            off += durs[i - 1] - xf
+            fc.append(f'{last}[{i}:v]xfade=transition={tr}:duration={xf}:offset={off:.3f}[v{i}]')
+            last = f'[v{i}]'
+        total = sum(durs) - xf * (len(durs) - 1)
+    else:
+        fc.append(''.join(f'[{i}:v]' for i in range(len(parts)))
+                  + f'concat=n={len(parts)}:v=1:a=0[vcat]')
+        last = '[vcat]'
+        total = sum(durs)
     cr = os.path.join(tmp, 'cr.png')
     text_png(cr, [(COPYRIGHT, 30, (235, 225, 200, 200))], bg=(0, 0, 0, 0), size=(W, 120))
     ins += ['-i', cr]
     fc.append(f'{last}[{len(parts)}:v]overlay=0:H-150[vout]')
 
-    # audio: ambience bed + timed sfx
+    # audio: optional ambience bed, voiceover lines, timed sfx
     a_in, a_lab = [], []
     k = len(parts) + 1
     for bed in m.get('ambience', []):
         a_in += ['-stream_loop', '-1', '-i', os.path.join(ROOT, 'assets/sfx', bed['file'])]
         fc.append(f'[{k}:a]atrim=0:{total:.3f},volume={bed.get("vol", 0.35)},'
                   f'afade=in:0:1,afade=out:st={total-1.5:.3f}:d=1.5[a{k}]')
+        a_lab.append(f'[a{k}]'); k += 1
+    for vo in m.get('voiceover', []):
+        a_in += ['-i', rel(vo['file'])]
+        ms = int(vo['at'] * 1000)
+        fc.append(f'[{k}:a]volume={vo.get("vol", 1.0)},adelay={ms}|{ms}[a{k}]')
         a_lab.append(f'[a{k}]'); k += 1
     for f, at, vol in sfx:
         a_in += ['-i', f]
@@ -138,14 +153,14 @@ def main(manifest_path):
         a_lab.append(f'[a{k}]'); k += 1
     maps = ['-map', '[vout]']
     if a_lab:
-        fc.append(''.join(a_lab) + f'amix=inputs={len(a_lab)}:normalize=0,'
+        fc.append(''.join(a_lab) + f'amix=inputs={len(a_lab)}:normalize=0:duration=longest,'
                   f'atrim=0:{total:.3f},loudnorm=I=-14:TP=-1.5[aout]')
         maps += ['-map', '[aout]', '-c:a', 'aac', '-b:a', '192k']
 
     out = rel(m.get('output', 'out.mp4'))
     run(['ffmpeg', '-y', *ins, *a_in, '-filter_complex', ';'.join(fc), *maps,
          '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p',
-         '-movflags', '+faststart', '-t', f'{total:.3f}', out])
+         '-r', str(FPS), '-movflags', '+faststart', '-t', f'{total:.3f}', out])
     print(f'wrote {out}  ({total:.1f}s, {len(parts)} parts)')
 
 
