@@ -1,46 +1,44 @@
 {
-  "title": "الحلقة 1 — البدايات (1510)",
+  "title": "الحلقة 1 - البدايات (1510)",
   "output": "ep01-bidayat.mp4",
-  "crossfade": 0.5,
+  "crossfade": 0,
   "transition": "fade",
   "open_card": {
-    "dur": 4,
+    "dur": 5,
     "lines": [
       ["كوكسيدوبولو: شيطان تاجوراء", 78],
-      ["الحلقة الأولى — البدايات", 52],
+      ["الحلقة الأولى - البدايات", 52],
       ["دراما تاريخية مستوحاة من أحداث حقيقية", 38],
-      ["هذه الشخصية مستوحاة من قائد تاجوراء الذي ذكرته المصادر (1531–1536)", 30],
+      ["هذه الشخصية مستوحاة من قائد تاجوراء الذي ذكرته المصادر (1531-1536)", 30],
       ["وما عدا ذلك تصوّر فني", 30]
     ]
   },
-  "ambience": [
-    {"file": "audioldm/waves.mp3", "vol": 0.30},
-    {"file": "audioldm/seagulls.mp3", "vol": 0.18}
+  "voiceover": [
+    {"file": "vo/vo02.mp3", "at": 5.0, "vol": 1.0},
+    {"file": "vo/vo03.mp3", "at": 10.0, "vol": 1.0},
+    {"file": "vo/vo04.mp3", "at": 15.0, "vol": 1.0},
+    {"file": "vo/vo05.mp3", "at": 20.0, "vol": 1.0},
+    {"file": "vo/vo06.mp3", "at": 25.0, "vol": 1.0},
+    {"file": "vo/vo07.mp3", "at": 30.0, "vol": 1.0},
+    {"file": "vo/vo08.mp3", "at": 35.0, "vol": 1.0},
+    {"file": "vo/vo09.mp3", "at": 40.0, "vol": 1.0},
+    {"file": "vo/vo10.mp3", "at": 45.0, "vol": 1.0},
+    {"file": "vo/vo11.mp3", "at": 50.0, "vol": 1.0}
   ],
   "shots": [
-    {"src": "clips/01-harbor.mp4", "dur": 5.5, "note": "الصورة الأصلية متحركة (Canva VAHcporJSWg)",
-     "sfx": [{"file": "cc0/cinematic-boom-01.mp3", "at": 0.2, "vol": 0.7}]},
-    {"src": "clips/02-tripoli-burning.mp4", "dur": 5.5, "note": "طرابلس تحترق 1510 (صورة MAHcpjq5Hrc)",
-     "sfx": [{"file": "cc0/distant-bonfire-fire-crackling-01.mp3", "vol": 0.8}, {"file": "cc0/angry-crowd-01.mp3", "at": 1.0, "vol": 0.35}]},
-    {"src": "clips/03-red-beard-captain.mp4", "dur": 5.5, "note": "لقاء القائد ذي اللحية الحمراء (صورة A)",
-     "sfx": [{"file": "cc0/rowing-oar-stroke-01.mp3", "vol": 0.5}]},
-    {"src": "clips/04-oath-bonfire.mp4", "dur": 5.5, "note": "قسم الطاقم حول النار (صورة B)",
-     "sfx": [{"file": "cc0/gentle-fire-crackling-01.mp3", "vol": 0.7}, {"file": "cc0/crowd-chant-01.mp3", "at": 2.0, "vol": 0.6}]},
-    {"src": "clips/05-galley-dawn.mp4", "dur": 5.5, "note": "مقدمة السفينة عند الفجر (Canva VAHcphCvB3k)",
-     "sfx": [{"file": "audioldm/naval.mp3", "vol": 0.6}]},
-    {"src": "clips/06-sea-chart.mp4", "dur": 5.5, "note": "الخريطة على ضوء الفانوس (صورة C)",
-     "sfx": [{"file": "cc0/tension-drone-01.mp3", "vol": 0.5}]},
-    {"src": "clips/07-boarding.mp4", "dur": 5.5, "note": "القفز على سفينة الفرسان (صورة MAHcpiUi1G8)",
-     "sfx": [{"file": "cc0/war-drum-01.mp3", "vol": 0.8}, {"file": "audioldm/warcry.mp3", "at": 0.5, "vol": 0.7}, {"file": "audioldm/swords.mp3", "at": 2.5, "vol": 0.9}]},
-    {"src": "clips/08-raise-flag.mp4", "dur": 5.5, "note": "رفع راية الهلال على السفينة المأسورة (صورة D)",
-     "sfx": [{"file": "cc0/rope-release-01.mp3", "vol": 0.6}, {"file": "audioldm/crowd.mp3", "at": 2.0, "vol": 0.6}]},
-    {"src": "clips/09-return-harbor.mp4", "dur": 5.5, "note": "العودة إلى الميناء والناس يهتفون (صورة E)",
-     "sfx": [{"file": "audioldm/crowd.mp3", "vol": 0.7}]},
-    {"src": "clips/10-harbor-market.mp4", "dur": 5.5, "note": "يمشي في سوق الميناء قائداً (صورة MAHcpsC4ZOQ)",
-     "sfx": [{"file": "cc0/busy-market-crowd-murmur-walla-01.mp3", "vol": 0.6}, {"file": "cc0/dun-dun-dun-01.mp3", "at": 3.8, "vol": 0.6}]}
+    {"src": "shots/1000164334_w_jygM.jpg", "dur": 5, "note": "02 hero"},
+    {"src": "shots/1000164335_H0EgzD.jpg", "dur": 5, "note": "03 Tripoli burning 1510"},
+    {"src": "shots/s336.jpg", "dur": 5, "note": "04 A: deck, captain at the rail (1000164336)"},
+    {"src": "shots/s337.jpg", "dur": 5, "note": "05 B: crew oath (1000164337 cropped from phone screenshot; stand-in)"},
+    {"src": "shots/1000164334_w_jygM.jpg", "dur": 5, "note": "06 hero at dawn (reused; no separate dawn image)"},
+    {"src": "shots/1000164341_ou_9f1.png", "dur": 5, "note": "07 C: map by lantern"},
+    {"src": "shots/1000164343_uPU9dQ.png", "dur": 5, "note": "08 knights ship boarding"},
+    {"src": "shots/1000164344_I2hmaA.png", "dur": 5, "note": "09 D: crescent flag"},
+    {"src": "shots/1000164342_-wjeKD.png", "dur": 5, "note": "10 E: return to harbor"},
+    {"src": "shots/1000164342_-wjeKD.png", "dur": 5, "note": "11 market walk (reused coast image; no market image yet)"}
   ],
   "end_card": {
-    "dur": 4,
+    "dur": 5,
     "lines": [
       ["الحلقة القادمة: الإغارة الأولى", 60],
       ["تابعونا", 44]
