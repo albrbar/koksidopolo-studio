@@ -1,0 +1,620 @@
+{
+ "copyright": "جميع الحقوق محفوظة © مؤسسة قمت – د. رجب البربار",
+ "agent": "Agent 2 - Sound Designer",
+ "episode": "ep01",
+ "beds": [
+  {
+   "role": "ambience",
+   "name": "waves",
+   "file": "assets/sfx/audioldm/waves.mp3",
+   "start": 0.0,
+   "end": 60.0,
+   "vol": 0.55,
+   "vol_ramp_expr": null,
+   "fade_in": 2.5,
+   "fade_out": 3.0,
+   "loop": true
+  },
+  {
+   "role": "ambience",
+   "name": "fire-distant S1-S2",
+   "file": "assets/sfx/cc0/distant-bonfire-fire-crackling-01.mp3",
+   "start": 5.0,
+   "end": 15.5,
+   "vol": 0.9,
+   "vol_ramp_expr": null,
+   "fade_in": 1.0,
+   "fade_out": 1.5,
+   "loop": true
+  },
+  {
+   "role": "ambience",
+   "name": "wind-whisper S1-S3",
+   "file": "assets/sfx/cc0/horror-wind-whisper-04.mp3",
+   "start": 5.0,
+   "end": 20.0,
+   "vol": 0.25,
+   "vol_ramp_expr": null,
+   "fade_in": 1.5,
+   "fade_out": 2.0,
+   "loop": true
+  },
+  {
+   "role": "ambience",
+   "name": "camp fire S3",
+   "file": "assets/sfx/cc0/gentle-fire-crackling-01.mp3",
+   "start": 15.0,
+   "end": 20.5,
+   "vol": 0.8,
+   "vol_ramp_expr": null,
+   "fade_in": 0.8,
+   "fade_out": 1.0,
+   "loop": true
+  },
+  {
+   "role": "ambience",
+   "name": "night S3-S4",
+   "file": "assets/sfx/cc0/night-ambience-01.mp3",
+   "start": 15.0,
+   "end": 25.5,
+   "vol": 0.3,
+   "vol_ramp_expr": null,
+   "fade_in": 1.0,
+   "fade_out": 1.5,
+   "loop": true
+  },
+  {
+   "role": "ambience",
+   "name": "naval S4-S6",
+   "file": "assets/sfx/audioldm/naval.mp3",
+   "start": 20.0,
+   "end": 35.0,
+   "vol": 0.9,
+   "vol_ramp_expr": null,
+   "fade_in": 1.0,
+   "fade_out": 1.5,
+   "loop": true
+  },
+  {
+   "role": "ambience",
+   "name": "seagulls S5",
+   "file": "assets/sfx/audioldm/seagulls.mp3",
+   "start": 25.0,
+   "end": 30.5,
+   "vol": 0.25,
+   "vol_ramp_expr": null,
+   "fade_in": 0.8,
+   "fade_out": 1.0,
+   "loop": false
+  },
+  {
+   "role": "ambience",
+   "name": "storm sea S6-S8",
+   "file": "assets/sfx/cc0/flood-water-rush-01.mp3",
+   "start": 29.5,
+   "end": 45.5,
+   "vol": 0.45,
+   "vol_ramp_expr": null,
+   "fade_in": 1.5,
+   "fade_out": 1.5,
+   "loop": true
+  },
+  {
+   "role": "ambience",
+   "name": "storm wind S6-S8",
+   "file": "assets/sfx/cc0/blizzard-wind-01.mp3",
+   "start": 30.0,
+   "end": 45.0,
+   "vol": 0.4,
+   "vol_ramp_expr": null,
+   "fade_in": 1.0,
+   "fade_out": 1.5,
+   "loop": true
+  },
+  {
+   "role": "ambience",
+   "name": "siege/burning walls S9-S10",
+   "file": "assets/sfx/audioldm/siege.mp3",
+   "start": 45.0,
+   "end": 55.5,
+   "vol": 0.7,
+   "vol_ramp_expr": null,
+   "fade_in": 0.5,
+   "fade_out": 2.0,
+   "loop": false
+  },
+  {
+   "role": "ambience",
+   "name": "crowd battle bed S9",
+   "file": "assets/sfx/audioldm/crowd.mp3",
+   "start": 45.0,
+   "end": 50.5,
+   "vol": 0.35,
+   "vol_ramp_expr": null,
+   "fade_in": 0.5,
+   "fade_out": 1.0,
+   "loop": false
+  },
+  {
+   "role": "ambience",
+   "name": "seagulls S10",
+   "file": "assets/sfx/audioldm/seagulls.mp3",
+   "start": 50.0,
+   "end": 56.0,
+   "vol": 0.2,
+   "vol_ramp_expr": null,
+   "fade_in": 1.0,
+   "fade_out": 2.0,
+   "loop": false
+  },
+  {
+   "role": "music",
+   "name": "tension drone build S1-S9",
+   "file": "assets/sfx/cc0/tension-drone-01.mp3",
+   "start": 4.0,
+   "end": 50.0,
+   "vol": 1.0,
+   "vol_ramp_expr": "0.22+0.33*t/46",
+   "fade_in": 2.0,
+   "fade_out": 1.0,
+   "loop": true
+  },
+  {
+   "role": "music",
+   "name": "heartbeat S1-S3 grief",
+   "file": "assets/sfx/cc0/horror-heartbeat-34.mp3",
+   "start": 9.5,
+   "end": 20.5,
+   "vol": 0.3,
+   "vol_ramp_expr": null,
+   "fade_in": 1.5,
+   "fade_out": 1.5,
+   "loop": false
+  },
+  {
+   "role": "music",
+   "name": "dark drone S6 storm",
+   "file": "assets/sfx/cc0/hollow-metallic-dark-horror-drone-01.mp3",
+   "start": 29.5,
+   "end": 35.5,
+   "vol": 0.35,
+   "vol_ramp_expr": null,
+   "fade_in": 1.0,
+   "fade_out": 1.0,
+   "loop": false
+  },
+  {
+   "role": "music",
+   "name": "war drum build S6-S9",
+   "file": "assets/sfx/cc0/war-drum-01.mp3",
+   "start": 30.0,
+   "end": 50.0,
+   "vol": 1.0,
+   "vol_ramp_expr": "0.35+0.45*t/20",
+   "fade_in": 1.0,
+   "fade_out": 0.4,
+   "loop": true
+  },
+  {
+   "role": "music",
+   "name": "choir invitation S5",
+   "file": "assets/sfx/cc0/choir-aah-01.mp3",
+   "start": 25.0,
+   "end": 30.5,
+   "vol": 0.35,
+   "vol_ramp_expr": null,
+   "fade_in": 1.0,
+   "fade_out": 1.5,
+   "loop": false
+  },
+  {
+   "role": "music",
+   "name": "choir climax S9",
+   "file": "assets/sfx/cc0/choir-aah-03.mp3",
+   "start": 45.0,
+   "end": 50.0,
+   "vol": 0.65,
+   "vol_ramp_expr": null,
+   "fade_in": 0.5,
+   "fade_out": 0.6,
+   "loop": false
+  },
+  {
+   "role": "music",
+   "name": "angelic choir reveal S10",
+   "file": "assets/sfx/cc0/angelic-choir-01.mp3",
+   "start": 50.4,
+   "end": 54.5,
+   "vol": 0.5,
+   "vol_ramp_expr": null,
+   "fade_in": 0.3,
+   "fade_out": 1.2,
+   "loop": false
+  },
+  {
+   "role": "music",
+   "name": "angelic choir end card",
+   "file": "assets/sfx/cc0/angelic-choir-01.mp3",
+   "start": 55.2,
+   "end": 59.3,
+   "vol": 0.4,
+   "vol_ramp_expr": null,
+   "fade_in": 0.5,
+   "fade_out": 2.0,
+   "loop": false
+  }
+ ],
+ "sfx": [
+  {
+   "shot": "CARD_OPEN",
+   "file": "assets/sfx/cc0/logo-reveal-01.mp3",
+   "at_abs_seconds": 0.4,
+   "offset_in_shot": 0.4,
+   "vol": 0.9,
+   "max_dur": null,
+   "note": "logo reveal"
+  },
+  {
+   "shot": "CARD_OPEN",
+   "file": "assets/sfx/cc0/cinematic-boom-01.mp3",
+   "at_abs_seconds": 3.6,
+   "offset_in_shot": 3.6,
+   "vol": 0.45,
+   "max_dur": null,
+   "note": "title boom"
+  },
+  {
+   "shot": "S1",
+   "file": "assets/sfx/audioldm/wounded.mp3",
+   "at_abs_seconds": 6.0,
+   "offset_in_shot": 1.0,
+   "vol": 0.45,
+   "max_dur": 3.5,
+   "note": "distant cries from burning Tripoli"
+  },
+  {
+   "shot": "S1",
+   "file": "assets/sfx/cc0/rock-crumbling-01.mp3",
+   "at_abs_seconds": 7.4,
+   "offset_in_shot": 2.4,
+   "vol": 0.8,
+   "max_dur": null,
+   "note": "city walls collapse"
+  },
+  {
+   "shot": "S1",
+   "file": "assets/sfx/cc0/marching-footsteps-01.mp3",
+   "at_abs_seconds": 8.0,
+   "offset_in_shot": 3.0,
+   "vol": 0.4,
+   "max_dur": 2.5,
+   "note": "Spanish troops"
+  },
+  {
+   "shot": "S2",
+   "file": "assets/sfx/cc0/angry-crowd-01.mp3",
+   "at_abs_seconds": 10.3,
+   "offset_in_shot": 0.3,
+   "vol": 0.35,
+   "max_dur": 4.5,
+   "note": "city panic"
+  },
+  {
+   "shot": "S2",
+   "file": "assets/sfx/cc0/rope-release-01.mp3",
+   "at_abs_seconds": 12.0,
+   "offset_in_shot": 2.0,
+   "vol": 0.8,
+   "max_dur": null,
+   "note": "burning rigging snaps"
+  },
+  {
+   "shot": "S2",
+   "file": "assets/sfx/cc0/arrow-flyby-01.mp3",
+   "at_abs_seconds": 13.6,
+   "offset_in_shot": 3.6,
+   "vol": 0.45,
+   "max_dur": null,
+   "note": "embers / stray arrow"
+  },
+  {
+   "shot": "S3",
+   "file": "assets/sfx/cc0/chainmail-01.mp3",
+   "at_abs_seconds": 15.8,
+   "offset_in_shot": 0.8,
+   "vol": 0.55,
+   "max_dur": null,
+   "note": "hero rises"
+  },
+  {
+   "shot": "S3",
+   "file": "assets/sfx/cc0/short-video-impact-01.mp3",
+   "at_abs_seconds": 18.6,
+   "offset_in_shot": 3.6,
+   "vol": 0.9,
+   "max_dur": null,
+   "note": "oath hit"
+  },
+  {
+   "shot": "S4",
+   "file": "assets/sfx/cc0/rowing-oar-stroke-01.mp3",
+   "at_abs_seconds": 20.3,
+   "offset_in_shot": 0.3,
+   "vol": 0.9,
+   "max_dur": null,
+   "note": "oar stroke 1"
+  },
+  {
+   "shot": "S4",
+   "file": "assets/sfx/cc0/rowing-oar-stroke-01.mp3",
+   "at_abs_seconds": 22.4,
+   "offset_in_shot": 2.4,
+   "vol": 0.9,
+   "max_dur": null,
+   "note": "oar stroke 2"
+  },
+  {
+   "shot": "S4",
+   "file": "assets/sfx/audioldm/crowd.mp3",
+   "at_abs_seconds": 23.0,
+   "offset_in_shot": 3.0,
+   "vol": 0.25,
+   "max_dur": 2.0,
+   "note": "men gathering"
+  },
+  {
+   "shot": "S5",
+   "file": "assets/sfx/cc0/rope-release-01.mp3",
+   "at_abs_seconds": 25.6,
+   "offset_in_shot": 0.6,
+   "vol": 0.7,
+   "max_dur": null,
+   "note": "rigging"
+  },
+  {
+   "shot": "S5",
+   "file": "assets/sfx/cc0/chainmail-01.mp3",
+   "at_abs_seconds": 27.2,
+   "offset_in_shot": 2.2,
+   "vol": 0.4,
+   "max_dur": null,
+   "note": "hand reaches out"
+  },
+  {
+   "shot": "S6",
+   "file": "assets/sfx/cc0/cinematic-boom-01.mp3",
+   "at_abs_seconds": 31.0,
+   "offset_in_shot": 1.0,
+   "vol": 0.5,
+   "max_dur": null,
+   "note": "thunder"
+  },
+  {
+   "shot": "S6",
+   "file": "assets/sfx/cc0/rope-release-01.mp3",
+   "at_abs_seconds": 32.6,
+   "offset_in_shot": 2.6,
+   "vol": 0.6,
+   "max_dur": null,
+   "note": "sails strain"
+  },
+  {
+   "shot": "S7",
+   "file": "assets/sfx/cc0/cinematic-boom-01.mp3",
+   "at_abs_seconds": 35.0,
+   "offset_in_shot": 0.0,
+   "vol": 0.75,
+   "max_dur": null,
+   "note": "lightning impact"
+  },
+  {
+   "shot": "S7",
+   "file": "assets/sfx/audioldm/warcry.mp3",
+   "at_abs_seconds": 35.4,
+   "offset_in_shot": 0.4,
+   "vol": 0.85,
+   "max_dur": 4.0,
+   "note": "hero warcry"
+  },
+  {
+   "shot": "S7",
+   "file": "assets/sfx/cc0/arrow-flyby-01.mp3",
+   "at_abs_seconds": 37.8,
+   "offset_in_shot": 2.8,
+   "vol": 0.6,
+   "max_dur": null,
+   "note": "leap whoosh"
+  },
+  {
+   "shot": "S7",
+   "file": "assets/sfx/cc0/body-fall-01.mp3",
+   "at_abs_seconds": 39.0,
+   "offset_in_shot": 4.0,
+   "vol": 0.6,
+   "max_dur": null,
+   "note": "landing on deck"
+  },
+  {
+   "shot": "S8",
+   "file": "assets/sfx/audioldm/swords.mp3",
+   "at_abs_seconds": 40.0,
+   "offset_in_shot": 0.0,
+   "vol": 0.9,
+   "max_dur": 5.0,
+   "note": "sword clash bed"
+  },
+  {
+   "shot": "S8",
+   "file": "assets/sfx/cc0/chainmail-01.mp3",
+   "at_abs_seconds": 41.0,
+   "offset_in_shot": 1.0,
+   "vol": 0.7,
+   "max_dur": null,
+   "note": "knight armour"
+  },
+  {
+   "shot": "S8",
+   "file": "assets/sfx/cc0/knife-stab-01.mp3",
+   "at_abs_seconds": 42.3,
+   "offset_in_shot": 2.3,
+   "vol": 0.55,
+   "max_dur": null,
+   "note": "blade hit"
+  },
+  {
+   "shot": "S8",
+   "file": "assets/sfx/cc0/body-fall-01.mp3",
+   "at_abs_seconds": 43.4,
+   "offset_in_shot": 3.4,
+   "vol": 0.8,
+   "max_dur": null,
+   "note": "knight falls"
+  },
+  {
+   "shot": "S9",
+   "file": "assets/sfx/cc0/crowd-chant-01.mp3",
+   "at_abs_seconds": 45.2,
+   "offset_in_shot": 0.2,
+   "vol": 0.65,
+   "max_dur": 4.8,
+   "note": "victory chant"
+  },
+  {
+   "shot": "S9",
+   "file": "assets/sfx/cc0/growth-e057320c8700f40cfd73f19f-retry.mp3",
+   "at_abs_seconds": 45.6,
+   "offset_in_shot": 0.6,
+   "vol": 1.0,
+   "max_dur": null,
+   "note": "knight defeat clatter"
+  },
+  {
+   "shot": "S9",
+   "file": "assets/sfx/cc0/rock-crumbling-01.mp3",
+   "at_abs_seconds": 46.8,
+   "offset_in_shot": 1.8,
+   "vol": 0.6,
+   "max_dur": null,
+   "note": "burning walls crumble"
+  },
+  {
+   "shot": "S10",
+   "file": "assets/sfx/cc0/cinematic-boom-01.mp3",
+   "at_abs_seconds": 50.0,
+   "offset_in_shot": 0.0,
+   "vol": 0.8,
+   "max_dur": null,
+   "note": "reveal boom"
+  },
+  {
+   "shot": "S10",
+   "file": "assets/sfx/cc0/reveal-impact-01.mp3",
+   "at_abs_seconds": 50.0,
+   "offset_in_shot": 0.0,
+   "vol": 1.0,
+   "max_dur": null,
+   "note": "reveal hit"
+  },
+  {
+   "shot": "S10",
+   "file": "assets/sfx/cc0/dun-dun-dun-01.mp3",
+   "at_abs_seconds": 51.3,
+   "offset_in_shot": 1.3,
+   "vol": 0.4,
+   "max_dur": null,
+   "note": "name reveal sting"
+  }
+ ],
+ "transitions": [
+  {
+   "cut_at": 5.0,
+   "file": "assets/sfx/cc0/transition-riser-01.mp3",
+   "at_abs_seconds": 2.96,
+   "vol": 0.5,
+   "note": "riser into S1"
+  },
+  {
+   "cut_at": 30.0,
+   "file": "assets/sfx/cc0/short-video-whoosh-01.mp3",
+   "at_abs_seconds": 29.7,
+   "vol": 0.7,
+   "note": "whoosh S5->S6 storm"
+  },
+  {
+   "cut_at": 35.0,
+   "file": "assets/sfx/cc0/growth-a673083d0564c391f4589f14-part-1-v1.mp3",
+   "at_abs_seconds": 32.96,
+   "vol": 1.0,
+   "note": "reverse-impact swell into S7 attack"
+  },
+  {
+   "cut_at": 45.0,
+   "file": "assets/sfx/cc0/short-video-whoosh-01.mp3",
+   "at_abs_seconds": 44.7,
+   "vol": 0.6,
+   "note": "whoosh S8->S9"
+  },
+  {
+   "cut_at": 50.0,
+   "file": "assets/sfx/cc0/transition-riser-01.mp3",
+   "at_abs_seconds": 47.96,
+   "vol": 0.6,
+   "note": "riser into S10 reveal"
+  },
+  {
+   "cut_at": 55.0,
+   "file": "assets/sfx/cc0/short-video-whoosh-01.mp3",
+   "at_abs_seconds": 54.7,
+   "vol": 0.5,
+   "note": "whoosh to end card"
+  }
+ ],
+ "mix_bus": "amix normalize=0 -> highpass 30 Hz -> alimiter 0.66 -> EQ dip -3 dB @2.5 kHz, -1.5 dB @1.2 kHz (voice pocket) -> 2-pass loudnorm linear",
+ "render": "agent2_sound_bed.wav",
+ "render_script": "agent2_render.sh",
+ "format": {
+  "duration_s": 60.0,
+  "samples": 2880000,
+  "sample_rate": 48000,
+  "channels": 2,
+  "codec": "pcm_s24le"
+ },
+ "loudness": {
+  "integrated_lufs": -19.9,
+  "true_peak_dbtp": -3.5,
+  "lra_lu": 8.6,
+  "mean_volume_db": -22.1,
+  "max_volume_db": -3.7,
+  "normalization": "linear",
+  "target": "-20 LUFS, TP<=-2 dBTP; voice at ~-16 LUFS sits ~4 LU above bed",
+  "per_5s_segment_lufs": {
+   "0-5": -19.3,
+   "5-10": -24.7,
+   "10-15": -21.8,
+   "15-20": -21.7,
+   "20-25": -22.4,
+   "25-30": -23.0,
+   "30-35": -19.5,
+   "35-40": -16.6,
+   "40-45": -18.6,
+   "45-50": -16.9,
+   "50-55": -20.6,
+   "55-60": -26.5
+  },
+  "silence": "58.36-60.0 s (end-card tail fade)"
+ },
+ "asset_qa": {
+  "all_files_decoded": true,
+  "dropped": {
+   "cc0/steel-spike-scrape-01.mp3": "too quiet (I -36.9 LUFS, max -19.5 dB, ~50% silent)",
+   "cc0/impact-slam-35.mp3": "too quiet (I -38.2 LUFS, max -16.5 dB)",
+   "cc0/growth-9b53f5481cd04fc4967e5323-part-1-v2.mp3": "too quiet (I -34 LUFS) / breathing not needed",
+   "cc0/growth-d772c1943dfa5bcb99988283-retry.mp3": "swallow bird call, off-scene",
+   "cc0/shotgun-01.mp3": "anachronistic",
+   "cc0/busy-market-crowd-murmur-walla-01.mp3": "modern market, quiet (-29 LUFS)",
+   "cc0/cave-ambience-01.mp3": "off-scene",
+   "cc0/crowd-groan-01.mp3": "sports groan, off-tone",
+   "cc0/owner-continuous-20260922-ocean-arriving-ships-composite.mp3": "modern ship horn, anachronistic"
+  }
+ }
+}

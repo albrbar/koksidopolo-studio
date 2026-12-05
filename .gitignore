@@ -11,3 +11,5 @@ production/*/voice_tests/
 production/*/vo/
 production/**/*.wav
 production/**/*.jpg
+production/*/anim/
+production/*/anime/speed_*/

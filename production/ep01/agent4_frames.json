@@ -1,0 +1,191 @@
+{
+ "copyright": "جميع الحقوق محفوظة © مؤسسة قمت – د. رجب البربار",
+ "master_spec": "2160x3840 (2x of 1080x1920), full-source-height 9:16 crops, Lanczos upscale, UnsharpMask(r=2,60%,t=3), JPEG q93. Safe areas checked at 1080x1920: no face in top 120 px or bottom 200 px.",
+ "shots": [
+  {
+   "id": "S1",
+   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/51fbd109-image.jpg",
+   "crop": [
+    140,
+    0,
+    858,
+    1526
+   ],
+   "master": "/home/user/koksidopolo-studio/production/ep01/frames/S1.jpg",
+   "face_center_norm": [
+    0.408,
+    0.393
+   ],
+   "notes": "Khayr al-Din seated; burning city in doorway kept on right. Full height used. Warm lantern key from upper-left. Safe-area check: face at y=755/1920 -> OK."
+  },
+  {
+   "id": "S2",
+   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/cbed3b8c-image.jpg",
+   "crop": [
+    170,
+    0,
+    663,
+    1179
+   ],
+   "master": "/home/user/koksidopolo-studio/production/ep01/frames/S2.jpg",
+   "face_center_norm": [
+    0.309,
+    0.246
+   ],
+   "notes": "Khayr al-Din profile facing right; burning ships give lead room on right. Source only 1179 px tall: 3.26x upscale, softest of the set; keep Ken Burns zoom gentle. Safe-area check: face at y=472/1920 -> OK."
+  },
+  {
+   "id": "S3",
+   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/cdc17908-image.jpg",
+   "crop": [
+    80,
+    0,
+    840,
+    1494
+   ],
+   "master": "/home/user/koksidopolo-studio/production/ep01/frames/S3.jpg",
+   "face_center_norm": [
+    0.5,
+    0.268
+   ],
+   "notes": "HERO intro. Looks screen-left, slight lead room left. Torch key from left, cool night fill. Safe-area check: face at y=514/1920 -> OK."
+  },
+  {
+   "id": "S4",
+   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/dbafea04-image.jpg",
+   "crop": [
+    96,
+    0,
+    867,
+    1541
+   ],
+   "master": "/home/user/koksidopolo-studio/production/ep01/frames/S4.jpg",
+   "face_center_norm": [
+    0.501,
+    0.363
+   ],
+   "notes": "Aruj in boat, crescent flag top-right kept. Torches left. Safe-area check: face at y=698/1920 -> OK."
+  },
+  {
+   "id": "S5",
+   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/f77053a6-image.jpg",
+   "crop": [
+    290,
+    0,
+    682,
+    1212
+   ],
+   "master": "/home/user/koksidopolo-studio/production/ep01/frames/S5.jpg",
+   "face_center_norm": [
+    0.257,
+    0.136
+   ],
+   "notes": "Khayr al-Din (face) + young sailor back-to-camera at right; outstretched hands centred. Source 1212 px tall (3.17x). Safe-area check: face at y=261/1920 -> OK. Turban top touches the top 120 px band (face itself is clear); avoid zooming in/up on this shot or a top title overlay."
+  },
+  {
+   "id": "S6",
+   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/5196317c-image.jpg",
+   "crop": [
+    20,
+    0,
+    740,
+    612
+   ],
+   "master": "/home/user/koksidopolo-studio/production/ep01/frames/S6.jpg",
+   "face_center_norm": [
+    0.649,
+    0.293
+   ],
+   "notes": "LANDSCAPE: blurred-fill composite. Background = centre 9:16 slice of source blurred(60)+darkened 45%; foreground = source crop [20,0,740,612] (ship+three-crescent flag+sunset) scaled to 2160x1786, feathered top (40px) / bottom (160px), centred at 45% height (y 835-2621). No face; focal point = flag. Alternative tight crop [368,0,344,612] would need 6.3x upscale - rejected as too soft. Safe-area check: face at y=563/1920 -> OK."
+  },
+  {
+   "id": "S7",
+   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/8b17f586-image.jpg",
+   "crop": [
+    230,
+    0,
+    825,
+    1466
+   ],
+   "master": "/home/user/koksidopolo-studio/production/ep01/frames/S7.jpg",
+   "face_center_norm": [
+    0.436,
+    0.307
+   ],
+   "notes": "HERO shouting; torn cross flag kept on right, lightning left. Cool storm light. Safe-area check: face at y=589/1920 -> OK."
+  },
+  {
+   "id": "S8",
+   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/f9229fd8-image.jpg",
+   "crop": [
+    110,
+    0,
+    866,
+    1539
+   ],
+   "master": "/home/user/koksidopolo-studio/production/ep01/frames/S8.jpg",
+   "face_center_norm": [
+    0.45,
+    0.364
+   ],
+   "notes": "Aruj raised sword; leaping knight upper-right kept. Safe-area check: face at y=699/1920 -> OK."
+  },
+  {
+   "id": "S9",
+   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/1aeec3a7-image.jpg",
+   "crop": [
+    112,
+    0,
+    856,
+    1522
+   ],
+   "master": "/home/user/koksidopolo-studio/production/ep01/frames/S9.jpg",
+   "face_center_norm": [
+    0.5,
+    0.368
+   ],
+   "notes": "Aruj twin scimitars, three-crescent flag above; both blades in frame. Safe-area check: face at y=706/1920 -> OK."
+  },
+  {
+   "id": "S10",
+   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/68393698-image.jpg",
+   "crop": [
+    180,
+    0,
+    825,
+    1466
+   ],
+   "master": "/home/user/koksidopolo-studio/production/ep01/frames/S10.jpg",
+   "face_center_norm": [
+    0.539,
+    0.225
+   ],
+   "notes": "HERO arms crossed, profile right toward burning fort; ships left. Warm sunset backlight from left. Safe-area check: face at y=432/1920 -> OK."
+  }
+ ],
+ "continuity_notes": {
+  "hero_S3_S7_S10": "Same costume family in all three (red knitted cap, olive kaftan with gold embroidery, white shirt, dagger/sword at sash) so he reads as one character. Mismatches: (1) Cap: S3 and S10 show a white under-band beneath the red cap; S7 shows the red cap alone, taller and with a top knob. (2) Sash: S3 dark grey/black, S10 dark blue-black, S7 bright crimson. (3) Face: S3 and S10 match well (same trimmed black beard, narrow face, 3/4 profile); S7 is a different face: broader, older, longer, fuller beard, mouth open, so the likeness is weakest there. (4) Light: S3 cool night with warm torch key from the left; S7 cool blue-white storm/lightning light; S10 warm golden sunset backlight from the left. The S3>S10 arc (night to dawn/sunset) works narratively; S7 is the outlier.",
+  "khayr_al_din_S1_S2_S5": "Consistent: white turban with small red crown, black beard, red gold-embroidered kaftan. S5 looks a little younger and slimmer; S2 has a blue under-robe. Acceptable.",
+  "aruj_S4_S8_S9": "Consistent: red hair and beard, eye patch on the same eye (his right, screen-left), black studded leather armour with red/maroon cloth. Good.",
+  "rhythm": "Coverage alternates medium portrait (S1,S3,S10), wide action (S4,S6,S8,S9) and two-shot (S5). S8 and S9 are both Aruj wide shots back to back; cut S9 on a push-in to differentiate.",
+  "resolution": "S2 (1179 px tall, 3.26x) and S5 (1212 px, 3.17x) are softest; S6 is a composite. Keep zooms on these under about 1.15x."
+ },
+ "substitutions_suggested": [
+  {
+   "shot": "S7",
+   "suggestion": "No spare image shows the hero, so there is no direct substitute. Keep S7 (the action is right) and reduce the mismatch: short duration, motion blur and shake, a warmer grade to match S3/S10, and ideally regenerate it from S3/S10 as the face reference."
+  },
+  {
+   "shot": "S9",
+   "suggestion": "Optional: spare oruc_wounded (/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/36d95a6b-image.jpg) has the same Aruj and the same three-crescent flag. It could replace S9 or play as an extra beat, and would break up the two Aruj wides in a row (S8/S9)."
+  },
+  {
+   "shot": "S8",
+   "suggestion": "Optional: spare knights_battle_landscape (/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/fef78d10-image.jpg) is a melee B-roll alternative. It is landscape, so it would need the same blurred-fill treatment as S6. Aruj is not clearly visible in it, so it is not a full replacement."
+  },
+  {
+   "shot": "none",
+   "suggestion": "iskender_storm and iskender_harbor_axe show a different white-turban man in grey robes and a red cape. Do not use them as Khayr al-Din (red kaftan) or as the hero."
+  }
+ ]
+}
