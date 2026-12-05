@@ -13,3 +13,4 @@ production/**/*.wav
 production/**/*.jpg
 production/*/anim/
 production/*/anime/speed_*/
+media/
