@@ -13,7 +13,7 @@ H.264/AAC MP4 ready for TikTok / Reels / Shorts.
 Manifest keys used here: title, output, crossfade (0 = hard cuts), transition,
 open_card, shots[], voiceover[] ({file, at, vol}), ambience[], end_card.
 
-All rights reserved (c) Qumt Foundation - Dr. Rajab Al-Barbar
+All rights reserved © Qumt Foundation - Dr. Rajab Al-Barbar
 """
 import json, os, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFont
@@ -21,7 +21,7 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 W, H, FPS = 1080, 1920, 30
 FONT = os.path.join(ROOT, 'assets/fonts/Amiri-Bold.ttf')
-COPYRIGHT = 'جميع الحقوق محفوظة (c) مؤسسة قمت - د. رجب البربار'
+COPYRIGHT = 'جميع الحقوق محفوظة © مؤسسة قمت – د. رجب البربار'  # Amiri renders ©; never replace with (c)
 IMG_EXT = ('.jpg', '.jpeg', '.png', '.webp')
 
 
@@ -39,6 +39,8 @@ def text_png(path, lines, bg=(8, 6, 5, 255), size=(W, H), bottom=False):
     y = (size[1] - sum(gap)) / 2 + gap[0] / 2 if not bottom else size[1] - sum(gap) - 40
     for (t, s, c), g in zip(lines, gap):
         f = ImageFont.truetype(FONT, s)
+        while s > 18 and d.textlength(t, font=f, direction='rtl', language='ar') > size[0] - 80:
+            s -= 2; f = ImageFont.truetype(FONT, s)  # auto-fit long lines
         d.text((size[0] / 2, y), t, font=f, fill=c, anchor='mm',
                direction='rtl', language='ar', stroke_width=2 if bottom else 0,
                stroke_fill=(0, 0, 0))
