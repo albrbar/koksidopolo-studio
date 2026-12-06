@@ -1,0 +1,160 @@
+{
+ "copyright": "جميع الحقوق محفوظة © مؤسسة قمت – د. رجب البربار",
+ "title": "كوكسيدوبولو: شيطان تاجوراء — الحلقة الثانية: شهيدا زوارة",
+ "genre": "دراما تاريخية مقاربة للواقع، هدفها إحياء أبطال طرابلس الغرب المنسيين. الحقبة 1531-1535: الفرسان (فرسان مالطا/القديس يوحنا) يحكمون طرابلس منذ 1530، وخير الدين القرماني قائد عثماني لتاجوراء قبل أن تصير طرابلس عثمانية (1551). كوكسيدوبولو هو الاسم الفني لخير الدين القرماني. لا يظهر عروج (توفي 1518).",
+ "format": "9:16, 1080x1920, 30fps, 60s total. NO slow title card at the start: cold-open hook H (0-3s) then S1..S10 (S1-S9 5s each, S10 4s) then end card 53... see timeline",
+ "timeline": {
+  "H": [
+   0,
+   3
+  ],
+  "S1": [
+   3,
+   8
+  ],
+  "S2": [
+   8,
+   13
+  ],
+  "S3": [
+   13,
+   18
+  ],
+  "S4": [
+   18,
+   23
+  ],
+  "S5": [
+   23,
+   28
+  ],
+  "S6": [
+   28,
+   33
+  ],
+  "S7": [
+   33,
+   38
+  ],
+  "S8": [
+   38,
+   43
+  ],
+  "S9": [
+   43,
+   48
+  ],
+  "S10": [
+   48,
+   53
+  ],
+  "END": [
+   53,
+   60
+  ]
+ },
+ "viral_rules": [
+  "Hook in the first 1.5 s: action frame + bold on-screen hook text, no title card first (title + disclaimer appear as small overlay during H/S1)",
+  "Open loop: H is a flash-forward of the Zuwara sea fight; S7 pays it off",
+  "Burned-in captions, word-by-word, bottom third (80% watch muted)",
+  "Punch-in zoom + whoosh on peaks (S3 vow, S6 leap, S9 victory)",
+  "Cliffhanger ending S10 that sets up episode 3 (revenge of Tajura)",
+  "Every shot changes something within 2 s; no dead air"
+ ],
+ "hero": "كوكسيدوبولو: الشاب ذو القلنسوة الحمراء والقفطان الزيتوني",
+ "new_character": "إسكندر ريس: رئيس بحري بعمامة بيضاء وفأس (شخصية فانتازيا جديدة في هذه الحلقة)",
+ "shots": [
+  {
+   "id": "H",
+   "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/fef78d10-image.jpg",
+   "landscape": true,
+   "who": "فرسان يقاتلون البحارة على سطح سفينة",
+   "beat": "HOOK: معركة بحرية منسية أمام زوارة"
+  },
+  {
+   "id": "S1",
+   "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/f77053a6-image.jpg",
+   "who": "خير الدين بربروس على سطح السفينة يأمر رجلاً بعمامة بيضاء وصدرية خضراء",
+   "beat": "1531: بربروس يرسل خير الدين القرماني إلى تاجوراء"
+  },
+  {
+   "id": "S2",
+   "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/8d30678a-image.jpg",
+   "phone_ui_crop": [
+    0,
+    240,
+    1080,
+    1710
+   ],
+   "who": "البطل (خير الدين القرماني = كوكسيدوبولو) بالقلنسوة الحمراء، لقطة قريبة",
+   "beat": "قائد تاجوراء، والفرسان على مرمى البصر في طرابلس"
+  },
+  {
+   "id": "S3",
+   "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/68393698-image.jpg",
+   "who": "البطل على صخرة عاقداً ذراعيه، قلعة تحترق وسفن",
+   "beat": "يراقب قلعة طرابلس في يد الفرسان"
+  },
+  {
+   "id": "S4",
+   "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/5196317c-image.jpg",
+   "landscape": true,
+   "who": "قادس براية ثلاثة أهلة في بحر عاصف",
+   "beat": "قوادس تاجوراء تغير على سفن الفرسان"
+  },
+  {
+   "id": "S5",
+   "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/990753a1-image.jpg",
+   "phone_ui_crop": [
+    0,
+    240,
+    1080,
+    1710
+   ],
+   "who": "إسكندر ريس قريب: عمامة بيضاء وفأس",
+   "beat": "إسكندر ريس ورفيقه يحرسان ساحل زوارة (بطاقة اسم)"
+  },
+  {
+   "id": "S6",
+   "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/b2f9458b-image.jpg",
+   "who": "إسكندر ريس على سطح في عاصفة ليلية",
+   "beat": "عند الفجر تظهر قوادس الفرسان"
+  },
+  {
+   "id": "S7",
+   "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/fef78d10-image.jpg",
+   "landscape": true,
+   "who": "نفس صورة الافتتاح بقص مختلف",
+   "beat": "قادة الفرسان البحريون يهجمون، قلة أمام كثرة (دفع الافتتاحية)"
+  },
+  {
+   "id": "S8",
+   "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/e3bc5565-image.jpg",
+   "who": "إسكندر ريس يرفع الفأس، أعلام وبحارة",
+   "beat": "إسكندر: لن نسلّم البحر ولو متنا عليه"
+  },
+  {
+   "id": "S9",
+   "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/cbed3b8c-image.jpg",
+   "who": "رجل بعمامة على الشاطئ ليلاً، سفن تحترق، مشاعل",
+   "beat": "استشهد إسكندر ريس ورفيقه، وابتلع البحر القصة (حداد)"
+  },
+  {
+   "id": "S10",
+   "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/cdc17908-image.jpg",
+   "who": "البطل في المعسكر ليلاً",
+   "beat": "CLIFFHANGER: قائد تاجوراء لم ينسَ... الثأر قادم"
+  }
+ ],
+ "end_card": [
+  "الحلقة القادمة: ثأر تاجوراء",
+  "تابع لتعرف كيف ردّ قائد تاجوراء"
+ ],
+ "history_rules": [
+  "السنة على الشاشة 1531 لا 1510",
+  "لا عروج",
+  "الفرسان = فرسان القديس يوحنا (مالطا) يحكمون طرابلس منذ 1530، رايتهم صليب أبيض على أحمر",
+  "إسكندر ريس ورفيقه استشهدا في اشتباك بحري منسي أمام سواحل زوارة حين هاجمهم قادة الفرسان البحريون (رواية محلية يقدمها المخرج)",
+  "الرفيق بلا اسم: «رفيقه»"
+ ]
+}

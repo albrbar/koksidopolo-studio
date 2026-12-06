@@ -73,6 +73,19 @@ PRESETS = {
                "lowpass=f=7000,"
                "aecho=0.9:0.6:240|420:0.16|0.07"),
     },
+    # hard, barking sea captain (ep02): mid-low, fast, nasal grit, wind-swept slap
+    "iskender": {
+        "model": "medium",
+        "length_scale": 0.95, "noise_scale": 0.75, "noise_w": 0.85,
+        "pitch": -2.0,
+        "fx": ("highpass=f=90,"
+               "equalizer=f=1200:t=q:w=1.0:g=4,"
+               "equalizer=f=300:t=q:w=1.0:g=-1.5,"
+               "volume=4dB,asoftclip=type=tanh,volume=-3dB,"
+               "acompressor=threshold=-20dB:ratio=5:attack=4:release=70:makeup=2.5,"
+               "lowpass=f=8000,"
+               "aecho=0.9:0.55:160:0.12"),
+    },
     # calm, authoritative, lower-mid, slight room
     "hayreddin": {
         "model": "medium",
