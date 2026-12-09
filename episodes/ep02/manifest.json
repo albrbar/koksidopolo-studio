@@ -1,0 +1,151 @@
+{
+  "title": "كوكسيدوبولو: شيطان تاجوراء — الحلقة الثانية: شهيدا زوارة",
+  "output": "ep02-zuwara-v2.mp4",
+  "assembler": "production/ep02/assemble.py",
+  "spec": "1080x1920, 30fps, 60s, Amiri, CC0 SFX, © line",
+  "copyright": "جميع الحقوق محفوظة © مؤسسة قمت – د. رجب البربار",
+  "shots": [
+    {
+      "id": "H",
+      "start": 0,
+      "dur": 3,
+      "anim": "production/ep02/anim/H.mp4",
+      "master": "production/ep02/frames/H.jpg",
+      "source_upload": "fef78d10-image.jpg",
+      "beat": "HOOK: معركة بحرية منسية أمام زوارة",
+      "asset_status": "missing_in_repo"
+    },
+    {
+      "id": "S1",
+      "start": 3,
+      "dur": 5,
+      "anim": "production/ep02/anim/S1.mp4",
+      "master": "production/ep02/frames/S1.jpg",
+      "source_upload": "f77053a6-image.jpg",
+      "beat": "1531: بربروس يرسل خير الدين القرماني إلى تاجوراء",
+      "asset_status": "missing_in_repo"
+    },
+    {
+      "id": "S2",
+      "start": 8,
+      "dur": 5,
+      "anim": "production/ep02/anim/S2.mp4",
+      "master": "production/ep02/frames/S2.jpg",
+      "source_upload": "8d30678a-image.jpg",
+      "beat": "قائد تاجوراء، والفرسان على مرمى البصر في طرابلس",
+      "asset_status": "missing_in_repo"
+    },
+    {
+      "id": "S3",
+      "start": 13,
+      "dur": 5,
+      "anim": "production/ep02/anim/S3.mp4",
+      "master": "production/ep02/frames/S3.jpg",
+      "source_upload": "68393698-image.jpg",
+      "beat": "يراقب قلعة طرابلس في يد الفرسان",
+      "asset_status": "missing_in_repo"
+    },
+    {
+      "id": "S4",
+      "start": 18,
+      "dur": 5,
+      "anim": "production/ep02/anim/S4.mp4",
+      "master": "production/ep02/frames/S4.jpg",
+      "source_upload": "5196317c-image.jpg",
+      "beat": "قوادس تاجوراء تغير على سفن الفرسان",
+      "asset_status": "missing_in_repo"
+    },
+    {
+      "id": "S5",
+      "start": 23,
+      "dur": 5,
+      "anim": "production/ep02/anim/S5.mp4",
+      "master": "production/ep02/frames/S5.jpg",
+      "source_upload": "990753a1-image.jpg",
+      "beat": "إسكندر ريس ورفيقه يحرسان ساحل زوارة (بطاقة اسم)",
+      "asset_status": "missing_in_repo"
+    },
+    {
+      "id": "S6",
+      "start": 28,
+      "dur": 5,
+      "anim": "production/ep02/anim/S6.mp4",
+      "master": "production/ep02/frames/S6.jpg",
+      "source_upload": "b2f9458b-image.jpg",
+      "beat": "عند الفجر تظهر قوادس الفرسان",
+      "asset_status": "missing_in_repo"
+    },
+    {
+      "id": "S7",
+      "start": 33,
+      "dur": 5,
+      "anim": "production/ep02/anim/S7.mp4",
+      "master": "production/ep02/frames/S7.jpg",
+      "source_upload": "fef78d10-image.jpg",
+      "beat": "قادة الفرسان البحريون يهجمون، قلة أمام كثرة (دفع الافتتاحية)",
+      "asset_status": "missing_in_repo"
+    },
+    {
+      "id": "S8",
+      "start": 38,
+      "dur": 5,
+      "anim": "production/ep02/anim/S8.mp4",
+      "master": "production/ep02/frames/S8.jpg",
+      "source_upload": "e3bc5565-image.jpg",
+      "beat": "إسكندر: لن نسلّم البحر ولو متنا عليه",
+      "asset_status": "missing_in_repo"
+    },
+    {
+      "id": "S9",
+      "start": 43,
+      "dur": 5,
+      "anim": "production/ep02/anim/S9.mp4",
+      "master": "production/ep02/frames/S9.jpg",
+      "source_upload": "cbed3b8c-image.jpg",
+      "beat": "استشهد إسكندر ريس ورفيقه، وابتلع البحر القصة (حداد)",
+      "asset_status": "missing_in_repo"
+    },
+    {
+      "id": "S10",
+      "start": 48,
+      "dur": 5,
+      "anim": "production/ep02/anim/S10.mp4",
+      "master": "production/ep02/frames/S10.jpg",
+      "source_upload": "cdc17908-image.jpg",
+      "beat": "CLIFFHANGER: قائد تاجوراء لم ينسَ... الثأر قادم",
+      "asset_status": "missing_in_repo"
+    }
+  ],
+  "end_card": {
+    "start": 53,
+    "dur": 7,
+    "lines": [
+      "الحلقة القادمة: ثأر تاجوراء",
+      "تابع لتعرف كيف ردّ قائد تاجوراء"
+    ]
+  },
+  "audio": {
+    "vo": "production/ep02/vo/<id>.wav + vo_manifest.json",
+    "bed": "production/ep02/agent2_sound_bed.wav",
+    "status": "missing_in_repo"
+  },
+  "production_status": {
+    "updated": "2026-12-09",
+    "code": "ready (assemble.py, make_masters.py, parallax_shots.py)",
+    "assets": "none in repo or Box: 10 source paintings were session uploads (gitignored media); frames/, anim/, vo/, sound bed not committed",
+    "blocked_on": "director re-upload of the 10 ep02 source paintings (H,S1..S10; H=S7 same image)",
+    "script_flags": [
+      "[DRAMATIC_RECONSTRUCTION] Iskender Reis + companion: no published source; narration S9 states martyrdom as fact -> reword as local tradition",
+      "[VERIFY] 1531 Barbarossa sends Khayr al-Din Qaraman to Tajura: needs source; keep Qaraman != Barbarossa on screen",
+      "[VERIFY] Vertot X pp.93-94 (Parisot de la Valette, drowning) page check",
+      "Visual: knights in H/S7 wear black cross on white; Order of St John = white cross on red"
+    ]
+  },
+  "history_rules": [
+    "السنة على الشاشة 1531 لا 1510",
+    "لا عروج",
+    "الفرسان = فرسان القديس يوحنا (مالطا) يحكمون طرابلس منذ 1530، رايتهم صليب أبيض على أحمر",
+    "إسكندر ريس ورفيقه استشهدا في اشتباك بحري منسي أمام سواحل زوارة حين هاجمهم قادة الفرسان البحريون (رواية محلية يقدمها المخرج)",
+    "الرفيق بلا اسم: «رفيقه»"
+  ]
+}

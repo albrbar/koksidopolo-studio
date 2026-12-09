@@ -117,5 +117,38 @@
       "file": "audioldm/waves.mp3",
       "vol": 0.22
     }
-  ]
+  ],
+  "production_status": {
+    "updated": "2026-12-09",
+    "current_build": "ep01-bidayat-v4.mp4 (production/ep01/assemble.py, local only)",
+    "target": "ep01-bidayat-v5.mp4",
+    "spec": "1080x1920, 30fps, 60s, © line",
+    "gaps": [
+      {
+        "id": "G1",
+        "shots": "10-11 (45-55s)",
+        "issue": "e01_10/e01_11 duplicated and off-period (Tajura notables painting)",
+        "fix": "replace with Canva MAHcpt7I_8U, MAHcpiUi1G8, MAHcpjq5Hrc, MAHcpsC4ZOQ / VAHcporJSWg, VAHcphCvB3k",
+        "blocked_on": "director upload of Canva assets"
+      },
+      {
+        "id": "G2",
+        "shots": "06 (25-30s)",
+        "issue": "repeats shot 02",
+        "fix": "recrop + reverse move, or Canva replacement",
+        "blocked_on": "none if recrop; asset if replacement"
+      },
+      {
+        "id": "G3",
+        "shots": "open_card",
+        "issue": "text per director decision D2",
+        "blocked_on": "D2 text from ChatGPT/director"
+      }
+    ],
+    "history_rules": [
+      "pre-1530: Knights of St John / Rhodes only, never Malta",
+      "Aruj allowed in 1510",
+      "Koksidopolo = dramatic name inspired by Cacciadiabolo"
+    ]
+  }
 }
