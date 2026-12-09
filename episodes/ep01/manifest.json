@@ -129,7 +129,7 @@
         "shots": "10-11 (45-55s)",
         "issue": "e01_10/e01_11 duplicated and off-period (Tajura notables painting)",
         "fix": "replace with Canva MAHcpt7I_8U, MAHcpiUi1G8, MAHcpjq5Hrc, MAHcpsC4ZOQ / VAHcporJSWg, VAHcphCvB3k",
-        "blocked_on": "director upload of Canva assets"
+        "blocked_on": "export/retrieval of the four original Canva images and two 5-second videos into the local production workspace; Canva metadata access verified, binary retrieval not available through current action"
       },
       {
         "id": "G2",
@@ -155,6 +155,82 @@
       "الشاب ذو القلنسوة والحوار واللقاء والقتال إعادة بناء درامية.",
       "1510: فرسان القديس يوحنا/رودس، لا فرسان مالطا.",
       "المخرج لم يعتمد الحلقة نهائياً؛ v5 هدف إنتاج لا ملف منجز."
-    ]
+    ],
+    "canva_assets": {
+      "status": "verified_in_connected_canva_account_not_retrieved_to_local_pipeline",
+      "images": [
+        {
+          "id": "MAHcpt7I_8U",
+          "width": 944,
+          "height": 1680,
+          "tags": [
+            "ship",
+            "sea",
+            "boat",
+            "ocean",
+            "historic",
+            "sunset",
+            "vessel"
+          ]
+        },
+        {
+          "id": "MAHcpiUi1G8",
+          "width": 944,
+          "height": 1680,
+          "tags": [
+            "boat",
+            "sword",
+            "ship",
+            "historic",
+            "battle",
+            "sea"
+          ]
+        },
+        {
+          "id": "MAHcpjq5Hrc",
+          "width": 944,
+          "height": 1680,
+          "tags": [
+            "sea",
+            "historic",
+            "sword",
+            "boat",
+            "ancient",
+            "ship",
+            "painted"
+          ]
+        },
+        {
+          "id": "MAHcpsC4ZOQ",
+          "width": 944,
+          "height": 1680,
+          "tags": [
+            "boat",
+            "historic",
+            "sea",
+            "tradition",
+            "ship",
+            "travel",
+            "ancient"
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "id": "VAHcporJSWg",
+          "name": "Koksidopolo 01 harbor.mp4",
+          "width": 768,
+          "height": 1344,
+          "duration_seconds": 5
+        },
+        {
+          "id": "VAHcphCvB3k",
+          "name": "Koksidopolo 02 galley dawn.mp4",
+          "width": 768,
+          "height": 1344,
+          "duration_seconds": 5
+        }
+      ]
+    }
   }
 }
