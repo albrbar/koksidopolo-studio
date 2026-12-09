@@ -30,7 +30,7 @@
       "t": "20-25",
       "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/dbafea04-image.jpg",
       "who": "عروج (لحية حمراء، عصابة عين) في زورق ليلاً، سفن تحترق",
-      "beat": "عروج يصل ويجمع الرجال"
+      "beat": "عروج يصل ويجمع الرجال [DRAMATIC_RECONSTRUCTION]"
     },
     {
       "id": "S5",
@@ -59,14 +59,14 @@
       "t": "40-45",
       "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/f9229fd8-image.jpg",
       "who": "عروج يقاتل الفرسان على السطح",
-      "beat": "الاشتباك على سطح سفينة الفرسان"
+      "beat": "الاشتباك على سطح سفينة الفرسان [DRAMATIC_RECONSTRUCTION]"
     },
     {
       "id": "S9",
       "t": "45-50",
       "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/1aeec3a7-image.jpg",
       "who": "عروج بسيفين وسط أسوار تحترق وراية ثلاثة أهلة",
-      "beat": "النصر: الراية ترتفع"
+      "beat": "النصر: الراية ترتفع [DRAMATIC_RECONSTRUCTION]"
     },
     {
       "id": "S10",
