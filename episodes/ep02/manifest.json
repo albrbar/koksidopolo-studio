@@ -13,7 +13,8 @@
       "master": "production/ep02/frames/H.jpg",
       "source_upload": "fef78d10-image.jpg",
       "beat": "HOOK: معركة بحرية منسية أمام زوارة",
-      "asset_status": "missing_in_repo"
+      "asset_status": "missing_in_repo",
+      "evidence_status": "SOURCE_VERIFIED"
     },
     {
       "id": "S1",
@@ -23,7 +24,8 @@
       "master": "production/ep02/frames/S1.jpg",
       "source_upload": "f77053a6-image.jpg",
       "beat": "1531: رواية فيرتو عن مطاردة قادس سْكَنْدَر نحو زوارة",
-      "asset_status": "missing_in_repo"
+      "asset_status": "missing_in_repo",
+      "evidence_status": "SOURCE_VERIFIED"
     },
     {
       "id": "S2",
@@ -33,7 +35,8 @@
       "master": "production/ep02/frames/S2.jpg",
       "source_upload": "8d30678a-image.jpg",
       "beat": "قائد تاجوراء، والفرسان على مرمى البصر في طرابلس",
-      "asset_status": "missing_in_repo"
+      "asset_status": "missing_in_repo",
+      "evidence_status": "SOURCE_VERIFIED"
     },
     {
       "id": "S3",
@@ -43,7 +46,8 @@
       "master": "production/ep02/frames/S3.jpg",
       "source_upload": "68393698-image.jpg",
       "beat": "يراقب قلعة طرابلس في يد الفرسان",
-      "asset_status": "missing_in_repo"
+      "asset_status": "missing_in_repo",
+      "evidence_status": "DRAMATIC_RECONSTRUCTION"
     },
     {
       "id": "S4",
@@ -53,7 +57,8 @@
       "master": "production/ep02/frames/S4.jpg",
       "source_upload": "5196317c-image.jpg",
       "beat": "قوادس تاجوراء تغير على سفن الفرسان",
-      "asset_status": "missing_in_repo"
+      "asset_status": "missing_in_repo",
+      "evidence_status": "SOURCE_VERIFIED"
     },
     {
       "id": "S5",
@@ -63,7 +68,8 @@
       "master": "production/ep02/frames/S5.jpg",
       "source_upload": "990753a1-image.jpg",
       "beat": "سْكَنْدَر وريس آخر كما يسميهما فيرتو؛ مطابقتهما بالرواية المحلية [VERIFY]",
-      "asset_status": "missing_in_repo"
+      "asset_status": "missing_in_repo",
+      "evidence_status": "VERIFY"
     },
     {
       "id": "S6",
@@ -73,7 +79,8 @@
       "master": "production/ep02/frames/S6.jpg",
       "source_upload": "b2f9458b-image.jpg",
       "beat": "مطاردة باريسو دو لا فاليت لقادس سْكَنْدَر",
-      "asset_status": "missing_in_repo"
+      "asset_status": "missing_in_repo",
+      "evidence_status": "SOURCE_VERIFIED"
     },
     {
       "id": "S7",
@@ -83,7 +90,8 @@
       "master": "production/ep02/frames/S7.jpg",
       "source_upload": "fef78d10-image.jpg",
       "beat": "اشتباكات متكررة وإصابة لا فاليت",
-      "asset_status": "missing_in_repo"
+      "asset_status": "missing_in_repo",
+      "evidence_status": "SOURCE_VERIFIED"
     },
     {
       "id": "S8",
@@ -93,7 +101,8 @@
       "master": "production/ep02/frames/S8.jpg",
       "source_upload": "e3bc5565-image.jpg",
       "beat": "إسكندر: لن نسلّم البحر ولو متنا عليه",
-      "asset_status": "missing_in_repo"
+      "asset_status": "missing_in_repo",
+      "evidence_status": "DRAMATIC_RECONSTRUCTION"
     },
     {
       "id": "S9",
@@ -103,7 +112,8 @@
       "master": "production/ep02/frames/S9.jpg",
       "source_upload": "cbed3b8c-image.jpg",
       "beat": "غرق الريّسين عند محاولة بلوغ الساحل وفق فيرتو",
-      "asset_status": "missing_in_repo"
+      "asset_status": "missing_in_repo",
+      "evidence_status": "SOURCE_VERIFIED"
     },
     {
       "id": "S10",
@@ -113,7 +123,8 @@
       "master": "production/ep02/frames/S10.jpg",
       "source_upload": "cdc17908-image.jpg",
       "beat": "CLIFFHANGER: قائد تاجوراء لم ينسَ... الثأر قادم",
-      "asset_status": "missing_in_repo"
+      "asset_status": "missing_in_repo",
+      "evidence_status": "DRAMATIC_RECONSTRUCTION"
     }
   ],
   "end_card": {
