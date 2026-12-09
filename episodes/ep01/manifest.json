@@ -1,6 +1,6 @@
 {
   "title": "الحلقة 1 - البدايات (1510)",
-  "output": "ep01-bidayat-v3.mp4",
+  "output": "ep01-bidayat-v5.mp4",
   "crossfade": 0,
   "transition": "fade",
   "open_card": {
@@ -19,7 +19,7 @@
         38
       ],
       [
-        "هذه الشخصية مستوحاة من قائد تاجوراء الذي ذكرته المصادر (1531-1536)",
+        "هذه الشخصية مستوحاة من قائد تاجوراء الذي ذكرته المصادر (1531–1536)، وما عدا ذلك تصوّر فني.",
         30
       ],
       [
@@ -31,8 +31,8 @@
   "voiceover": [
     {
       "file": "vo/vo_5-55.wav",
-      "at": 5.0,
-      "vol": 1.0
+      "at": 5,
+      "vol": 1
     }
   ],
   "shots": [
@@ -120,7 +120,7 @@
   ],
   "production_status": {
     "updated": "2026-12-09",
-    "current_build": "ep01-bidayat-v4.mp4 (production/ep01/assemble.py, local only)",
+    "current_build": "ep01-bidayat-v4.mp4 (موجود محلياً حسب تقرير الوكيل؛ لم يُفحص الملف هنا)",
     "target": "ep01-bidayat-v5.mp4",
     "spec": "1080x1920, 30fps, 60s, © line",
     "gaps": [
@@ -141,14 +141,20 @@
       {
         "id": "G3",
         "shots": "open_card",
-        "issue": "text per director decision D2",
-        "blocked_on": "D2 text from ChatGPT/director"
+        "issue": "نص بطاقة U2 مثبت في STATUS.md والسيناريو؛ يلزم التحقق من ظهوره في الرندر",
+        "blocked_on": "فحص الرندر بعد توفر الأصول"
       }
     ],
     "history_rules": [
       "pre-1530: Knights of St John / Rhodes only, never Malta",
       "Aruj allowed in 1510",
       "Koksidopolo = dramatic name inspired by Cacciadiabolo"
+    ],
+    "notes": [
+      "لا يُنسب اسم كوكسيدوبولو إلى الفرسان؛ الاسم فني مستوحى من Cacciadiabolo.",
+      "الشاب ذو القلنسوة والحوار واللقاء والقتال إعادة بناء درامية.",
+      "1510: فرسان القديس يوحنا/رودس، لا فرسان مالطا.",
+      "المخرج لم يعتمد الحلقة نهائياً؛ v5 هدف إنتاج لا ملف منجز."
     ]
   }
 }
