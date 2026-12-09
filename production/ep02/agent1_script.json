@@ -118,7 +118,7 @@
         "المواجهات",
         "البحرية"
       ],
-      "words": 6,
+      "words": 5,
       "est_seconds": 2.7,
       "evidence_status": "SOURCE_VERIFIED"
     },
@@ -228,7 +228,7 @@
     "max_est_seconds": 3.2,
     "s10_words": 6,
     "max_caption_words": 6,
-    "total_spoken_words": 65,
+    "total_spoken_words": 64,
     "dialogue_lines": 3,
     "dialogue_shots": [
       "S3",
