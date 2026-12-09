@@ -18,22 +18,42 @@ def c916(x_center, y0, h, src_w):
     x0 = int(round(min(max(x_center - w / 2, 0), src_w - w)))
     return [x0, y0, x0 + w, y0 + h]
 
-PORTRAIT = {
-    "S1": c916(0.60 * 1080, 280, 1380, 1080),   # face ~0.28 of frame
-    "S3": c916(0.50 * 1080, 280, 1580, 1080),
-    "S4": c916(0.50 * 1080, 0, 1522, 1080),
-    "S5": c916(0.47 * 1080, 0, 1539, 1080),
-    "S6": c916(0.55 * 1080, 0, 1466, 1080),
-    "S8": c916(0.50 * 1080, 0, 1541, 1080),
-    "S9": c916(0.52 * 1080, 0, 1537, 1080),
-    "S10": c916(0.55 * 1051, 0, 1494, 1051),
+PORTRAIT = {   # (director change 2: 1531 story, no Aruj)
+    "S2": c916(0.60 * 1080, 280, 1380, 1080),   # hero close-up (phone crop), face ~0.27
+    "S3": c916(0.60 * 1078, 0, 1466, 1078),     # hero on cliff, burning fort right
+    "S5": c916(0.50 * 1080, 280, 1580, 1080),   # Iskender close-up (phone crop)
+    "S6": c916(0.50 * 1080, 0, 1522, 1080),     # Iskender in storm
+    "S8": c916(0.52 * 1080, 0, 1537, 1080),     # Iskender axe raised
+    "S10": c916(0.55 * 1051, 0, 1494, 1051),    # hero camp night
+}
+# Short sources whose face sits high: full-height crop fills the lower 90 % of the
+# frame; the top 10 % is a blurred, darkened mirror extension (puts the face in
+# the upper-middle third and lowers the upscale factor). crop = [x0,y0,x1,y1].
+TOPEXT = {
+    "S1": dict(crop=[247, 0, 1004, 1212], ext=0.10),   # Barbarossa (left) orders the man (right)
+    "S9": dict(crop=[120, 0, 857, 1179], ext=0.10),    # mourning man on shore, burning ships right
 }
 # Landscape blurred-fill: fg band height (fraction of H), source x centre, band top (fraction of H)
 LAND = {
     "H":  dict(fg_h=0.70, fx=0.455, top=0.112),   # tight on central knight mid-swing
     "S7": dict(fg_h=0.46, fx=0.62, top=0.166),    # wider, right side: knight vs corsair + crescent flag
-    "S2": dict(fg_h=0.55, fx=0.42, top=0.145),    # galley + three-crescent flag
+    "S4": dict(fg_h=0.55, fx=0.42, top=0.145),    # galley + three-crescent flag
 }
+
+
+def top_extend(src, crop, ext):
+    im = Image.open(src).convert("RGB").crop(tuple(crop))
+    ph = H - int(H * ext)
+    plate = im.resize((W, ph), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 60, 3))
+    e = int(H * ext)
+    top = plate.crop((0, 0, W, e + 160)).transpose(Image.FLIP_TOP_BOTTOM)
+    top = ImageEnhance.Brightness(top.filter(ImageFilter.GaussianBlur(40))).enhance(0.55)
+    out = Image.new("RGB", (W, H)); out.paste(top, (0, 0))
+    mask = Image.new("L", (W, ph), 255)
+    for i in range(160):
+        mask.paste(int(255 * (i / 160) ** 1.3), (0, i, W, i + 1))
+    out.paste(plate, (0, e), mask)
+    return out
 
 
 def landscape_fill(src, fg_h, fx, top):
@@ -71,6 +91,10 @@ def masters():
         im = im.resize((W, H), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 60, 3))
         im.save(os.path.join(EP, "frames", f"{k}.jpg"), quality=93)
         meta[k] = dict(crop=c, scale=round(H / (c[3] - c[1]), 2))
+    for k, p in TOPEXT.items():
+        top_extend(IMG[k], **p).save(os.path.join(EP, "frames", f"{k}.jpg"), quality=93)
+        c = p["crop"]
+        meta[k] = dict(crop=c, top_ext=p["ext"], scale=round(H * (1 - p["ext"]) / (c[3] - c[1]), 2))
     for k, p in LAND.items():
         im, crop, band = landscape_fill(IMG[k], **p)
         im.save(os.path.join(EP, "frames", f"{k}.jpg"), quality=93)

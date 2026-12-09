@@ -48,7 +48,7 @@ def main(out):
             vf = fx.build_still_vf(int(dur * FPS), W, H, FPS, f.get('motion', 'push_in'), tuple(fc_),
                                    f.get('effects'), f.get('grade'))
             src = ['-loop', '1', '-framerate', str(FPS), '-i', P('frames', f'{sid}.jpg')]
-        g = f'[0:v]{vf}'
+        g = f'[0:v]{vf},tpad=stop_mode=clone:stop_duration=0.2'
         if sid in PUNCH:   # 0.45 s punch-in that settles back
             z = "(1+0.14*max(0\\,1-t/0.45))"
             g += (f",scale=w='trunc({W}*{z}/2)*2':h='trunc({H}*{z}/2)*2':eval=frame,"
@@ -79,7 +79,9 @@ def main(out):
     ins, fc = [], []
     for p in parts:
         ins += ['-i', p]
-    fc.append(''.join(f'[{i}:v]' for i in range(len(parts))) + f'concat=n={len(parts)}:v=1:a=0[v0]')
+    for i in range(len(parts)):
+        fc.append(f'[{i}:v]setsar=1,fps=30,format=yuv420p[c{i}]')
+    fc.append(''.join(f'[c{i}]' for i in range(len(parts))) + f'concat=n={len(parts)}:v=1:a=0[v0]')
     k, last = len(parts), '[v0]'
 
     def ov(png, y, a, b, fade=False):

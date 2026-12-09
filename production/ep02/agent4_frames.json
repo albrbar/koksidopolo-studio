@@ -1,0 +1,193 @@
+{
+ "copyright": "جميع الحقوق محفوظة © مؤسسة قمت – د. رجب البربار",
+ "master_spec": "2160x3840 (2x of 1080x1920), 9:16 crops, Lanczos upscale, UnsharpMask(r=2,60%,t=3), JPEG q93. crop = [x0,y0,x1,y1] in the original file (for landscape shots: the source x-range used for the foreground band). Faces in the upper-middle third, clear of top 120 px and bottom 420 px at 1080x1920. Built by production/ep02/make_masters.py.",
+ "shots": [
+  {
+   "id": "H",
+   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/fef78d10-image.jpg",
+   "crop": [
+    246,
+    0,
+    736,
+    610
+   ],
+   "master": "/home/user/koksidopolo-studio/production/ep02/frames/H.jpg",
+   "face_center_norm": [
+    0.555,
+    0.31
+   ],
+   "notes": "LANDSCAPE blurred-fill, TIGHT: source x 246-736 (central knight mid-swing, sword up) as a 70%-height band at y 0.112-0.812; bg = blurred/darkened cover. Same image as S7, framed differently. Knight helm at y=595/1920. Parallax 3.0 s fast ease-out push (20%) + 5 px shake. Safe-area check: face y=595 (top 120 / bottom 420 clear) -> OK."
+  },
+  {
+   "id": "S1",
+   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/f77053a6-image.jpg",
+   "crop": [
+    247,
+    0,
+    1004,
+    1212
+   ],
+   "master": "/home/user/koksidopolo-studio/production/ep02/frames/S1.jpg",
+   "face_center_norm": [
+    0.28,
+    0.255
+   ],
+   "notes": "Barbarossa (white turban, red kaftan) left, gesturing to the man in white turban + green vest (back to camera) right; sea/galleys behind. Source only 1212 px tall: full-height crop fills lower 90%, top 10% is a blurred mirror extension (2.85x). Face y=490/1920. Safe-area check: face y=490 (top 120 / bottom 420 clear) -> OK."
+  },
+  {
+   "id": "S2",
+   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/8d30678a-image.jpg",
+   "crop": [
+    260,
+    280,
+    1036,
+    1660
+   ],
+   "master": "/home/user/koksidopolo-studio/production/ep02/frames/S2.jpg",
+   "face_center_norm": [
+    0.44,
+    0.27
+   ],
+   "notes": "HERO close-up. Phone screenshot: shotlist crop [0,240,1080,1710] still had the white app bar (y240-279); real crop y 280-1660 (avoids the '1/3' pill at y~1870). Looks screen-right; camp fires behind. Face y=518/1920. Safe-area check: face y=518 (top 120 / bottom 420 clear) -> OK."
+  },
+  {
+   "id": "S3",
+   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/68393698-image.jpg",
+   "crop": [
+    234,
+    0,
+    1059,
+    1466
+   ],
+   "master": "/home/user/koksidopolo-studio/production/ep02/frames/S3.jpg",
+   "face_center_norm": [
+    0.43,
+    0.245
+   ],
+   "notes": "HERO on cliff, arms crossed, looking screen-left; burning fort + crescent flags kept right, ship left. Face y=470/1920. Safe-area check: face y=470 (top 120 / bottom 420 clear) -> OK."
+  },
+  {
+   "id": "S4",
+   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/5196317c-image.jpg",
+   "crop": [
+    141,
+    0,
+    766,
+    612
+   ],
+   "master": "/home/user/koksidopolo-studio/production/ep02/frames/S4.jpg",
+   "face_center_norm": [
+    0.55,
+    0.3
+   ],
+   "notes": "LANDSCAPE blurred-fill: galley + three-crescent flag in storm, band y 0.145-0.695 (55%), source x 141-766. No face; focal = flag/bow. Safe-area check: face y=576 (top 120 / bottom 420 clear) -> OK."
+  },
+  {
+   "id": "S5",
+   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/990753a1-image.jpg",
+   "crop": [
+    96,
+    280,
+    985,
+    1860
+   ],
+   "master": "/home/user/koksidopolo-studio/production/ep02/frames/S5.jpg",
+   "face_center_norm": [
+    0.48,
+    0.31
+   ],
+   "notes": "ISKENDER close-up (phone crop y 280-1860): white turban, axe lower-left, red cape right. Name-card shot: card should sit in the y 1300-1480 zone (face y=595/1920).  Safe-area check: face y=595 (top 120 / bottom 420 clear) -> OK."
+  },
+  {
+   "id": "S6",
+   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/b2f9458b-image.jpg",
+   "crop": [
+    112,
+    0,
+    968,
+    1522
+   ],
+   "master": "/home/user/koksidopolo-studio/production/ep02/frames/S6.jpg",
+   "face_center_norm": [
+    0.46,
+    0.355
+   ],
+   "notes": "ISKENDER full figure on deck in night storm, lightning left, lanterns, axe in right hand. Face y=682/1920. Safe-area check: face y=682 (top 120 / bottom 420 clear) -> OK."
+  },
+  {
+   "id": "S7",
+   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/fef78d10-image.jpg",
+   "crop": [
+    296,
+    0,
+    1042,
+    610
+   ],
+   "master": "/home/user/koksidopolo-studio/production/ep02/frames/S7.jpg",
+   "face_center_norm": [
+    0.72,
+    0.4
+   ],
+   "notes": "LANDSCAPE blurred-fill, WIDE + OTHER SIDE of H: source x 296-1042 at 46% band (y 0.166-0.626): right-hand knight vs corsairs, crescent flag top-right, fleet burning. Payoff of the hook. Safe-area check: face y=768 (top 120 / bottom 420 clear) -> OK."
+  },
+  {
+   "id": "S8",
+   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/e3bc5565-image.jpg",
+   "crop": [
+    129,
+    0,
+    994,
+    1537
+   ],
+   "master": "/home/user/koksidopolo-studio/production/ep02/frames/S8.jpg",
+   "face_center_norm": [
+    0.35,
+    0.385
+   ],
+   "notes": "ISKENDER raising axe against sunburst, crescent flags and sailors left, sea right. Axe head kept in frame. Face y=739/1920. Safe-area check: face y=739 (top 120 / bottom 420 clear) -> OK."
+  },
+  {
+   "id": "S9",
+   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/cbed3b8c-image.jpg",
+   "crop": [
+    120,
+    0,
+    857,
+    1179
+   ],
+   "master": "/home/user/koksidopolo-studio/production/ep02/frames/S9.jpg",
+   "face_center_norm": [
+    0.32,
+    0.3
+   ],
+   "notes": "Mourning: man in white turban + red kaftan on the shore at night, burning ships right, torches. 1179 px tall source: full-height crop in lower 90% + blurred top extension (2.93x). Slow pull-out, no shake. Face y=576/1920. Safe-area check: face y=576 (top 120 / bottom 420 clear) -> OK."
+  },
+  {
+   "id": "S10",
+   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/cdc17908-image.jpg",
+   "crop": [
+    158,
+    0,
+    998,
+    1494
+   ],
+   "master": "/home/user/koksidopolo-studio/production/ep02/frames/S10.jpg",
+   "face_center_norm": [
+    0.44,
+    0.3
+   ],
+   "notes": "HERO camp night, red cap, looking screen-right; crescent flags, tents, torches. Face y=576/1920. Slow 7% ominous push-in. Safe-area check: face y=576 (top 120 / bottom 420 clear) -> OK."
+  }
+ ],
+ "continuity_notes": {
+  "hero_S2_S3_S10": "Same red cap + olive kaftan family. S3 and S10 match closely (red knitted cap with white under-band, olive gold-embroidered kaftan, white shirt, black trimmed beard). S2 differs: plain red felt cap (no white band), plainer brown-olive tunic, longer wavy hair, warmer firelit skin; reads as the same man in work clothes at night. Light: S2 warm campfire, S3 golden sunset, S10 cold blue night -> evening-to-night arc.",
+  "iskender_S5_S6_S8": "White turban + grey/blue robe + red cape + axe in all three. S5 turban is plain cream (no red crown) and face is younger/leaner; S6 and S8 share the turban with a small red crown, grey robe, red sash and same beard, so they match well. S5 is a tight close-up so the mismatch is mild; the name card in S5 anchors identity.",
+  "barbarossa_S1": "Only appearance; white turban with red crown, red kaftan (ep01 Khayr al-Din look). Do not confuse with Iskender (grey robe, axe).",
+  "S9_mourner": "Man in white turban, red kaftan on the shore - same costume family as Barbarossa/Iskender; reads as a mourning comrade/the hero's men. No face clash with S8.",
+  "H_S7": "Same painting: H tight on central knight (helm + raised sword), S7 wider on the right-hand side (other knight, corsairs, crescent flag) - the cut reads as a reveal, not a repeat.",
+  "aruj": "Removed per director change (1531 story): f9229fd8 and 36d95a6b are not used.",
+  "history": "Knights' surcoats show black cross on white (source painting); history_rules say white cross on red - cannot be fixed in a still; grade keeps them dark/fire-lit."
+ },
+ "depth": "production/ep02/anim/depth/<id>.png, 16-bit 432x768, near=white, Depth-Anything-V2-Small-hf (CPU, cached weights, ~1.5 min for 11). Blurred-fill bands of H/S4/S7 forced to flat far.",
+ "parallax": "production/ep02/parallax_shots.py, rendered with: python3 pipeline/parallax.py --ep ep02 --all (pipeline/parallax.py gained --ep, ease='out'|'linear', zoom_gain and move 'dolly_out'; ep01 defaults unchanged)."
+}

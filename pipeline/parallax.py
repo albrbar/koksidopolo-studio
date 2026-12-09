@@ -2,7 +2,7 @@
 """2.5D parallax camera moves for still paintings (CPU only, numpy + OpenCV + ffmpeg).
 
 animate(master_jpg, depth_png, out_mp4, seconds=5, fps=30, W=1080, H=1920,
-        move="dolly_in"|"orbit_left"|"orbit_right"|"crane_up", strength=1.0, ...)
+        move="dolly_in"|"dolly_out"|"orbit_left"|"orbit_right"|"crane_up", strength=1.0, ...)
 
 Method: backward warp. For each output pixel p the source position is
 src = g(p, D(src)), solved by 3 fixed-point iterations on a dilated + blurred
@@ -17,6 +17,7 @@ extra displacements masked by depth, by a region band and by a face ellipse
 
 CLI:  python3 pipeline/parallax.py --all            # render ep01 S1..S10
       python3 pipeline/parallax.py --shot S7 --preview
+      python3 pipeline/parallax.py --ep ep02 --all   # table in production/ep02/parallax_shots.py
 """
 import argparse, json, math, os, subprocess, sys, time
 import numpy as np
@@ -27,8 +28,13 @@ EP = os.path.join(ROOT, "production", "ep01")
 
 
 # ----------------------------------------------------------------- helpers
-def _ease(t):
-    """Half linear, half cosine ease: smooth start/stop but never static."""
+def _ease(t, kind="mix"):
+    """mix (default): half linear, half cosine ease: smooth start/stop but never
+    static. out: fast from frame 1, decelerating (hooks). linear: constant."""
+    if kind == "out":
+        return 1.0 - (1.0 - t) ** 2.2
+    if kind == "linear":
+        return t
     return 0.5 * t + 0.5 * (0.5 - 0.5 * math.cos(math.pi * t))
 
 
@@ -60,7 +66,7 @@ def load_depth(depth_png, W, H, dilate_px=None, blur_px=None, override=None):
 def animate(master_jpg, depth_png, out_mp4, seconds=5.0, fps=30, W=1080, H=1920,
             move="dolly_in", strength=1.0, focus=(0.5, 0.4), shake=0.0,
             sky=None, water=None, face=None, depth_override=None,
-            crf=18, preview_frames=None, log=True):
+            crf=18, preview_frames=None, log=True, ease="mix", zoom_gain=None):
     """Render a 2.5D parallax move to out_mp4 (libx264, yuv420p, no audio).
 
     focus  : normalised (x,y) the camera keeps steady (usually the face).
@@ -69,6 +75,8 @@ def animate(master_jpg, depth_png, out_mp4, seconds=5.0, fps=30, W=1080, H=1920,
     water  : dict(y0=0.5, y1=1.0, amp=1.0, dmax=0.6) -> shimmer in that band.
     face   : (x, y, rx, ry) normalised ellipse excluded from ambient motion.
     preview_frames : list of frame indices -> returns those frames (no encode).
+    ease   : "mix" (default, ep01) | "out" (fast start) | "linear".
+    zoom_gain : override the global dolly zoom gain (default 0.05*strength).
     """
     t0 = time.time()
     img = cv2.imread(master_jpg, cv2.IMREAD_COLOR)
@@ -89,14 +97,14 @@ def animate(master_jpg, depth_png, out_mp4, seconds=5.0, fps=30, W=1080, H=1920,
     # (kept small: the disocclusion edge-stretch stays invisible below ~25 px)
     A_orbit = 0.022 * W * s          # near-vs-far lateral travel over the shot
     A_crane = 0.020 * H * s
-    Z_glob = 0.05 * s                # global zoom gain over the shot (dolly)
+    Z_glob = 0.05 * s if zoom_gain is None else float(zoom_gain)  # global dolly zoom gain
     rmax = math.hypot(max(fx, W - fx), max(fy, H - fy))
     Z_diff = 16.0 * s / rmax         # depth-dependent zoom: <= 16*s px of parallax
     max_disp = {"orbit_left": A_orbit, "orbit_right": A_orbit,
-                "crane_up": A_crane, "dolly_in": 0}[move]
+                "crane_up": A_crane, "dolly_in": 0, "dolly_out": 0}[move]
     max_disp = max_disp * 0.5 * max(fd, 1 - fd) + 2 * shake + 6
     base = 1.0 + 2.2 * max_disp / min(W, H)  # overscan zoom
-    if move == "dolly_in":
+    if move in ("dolly_in", "dolly_out"):
         base = max(base, 1.01)
 
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
@@ -148,7 +156,7 @@ def animate(master_jpg, depth_png, out_mp4, seconds=5.0, fps=30, W=1080, H=1920,
         return shake * jx / 1.3, shake * jy / 1.3
 
     def maps(i):
-        u = _ease(i / max(1, n - 1))                  # 0..1
+        u = _ease(i / max(1, n - 1), ease)            # 0..1
         c = u - 0.5                                    # -0.5..0.5 (orbit/crane centred)
         jx, jy = jitter(i / fps)
         px, py = xx - jx, yy - jy
@@ -158,8 +166,9 @@ def animate(master_jpg, depth_png, out_mp4, seconds=5.0, fps=30, W=1080, H=1920,
         sx, sy = bx.copy(), by.copy()
         for _ in range(3):
             d = cv2.remap(D, sx, sy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
-            if move == "dolly_in":
-                z = 1.0 + u * (Z_glob + Z_diff * (d - fd))
+            if move in ("dolly_in", "dolly_out"):   # dolly_out = same path reversed
+                uu = u if move == "dolly_in" else 1.0 - u
+                z = 1.0 + uu * (Z_glob + Z_diff * (d - fd))
                 sx = fx + (bx - fx) / z
                 sy = fy + (by - fy) / z
             elif move in ("orbit_left", "orbit_right"):
@@ -248,11 +257,21 @@ def ep01_shots():
 
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--ep", default="ep01", help="ep01 (default) or ep02")
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--shot", action="append", default=[])
     ap.add_argument("--preview", action="store_true", help="half-res fast render")
     a = ap.parse_args()
-    shots = ep01_shots()
+    global EP
+    if a.ep != "ep01":
+        # other episodes keep their shot table in production/<ep>/parallax_shots.py
+        EP = os.path.join(ROOT, "production", a.ep)
+        sys.path.insert(0, EP)
+        import parallax_shots
+        shots = parallax_shots.shots()
+        secs = getattr(parallax_shots, "SECONDS", {})
+    else:
+        shots, secs = ep01_shots(), {}
     ids = list(shots) if a.all else a.shot
     W, H = (540, 960) if a.preview else (1080, 1920)
     times = {}
@@ -263,7 +282,7 @@ def main():
         out = os.path.join(EP, "anim", ("preview_" if a.preview else "") + f"{k}.mp4")
         times[k] = round(animate(os.path.join(EP, "frames", f"{k}.jpg"),
                                  os.path.join(EP, "anim", "depth", f"{k}.png"),
-                                 out, W=W, H=H, **kw), 1)
+                                 out, W=W, H=H, seconds=secs.get(k, 5.0), **kw), 1)
     print(json.dumps(times))
 
 
