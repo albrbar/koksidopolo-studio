@@ -156,4 +156,4 @@ def main(out):
 
 
 if __name__ == '__main__':
-    main(sys.argv[1] if len(sys.argv) > 1 else P('ep02-zuwara-v1.mp4'))
+    main(sys.argv[1] if len(sys.argv) > 1 else P('ep02-zuwara-v2.mp4'))
