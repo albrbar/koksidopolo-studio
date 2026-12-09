@@ -21,7 +21,7 @@ import fx                                        # noqa: E402
 from episode import text_png, card_clip, run, W, H, FPS, COPYRIGHT  # noqa: E402
 
 P = lambda *a: os.path.join(HERE, *a)
-SPK = {'hero': 'كوكسيدوبولو', 'aruj': 'عروج', 'hayreddin': 'خير الدين'}
+SPK = {'hero': 'كوكسيدوبولو', 'aruj': 'عروج', 'hayreddin': 'خضر (بربروس)'}  # 1510: Hizir, not yet 'Khayr al-Din'; never Qaraman
 SHOT = 5.0
 
 
@@ -71,11 +71,11 @@ def main(out):
         for ov in anime.get(sid, []):
             a, b = ov['start_in_shot_s'], ov['end_in_shot_s']
             if ov['type'] == 'name_card':
-                xin += ['-loop', '1', '-framerate', str(FPS), '-i', ov['asset']]
+                xin += ['-loop', '1', '-framerate', str(FPS), '-i', os.path.join(ROOT, ov['asset'])]
                 g += (f";[{j}:v]format=rgba,fade=in:st={a}:d=0.2:alpha=1,fade=out:st={b - 0.25}:d=0.25:alpha=1[n{j}]"
                       f";{lab}[n{j}]overlay=0:0:enable='between(t,{a},{b})'[b{j}]")
             elif ov['type'] == 'speed_lines':
-                xin += ['-stream_loop', '-1', '-framerate', str(FPS), '-i', ov['asset']]
+                xin += ['-stream_loop', '-1', '-framerate', str(FPS), '-i', os.path.join(ROOT, ov['asset'])]
                 g += f";{lab}[{j}:v]overlay=0:0:enable='between(t,{a},{b})'[b{j}]"
             else:
                 continue

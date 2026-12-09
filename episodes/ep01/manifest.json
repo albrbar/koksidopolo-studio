@@ -21,10 +21,6 @@
       [
         "هذه الشخصية مستوحاة من قائد تاجوراء الذي ذكرته المصادر (1531–1536)، وما عدا ذلك تصوّر فني.",
         30
-      ],
-      [
-        "وما عدا ذلك تصوّر فني",
-        30
       ]
     ]
   },
@@ -105,6 +101,10 @@
       [
         "الحلقة القادمة: الإغارة الأولى",
         60
+      ],
+      [
+        "عرفوا اسمه... وغدًا يعرفون غضبه.",
+        44
       ],
       [
         "تابعونا",
@@ -231,6 +231,7 @@
           "duration_seconds": 5
         }
       ]
-    }
+    },
+    "canonical_renderer": "production/ep01/assemble.py (reads agent1_script.json); this manifest drives legacy pipeline/episode.py only — shot notes vo02..vo11 are v3-era and do not match script S1..S10"
   }
 }

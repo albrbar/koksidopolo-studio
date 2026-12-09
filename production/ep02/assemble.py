@@ -17,15 +17,36 @@ import fx, anime                                                     # noqa: E40
 from episode import text_png, card_clip, run, W, H, FPS, COPYRIGHT  # noqa: E402
 
 P = lambda *a: os.path.join(HERE, *a)
-SPK = {'hero': 'كوكسيدوبولو', 'aruj': 'عروج', 'iskender': 'إسكندر ريس', 'hayreddin': 'خير الدين'}
+SPK = {'hero': 'كوكسيدوبولو', 'aruj': 'عروج', 'iskender': 'سْكَنْدَر', 'hayreddin': 'خير الدين'}  # Scander != Iskender Reis [VERIFY]
 PUNCH = {'S3', 'S6'}          # punch-in zoom + whoosh moments
-NAMECARDS = {'S2': ('خير الدين القرماني', 'قائد تاجوراء 1531', '#8b1f1f'),
-             'S5': ('إسكندر ريس', 'شهيد زوارة', '#1f5f8b')}
+NC_COLORS = ('#1f5f8b', '#8b1f1f')
+
+
+def still_motion(desc):
+    """Map a parallax move description (agent3_fx) to a still-image move for the frames/ fallback."""
+    d = desc.lower()
+    if d in fx.MOTIONS:
+        return d
+    for key, m in (('dolly_out', 'pull_out'), ('orbit_left', 'pan_left'), ('orbit_right', 'pan_right'),
+                   ('crane_up', 'pan_up'), ('dolly_in fast', 'push_in_fast'), ('dolly_in', 'push_in')):
+        if key in d:
+            return m
+    return 'push_in'
+
+
+def namecards(sc):
+    """Name cards come from agent1_script.json (single source of truth), 'name — subtitle'."""
+    out = {}
+    for i, (sid, txt) in enumerate(sc.get('name_cards', {}).items()):
+        nm, _, sub = txt.partition(' — ')
+        out[sid] = (nm.strip(), sub.strip(), NC_COLORS[i % len(NC_COLORS)])
+    return out
 
 
 def main(out):
     sl = json.load(open(P('shotlist.json')))
     sc = json.load(open(P('agent1_script.json')))
+    NAMECARDS = namecards(sc)
     fxs = {s['id']: s for s in json.load(open(P('agent3_fx.json')))['shots']}
     frames = {s['id']: s for s in json.load(open(P('agent4_frames.json')))['shots']}
     tl = sl['timeline']
@@ -45,7 +66,7 @@ def main(out):
             src = ['-i', anim_p]
         else:
             fc_ = frames.get(sid, {}).get('face_center_norm', [0.5, 0.4])
-            vf = fx.build_still_vf(int(dur * FPS), W, H, FPS, f.get('motion', 'push_in'), tuple(fc_),
+            vf = fx.build_still_vf(int(dur * FPS), W, H, FPS, still_motion(f.get('motion', 'push_in')), tuple(fc_),
                                    f.get('effects'), f.get('grade'))
             src = ['-loop', '1', '-framerate', str(FPS), '-i', P('frames', f'{sid}.jpg')]
         g = f'[0:v]{vf},tpad=stop_mode=clone:stop_duration=0.2'

@@ -1,6 +1,6 @@
 {
  "copyright": "جميع الحقوق محفوظة © مؤسسة قمت – د. رجب البربار",
- "title": "كوكسيدوبولو: شيطان تاجوراء — الحلقة الثانية: شهيدا زوارة",
+ "title": "كوكسيدوبولو: شيطان تاجوراء — الحلقة الثانية: رواية زوارة",
  "genre": "دراما تاريخية مقاربة للواقع، هدفها إحياء أبطال طرابلس الغرب المنسيين. الحقبة 1531-1535: الفرسان (فرسان مالطا/القديس يوحنا) يحكمون طرابلس منذ 1530، وخير الدين القرماني قائد عثماني لتاجوراء قبل أن تصير طرابلس عثمانية (1551). كوكسيدوبولو هو الاسم الفني لخير الدين القرماني. لا يظهر عروج (توفي 1518).",
  "format": "9:16, 1080x1920, 30fps, 60s total. NO slow title card at the start: cold-open hook H (0-3s) then S1..S10 (S1-S9 5s each, S10 4s) then end card 53... see timeline",
  "timeline": {
@@ -62,7 +62,7 @@
   "Every shot changes something within 2 s; no dead air"
  ],
  "hero": "كوكسيدوبولو: الشاب ذو القلنسوة الحمراء والقفطان الزيتوني",
- "new_character": "إسكندر ريس: رئيس بحري بعمامة بيضاء وفأس (شخصية فانتازيا جديدة في هذه الحلقة)",
+ "new_character": "سْكَنْدَر: ريس يذكره فيرتو (1726، ج3، ك10)؛ مطابقته بإسكندر ريس المحلي [VERIFY]",
  "shots": [
   {
    "id": "H",
@@ -75,7 +75,7 @@
    "id": "S1",
    "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/f77053a6-image.jpg",
    "who": "خير الدين بربروس على سطح السفينة يأمر رجلاً بعمامة بيضاء وصدرية خضراء",
-   "beat": "1531: بربروس يرسل خير الدين القرماني إلى تاجوراء"
+   "beat": "1531: رواية فيرتو عن مطاردة قادس سْكَنْدَر نحو زوارة"
   },
   {
    "id": "S2",
@@ -112,20 +112,20 @@
     1710
    ],
    "who": "إسكندر ريس قريب: عمامة بيضاء وفأس",
-   "beat": "إسكندر ريس ورفيقه يحرسان ساحل زوارة (بطاقة اسم)"
+   "beat": "سْكَنْدَر وريس آخر كما يسميهما فيرتو؛ مطابقتهما بالرواية المحلية [VERIFY]"
   },
   {
    "id": "S6",
    "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/b2f9458b-image.jpg",
    "who": "إسكندر ريس على سطح في عاصفة ليلية",
-   "beat": "عند الفجر تظهر قوادس الفرسان"
+   "beat": "مطاردة باريسو دو لا فاليت لقادس سْكَنْدَر"
   },
   {
    "id": "S7",
    "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/fef78d10-image.jpg",
    "landscape": true,
    "who": "نفس صورة الافتتاح بقص مختلف",
-   "beat": "قادة الفرسان البحريون يهجمون، قلة أمام كثرة (دفع الافتتاحية)"
+   "beat": "اشتباكات متكررة وإصابة لا فاليت"
   },
   {
    "id": "S8",
@@ -137,7 +137,7 @@
    "id": "S9",
    "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/cbed3b8c-image.jpg",
    "who": "رجل بعمامة على الشاطئ ليلاً، سفن تحترق، مشاعل",
-   "beat": "استشهد إسكندر ريس ورفيقه، وابتلع البحر القصة (حداد)"
+   "beat": "غرق الريّسين عند محاولة بلوغ الساحل وفق فيرتو"
   },
   {
    "id": "S10",
@@ -151,10 +151,10 @@
   "تابع لتعرف كيف ردّ قائد تاجوراء"
  ],
  "history_rules": [
-  "السنة على الشاشة 1531 لا 1510",
-  "لا عروج",
-  "الفرسان = فرسان القديس يوحنا (مالطا) يحكمون طرابلس منذ 1530، رايتهم صليب أبيض على أحمر",
-  "إسكندر ريس ورفيقه استشهدا في اشتباك بحري منسي أمام سواحل زوارة حين هاجمهم قادة الفرسان البحريون (رواية محلية يقدمها المخرج)",
-  "الرفيق بلا اسم: «رفيقه»"
+  "1531 chronology: cite the Vertot passage in Tome III, Livre X, pp.169–170 (1726 edition).",
+  "Vertot names Scander and another Rais; do not equate Scander with local Iskender Reis without corroboration.",
+  "Vertot describes pursuit by Parisot de la Valette and the drowning of the two Rais as they attempted to reach shore.",
+  "Do not claim Barbarossa dispatched Khayr al-Din Qaraman without independent evidence.",
+  "Any invented dialogue or reaction is tagged [DRAMATIC_RECONSTRUCTION]."
  ]
 }

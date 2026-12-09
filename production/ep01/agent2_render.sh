@@ -2,7 +2,8 @@
 # Agent 2 (Sound Designer) - ep01 sound bed render. 2-pass EBU R128 loudnorm to -20 LUFS / TP <= -2 dBTP.
 # جميع الحقوق محفوظة © مؤسسة قمت – د. رجب البربار
 set -euo pipefail
-OUT="/home/user/koksidopolo-studio/production/ep01/agent2_sound_bed.wav"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+OUT="${ROOT}/production/ep01/agent2_sound_bed.wav"
 read -r -d '' FC <<'EOF' || true
 [0:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,atrim=0:60.000,asetpts=PTS-STARTPTS,volume=0.55,afade=t=in:st=0:d=2.5,afade=t=out:st=57.000:d=3.0,adelay=0|0[a0];
 [1:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,atrim=0:10.500,asetpts=PTS-STARTPTS,volume=0.9,afade=t=in:st=0:d=1.0,afade=t=out:st=9.000:d=1.5,adelay=5000|5000[a1];
@@ -64,63 +65,63 @@ read -r -d '' FC <<'EOF' || true
 [a0][a1][a2][a3][a4][a5][a6][a7][a8][a9][a10][a11][a12][a13][a14][a15][a16][a17][a18][a19][a20][a21][a22][a23][a24][a25][a26][a27][a28][a29][a30][a31][a32][a33][a34][a35][a36][a37][a38][a39][a40][a41][a42][a43][a44][a45][a46][a47][a48][a49][a50][a51][a52][a53][a54][a55][a56]amix=inputs=57:normalize=0:dropout_transition=0,apad=whole_dur=60,atrim=0:60,asetpts=PTS-STARTPTS,highpass=f=30,alimiter=limit=0.66:attack=2:release=60:level=false,equalizer=f=2500:t=q:w=1.2:g=-3,equalizer=f=1200:t=q:w=1:g=-1.5[mix]
 EOF
 INPUTS=(
-  -stream_loop -1 -i "/home/user/koksidopolo-studio/assets/sfx/audioldm/waves.mp3" \
-  -stream_loop -1 -i "/home/user/koksidopolo-studio/assets/sfx/cc0/distant-bonfire-fire-crackling-01.mp3" \
-  -stream_loop -1 -i "/home/user/koksidopolo-studio/assets/sfx/cc0/horror-wind-whisper-04.mp3" \
-  -stream_loop -1 -i "/home/user/koksidopolo-studio/assets/sfx/cc0/gentle-fire-crackling-01.mp3" \
-  -stream_loop -1 -i "/home/user/koksidopolo-studio/assets/sfx/cc0/night-ambience-01.mp3" \
-  -stream_loop -1 -i "/home/user/koksidopolo-studio/assets/sfx/audioldm/naval.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/audioldm/seagulls.mp3" \
-  -stream_loop -1 -i "/home/user/koksidopolo-studio/assets/sfx/cc0/flood-water-rush-01.mp3" \
-  -stream_loop -1 -i "/home/user/koksidopolo-studio/assets/sfx/cc0/blizzard-wind-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/audioldm/siege.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/audioldm/crowd.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/audioldm/seagulls.mp3" \
-  -stream_loop -1 -i "/home/user/koksidopolo-studio/assets/sfx/cc0/tension-drone-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/horror-heartbeat-34.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/hollow-metallic-dark-horror-drone-01.mp3" \
-  -stream_loop -1 -i "/home/user/koksidopolo-studio/assets/sfx/cc0/war-drum-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/choir-aah-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/choir-aah-03.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/angelic-choir-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/angelic-choir-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/logo-reveal-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/cinematic-boom-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/audioldm/wounded.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/rock-crumbling-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/marching-footsteps-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/angry-crowd-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/rope-release-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/arrow-flyby-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/chainmail-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/short-video-impact-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/rowing-oar-stroke-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/rowing-oar-stroke-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/audioldm/crowd.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/rope-release-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/chainmail-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/cinematic-boom-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/rope-release-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/cinematic-boom-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/audioldm/warcry.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/arrow-flyby-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/body-fall-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/audioldm/swords.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/chainmail-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/knife-stab-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/body-fall-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/crowd-chant-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/growth-e057320c8700f40cfd73f19f-retry.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/rock-crumbling-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/cinematic-boom-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/reveal-impact-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/dun-dun-dun-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/transition-riser-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/short-video-whoosh-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/growth-a673083d0564c391f4589f14-part-1-v1.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/short-video-whoosh-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/transition-riser-01.mp3" \
-  -i "/home/user/koksidopolo-studio/assets/sfx/cc0/short-video-whoosh-01.mp3"
+  -stream_loop -1 -i "${ROOT}/assets/sfx/audioldm/waves.mp3" \
+  -stream_loop -1 -i "${ROOT}/assets/sfx/cc0/distant-bonfire-fire-crackling-01.mp3" \
+  -stream_loop -1 -i "${ROOT}/assets/sfx/cc0/horror-wind-whisper-04.mp3" \
+  -stream_loop -1 -i "${ROOT}/assets/sfx/cc0/gentle-fire-crackling-01.mp3" \
+  -stream_loop -1 -i "${ROOT}/assets/sfx/cc0/night-ambience-01.mp3" \
+  -stream_loop -1 -i "${ROOT}/assets/sfx/audioldm/naval.mp3" \
+  -i "${ROOT}/assets/sfx/audioldm/seagulls.mp3" \
+  -stream_loop -1 -i "${ROOT}/assets/sfx/cc0/flood-water-rush-01.mp3" \
+  -stream_loop -1 -i "${ROOT}/assets/sfx/cc0/blizzard-wind-01.mp3" \
+  -i "${ROOT}/assets/sfx/audioldm/siege.mp3" \
+  -i "${ROOT}/assets/sfx/audioldm/crowd.mp3" \
+  -i "${ROOT}/assets/sfx/audioldm/seagulls.mp3" \
+  -stream_loop -1 -i "${ROOT}/assets/sfx/cc0/tension-drone-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/horror-heartbeat-34.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/hollow-metallic-dark-horror-drone-01.mp3" \
+  -stream_loop -1 -i "${ROOT}/assets/sfx/cc0/war-drum-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/choir-aah-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/choir-aah-03.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/angelic-choir-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/angelic-choir-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/logo-reveal-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/cinematic-boom-01.mp3" \
+  -i "${ROOT}/assets/sfx/audioldm/wounded.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/rock-crumbling-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/marching-footsteps-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/angry-crowd-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/rope-release-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/arrow-flyby-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/chainmail-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/short-video-impact-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/rowing-oar-stroke-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/rowing-oar-stroke-01.mp3" \
+  -i "${ROOT}/assets/sfx/audioldm/crowd.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/rope-release-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/chainmail-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/cinematic-boom-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/rope-release-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/cinematic-boom-01.mp3" \
+  -i "${ROOT}/assets/sfx/audioldm/warcry.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/arrow-flyby-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/body-fall-01.mp3" \
+  -i "${ROOT}/assets/sfx/audioldm/swords.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/chainmail-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/knife-stab-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/body-fall-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/crowd-chant-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/growth-e057320c8700f40cfd73f19f-retry.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/rock-crumbling-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/cinematic-boom-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/reveal-impact-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/dun-dun-dun-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/transition-riser-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/short-video-whoosh-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/growth-a673083d0564c391f4589f14-part-1-v1.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/short-video-whoosh-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/transition-riser-01.mp3" \
+  -i "${ROOT}/assets/sfx/cc0/short-video-whoosh-01.mp3"
 )
 # pass 1: measure
 MEAS=$(ffmpeg -hide_banner -nostats "${INPUTS[@]}" -filter_complex "$FC;[mix]loudnorm=I=-20:TP=-2.5:LRA=20:print_format=json[o]" -map "[o]" -f null - 2>&1 | sed -n '/^{/,/^}/p')

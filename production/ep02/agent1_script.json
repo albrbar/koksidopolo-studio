@@ -39,8 +39,7 @@
   "end_card": [
     "الحلقة القادمة: ثأر تاجوراء",
     "دم زوارة لن يذهب هدراً.",
-    "تابعنا لتعرف كيف ردّ قائد تاجوراء",
-    "فيرتو، ج3، الكتاب العاشر، ص169–170 (طبعة 1726)"
+    "تابعنا لتعرف كيف ردّ قائد تاجوراء"
   ],
   "end_card_teaser": "دم زوارة لن يذهب هدراً.",
   "end_card_teaser_diacritized": "دَمُ زُوَارَةَ لَنْ يَذْهَبَ هَدْرًا.",
@@ -242,5 +241,11 @@
     "cliffhanger": "S10 على لسان البطل: لم أنسَ زوارة والثأر قادم؛ بطاقة النهاية «ثأر تاجوراء» وسؤال كيف ردّ القائد يدفعان للمتابعة دون وعد مبالغ.",
     "notes": "مصدر فيرتو فُحص من النسخة الرقمية الأصلية: ج3، الكتاب العاشر، ص169–170. لا يوجد في هذا الموضع ما يثبت إرسال بربروس لخير الدين القرماني إلى تاجوراء. مطابقة Scander بإسكندر ريس تحتاج تحقيقاً. الحوار الشخصي ورد فعل قائد تاجوراء [DRAMATIC_RECONSTRUCTION]."
   },
-  "source": "Vertot, Histoire des Chevaliers Hospitaliers..., édition Paris, 1726, Tome III, Livre X, pp. 169–170 (e-rara digital copy): Scander, described as a famous corsair, and another Rais attempt to reach Zoara; Parisot de la Valette pursues them; after repeated engagements, the two Rais drown while trying to reach shore. The source does not identify the second Rais by name and does not independently establish that Scander is the local Iskender Reis."
+  "source": "Vertot, Histoire des Chevaliers Hospitaliers..., édition Paris, 1726, Tome III, Livre X, pp. 169–170 (e-rara digital copy): Scander, described as a famous corsair, and another Rais attempt to reach Zoara; Parisot de la Valette pursues them; after repeated engagements, the two Rais drown while trying to reach shore. The source does not identify the second Rais by name and does not independently establish that Scander is the local Iskender Reis.",
+  "end_card_citation_pending": {
+    "text": [
+      "فيرتو، ج3، الكتاب العاشر، ص169–170 (طبعة 1726)"
+    ],
+    "status": "[VERIFY] hidden from screen by director decision 2026-12-09 until page image checked (conflict: Tome III pp.169-170 vs X pp.93-94)"
+  }
 }

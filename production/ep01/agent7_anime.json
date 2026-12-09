@@ -18,7 +18,7 @@
   {
    "shot": "S3",
    "type": "name_card",
-   "asset": "/home/user/koksidopolo-studio/production/ep01/anime/namecard_S3.png",
+   "asset": "production/ep01/anime/namecard_S3.png",
    "start_in_shot_s": 0.6,
    "end_in_shot_s": 3.4,
    "x": 0,
@@ -32,7 +32,7 @@
   {
    "shot": "S4",
    "type": "name_card",
-   "asset": "/home/user/koksidopolo-studio/production/ep01/anime/namecard_S4.png",
+   "asset": "production/ep01/anime/namecard_S4.png",
    "start_in_shot_s": 0.8,
    "end_in_shot_s": 3.6,
    "x": 0,
@@ -46,7 +46,7 @@
   {
    "shot": "S5",
    "type": "name_card",
-   "asset": "/home/user/koksidopolo-studio/production/ep01/anime/namecard_S5.png",
+   "asset": "production/ep01/anime/namecard_S5.png",
    "start_in_shot_s": 0.6,
    "end_in_shot_s": 3.4,
    "x": 0,
@@ -60,7 +60,7 @@
   {
    "shot": "S7",
    "type": "speed_lines",
-   "asset": "/home/user/koksidopolo-studio/production/ep01/anime/speed_S7/speed_%02d.png",
+   "asset": "production/ep01/anime/speed_S7/speed_%02d.png",
    "frames": 16,
    "fps": 30,
    "loop": true,
