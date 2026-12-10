@@ -1,0 +1,68 @@
+[
+ {
+  "shot": "H",
+  "speaker": "narrator",
+  "seconds": 3.26,
+  "est_seconds": 2.4
+ },
+ {
+  "shot": "S1",
+  "speaker": "narrator",
+  "seconds": 3.68,
+  "est_seconds": 3.2
+ },
+ {
+  "shot": "S2",
+  "speaker": "narrator",
+  "seconds": 3.44,
+  "est_seconds": 2.8
+ },
+ {
+  "shot": "S3",
+  "speaker": "hero",
+  "seconds": 2.62,
+  "est_seconds": 2.8
+ },
+ {
+  "shot": "S4",
+  "speaker": "narrator",
+  "seconds": 3.54,
+  "est_seconds": 2.7
+ },
+ {
+  "shot": "S5",
+  "speaker": "narrator",
+  "seconds": 3.66,
+  "est_seconds": 3
+ },
+ {
+  "shot": "S6",
+  "speaker": "narrator",
+  "seconds": 2.37,
+  "est_seconds": 2.4
+ },
+ {
+  "shot": "S7",
+  "speaker": "narrator",
+  "seconds": 2.8,
+  "est_seconds": 2.5
+ },
+ {
+  "shot": "S8",
+  "speaker": "iskender",
+  "seconds": 2.32,
+  "est_seconds": 2.8
+ },
+ {
+  "shot": "S9",
+  "speaker": "narrator",
+  "seconds": 3.75,
+  "est_seconds": 2.8
+ },
+ {
+  "shot": "S10",
+  "speaker": "hero",
+  "seconds": 2.49,
+  "est_seconds": 2.8
+ }
+]

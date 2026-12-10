@@ -66,20 +66,20 @@
  "shots": [
   {
    "id": "H",
-   "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/fef78d10-image.jpg",
+   "img": "src/03.jpg",
    "landscape": true,
    "who": "فرسان يقاتلون البحارة على سطح سفينة",
    "beat": "HOOK: معركة بحرية منسية أمام زوارة"
   },
   {
    "id": "S1",
-   "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/f77053a6-image.jpg",
+   "img": "src/18.jpg",
    "who": "خير الدين بربروس على سطح السفينة يأمر رجلاً بعمامة بيضاء وصدرية خضراء",
    "beat": "1531: رواية فيرتو عن مطاردة قادس سْكَنْدَر نحو زوارة"
   },
   {
    "id": "S2",
-   "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/8d30678a-image.jpg",
+   "img": "src/01.jpg",
    "phone_ui_crop": [
     0,
     240,
@@ -91,20 +91,20 @@
   },
   {
    "id": "S3",
-   "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/68393698-image.jpg",
+   "img": "src/09.jpg",
    "who": "البطل على صخرة عاقداً ذراعيه، قلعة تحترق وسفن",
    "beat": "يراقب قلعة طرابلس في يد الفرسان"
   },
   {
    "id": "S4",
-   "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/5196317c-image.jpg",
+   "img": "src/04.jpg",
    "landscape": true,
    "who": "قادس براية ثلاثة أهلة في بحر عاصف",
    "beat": "قوادس تاجوراء تغير على سفن الفرسان"
   },
   {
    "id": "S5",
-   "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/990753a1-image.jpg",
+   "img": "src/02.jpg",
    "phone_ui_crop": [
     0,
     240,
@@ -116,32 +116,32 @@
   },
   {
    "id": "S6",
-   "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/b2f9458b-image.jpg",
+   "img": "src/05.jpg",
    "who": "إسكندر ريس على سطح في عاصفة ليلية",
    "beat": "مطاردة باريسو دو لا فاليت لقادس سْكَنْدَر"
   },
   {
    "id": "S7",
-   "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/fef78d10-image.jpg",
+   "img": "src/03.jpg",
    "landscape": true,
    "who": "نفس صورة الافتتاح بقص مختلف",
    "beat": "اشتباكات متكررة وإصابة لا فاليت"
   },
   {
    "id": "S8",
-   "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/e3bc5565-image.jpg",
+   "img": "src/06.jpg",
    "who": "إسكندر ريس يرفع الفأس، أعلام وبحارة",
    "beat": "إسكندر: لن نسلّم البحر ولو متنا عليه"
   },
   {
    "id": "S9",
-   "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/cbed3b8c-image.jpg",
+   "img": "src/19.jpg",
    "who": "رجل بعمامة على الشاطئ ليلاً، سفن تحترق، مشاعل",
    "beat": "غرق الريّسين عند محاولة بلوغ الساحل وفق فيرتو"
   },
   {
    "id": "S10",
-   "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/cdc17908-image.jpg",
+   "img": "src/07.jpg",
    "who": "البطل في المعسكر ليلاً",
    "beat": "CLIFFHANGER: قائد تاجوراء لم ينسَ... الثأر قادم"
   }

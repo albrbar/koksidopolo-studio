@@ -7,7 +7,7 @@ from PIL import Image, ImageFilter, ImageEnhance
 EP = os.path.dirname(os.path.abspath(__file__))
 W, H = 2160, 3840
 SL = json.load(open(os.path.join(EP, "shotlist.json")))
-IMG = {s["id"]: s["img"] for s in SL["shots"]}
+IMG = {s["id"]: os.path.join(EP, s["img"]) for s in SL["shots"]}  # src/NN.jpg (Drive 01-19, ep_fixed for 03/07/09/18/19)
 
 # Portrait shots: crop [x0,y0,x1,y1] in the ORIGINAL file (UI removed, 9:16).
 # The shotlist phone_ui_crop [0,240,1080,1710] still includes a white app bar

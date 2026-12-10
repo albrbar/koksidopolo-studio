@@ -78,7 +78,7 @@ def main(out):
         if sid in NAMECARDS:
             nm, sub, col = NAMECARDS[sid]
             fc_ = frames.get(sid, {}).get('face_center_norm', [0.5, 0.3])
-            yc = 1100 if fc_[1] < 0.45 else 420
+            yc = 1280 if fc_[1] < 0.45 else 420   # Gemini 2026-12-09: keep the card below the painting's centre (S5)
             png = os.path.join(tmp, f'name_{sid}.png')
             anime.name_card(nm, sub, png, band_color=col, y_center=yc)
             xin += ['-loop', '1', '-framerate', str(FPS), '-i', png]
@@ -124,7 +124,7 @@ def main(out):
     disc = sc.get('disclaimer', '')
     tl_lines += [(x.strip(), 22, (235, 225, 200, 230)) for x in disc.split('،')]
     text_png(title, tl_lines, bg=(0, 0, 0, 110), size=(W, 300))
-    ov(title, 90, 0.0, tl['S1'][0] + 2.5, fade=True)
+    ov(title, 90, 0.0, 4.0, fade=True)   # Gemini 2026-12-09: title card off at 4.0 s
 
     vo = {v['shot']: v['seconds'] for v in json.load(open(P('vo', 'vo_manifest.json')))}
     starts, prev_end = {}, 0.0
