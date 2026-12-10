@@ -19,7 +19,7 @@
 | `episodes/ep03/manifest.json` | الأصول الثمانية مع sha256 ومصدرها الخاص ورخصتها وفحص الرايات، والأصول المرفوضة |
 | `production/ep03/render.py` | الرندر (Pillow + raqm + ffmpeg فقط) |
 | `production/ep03/drafts/sheet_v1.jpg` | contact sheet كل 5 ثوانٍ |
-| MP4 | لم يُرفع إلى git. SHA-256 `83d950967f75431f7ef13724b896501a2c2f6612a0bc430e65e3f4d9deaa81d0` |
+| MP4 | لم يُرفع إلى git. SHA-256 للملف المحلي `83d95096…deaa81d0`؛ نسخة مجلد المشروع تختلف بايتياً في الحاوية فقط. بصمة المسارات (streamhash SHA-256): فيديو `70bc1ce3ac5507c6…`، صوت `91eda52fac258292…` |
 
 إعادة الرندر: ضع الأصول الثمانية في مجلد بالأسماء الواردة في المانيفست، ثم `python3 production/ep03/render.py <src_dir> out.mp4` (نحو 4 دقائق على CPU).
 
