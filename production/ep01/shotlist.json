@@ -1,0 +1,85 @@
+{
+  "copyright": "جميع الحقوق محفوظة © مؤسسة قمت – د. رجب البربار",
+  "genre": "دراما تاريخية مستوحاة من أحداث حقيقية؛ تُوسم الوقائع غير المثبتة [VERIFY] والمشاهد المتخيلة [DRAMATIC_RECONSTRUCTION].",
+  "format": "9:16, 1080x1920, 30fps, 60s = open card 5s + 10 shots x 5s + end card 5s",
+  "hero": "الشخصية الدرامية كوكسيدوبولو: الشاب ذو القلنسوة الحمراء والقفطان الزيتوني المطرز؛ وجوده وحواره ومشاركته في أحداث 1510 إعادة بناء درامية [DRAMATIC_RECONSTRUCTION].",
+  "shots": [
+    {
+      "id": "S1",
+      "t": "5-10",
+      "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/51fbd109-image.jpg",
+      "who": "خضر (بربروس) جالس بمسبحة، مدينة تحترق خلف الباب",
+      "beat": "1510: طرابلس تسقط بيد الإسبان"
+    },
+    {
+      "id": "S2",
+      "t": "10-15",
+      "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/cbed3b8c-image.jpg",
+      "who": "خضر (بربروس) على الشاطئ ليلاً، سفن تحترق، مشاعل",
+      "beat": "البحر يشهد، والمدينة تبكي"
+    },
+    {
+      "id": "S3",
+      "t": "15-20",
+      "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/cdc17908-image.jpg",
+      "who": "البطل (القلنسوة الحمراء) في معسكر ليلي، مشاعل وخيام",
+      "beat": "تعريف البطل: شاب نجا من الحريق ويقسم على الثأر [DRAMATIC_RECONSTRUCTION]"
+    },
+    {
+      "id": "S4",
+      "t": "20-25",
+      "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/dbafea04-image.jpg",
+      "who": "عروج (لحية حمراء، عصابة عين) في زورق ليلاً، سفن تحترق",
+      "beat": "عروج يصل ويجمع الرجال [DRAMATIC_RECONSTRUCTION]"
+    },
+    {
+      "id": "S5",
+      "t": "25-30",
+      "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/f77053a6-image.jpg",
+      "who": "خضر (بربروس) على سطح السفينة يمد يده إلى بحّار شاب",
+      "beat": "الدعوة: اصعد إلى السفينة [DRAMATIC_RECONSTRUCTION]"
+    },
+    {
+      "id": "S6",
+      "t": "30-35",
+      "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/5196317c-image.jpg",
+      "landscape": true,
+      "who": "سفينة براية ثلاثة أهلة في بحر عاصف عند الغروب",
+      "beat": "الإبحار نحو العاصفة وسفن الفرسان [DRAMATIC_RECONSTRUCTION]"
+    },
+    {
+      "id": "S7",
+      "t": "35-40",
+      "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/8b17f586-image.jpg",
+      "who": "البطل يصيح على حافة السفينة، برق، راية صليب ممزقة",
+      "beat": "الهجوم: البطل يصرخ ويقفز [DRAMATIC_RECONSTRUCTION]"
+    },
+    {
+      "id": "S8",
+      "t": "40-45",
+      "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/f9229fd8-image.jpg",
+      "who": "عروج يقاتل الفرسان على السطح",
+      "beat": "الاشتباك على سطح سفينة الفرسان [DRAMATIC_RECONSTRUCTION]"
+    },
+    {
+      "id": "S9",
+      "t": "45-50",
+      "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/1aeec3a7-image.jpg",
+      "who": "عروج بسيفين وسط أسوار تحترق وراية ثلاثة أهلة",
+      "beat": "النصر: الراية ترتفع [DRAMATIC_RECONSTRUCTION]"
+    },
+    {
+      "id": "S10",
+      "t": "50-55",
+      "img": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/68393698-image.jpg",
+      "who": "البطل واقفاً على صخرة عاقداً ذراعيه، حصن يحترق وسفن عند الغروب",
+      "beat": "ولادة الاسم: كوكسيدوبولو [DRAMATIC_RECONSTRUCTION]"
+    }
+  ],
+  "spare_images": {
+    "iskender_storm": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/b2f9458b-image.jpg",
+    "iskender_harbor_axe": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/e3bc5565-image.jpg",
+    "knights_battle_landscape": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/fef78d10-image.jpg",
+    "oruc_wounded": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/36d95a6b-image.jpg"
+  }
+}

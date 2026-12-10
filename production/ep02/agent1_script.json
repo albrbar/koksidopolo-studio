@@ -1,0 +1,251 @@
+{
+  "copyright": "جميع الحقوق محفوظة © مؤسسة قمت – د. رجب البربار",
+  "title": "كوكسيدوبولو: شيطان تاجوراء — الحلقة الثانية: رواية زوارة",
+  "logline": "عام 1531، يسجل فيرتو مطاردة قادس يقودها سْكَنْدَر وريس آخر باتجاه زوارة. وتتتابع المطاردة والاشتباكات البحرية كما يرويها. وتروي الرواية المحلية مطابقة سْكَنْدَر بإسكندر ريس ورفيقه؛ لكن فيرتو لا يثبت وحده المطابقة بالصيغة المحلية. بعد مطاردات متتابعة، غرق الريّسان وهما يحاولان بلوغ الساحل. حوار إسكندر ورد فعل قائد تاجوراء إعادة بناء درامية.",
+  "arc": [
+    "H الخطّاف: مطاردة قادس سْكَنْدَر باتجاه زوارة",
+    "S1: سنة 1531 وواقعة سْكَنْدَر كما يرويها فيرتو",
+    "S2: فرسان القديس يوحنا يسيطرون على طرابلس",
+    "S3: موقف قائد تاجوراء — حوار متخيّل [DRAMATIC_RECONSTRUCTION]",
+    "S4: سياق الصراع البحري [DRAMATIC_RECONSTRUCTION]",
+    "S5: سْكَنْدَر وريس آخر؛ مطابقتهما بالرواية المحلية [VERIFY]",
+    "S6: باريسو دو لا فاليت يطارد القادس",
+    "S7: اشتباكات متكررة وإصابة لا فاليت",
+    "S8: حوار إسكندر [DRAMATIC_RECONSTRUCTION]",
+    "S9: غرق الريّسين عند محاولة بلوغ الساحل وفق فيرتو",
+    "S10: رد فعل قائد تاجوراء [DRAMATIC_RECONSTRUCTION]"
+  ],
+  "title_overlay": [
+    "كوكسيدوبولو: شيطان تاجوراء",
+    "الحلقة الثانية: رواية زوارة"
+  ],
+  "title_overlay_timing": "صغير أعلى الشاشة أثناء H وS1 (0-8 ث)، بلا بطاقة عنوان بطيئة",
+  "disclaimer": "هذه الشخصية مستوحاة من قائد تاجوراء الذي ذكرته المصادر (1531-1536)، وما عدا ذلك تصوّر فني",
+  "disclaimer_timing": "سطر صغير أسفل العنوان أثناء H وS1",
+  "hook_text": "مطاردة بحرية... ونهاية عند زوارة!",
+  "hook_text_words": [
+    "مطاردة",
+    "بحرية...",
+    "ونهاية",
+    "عند",
+    "زوارة!"
+  ],
+  "name_cards": {
+    "S1": "سْكَنْدَر — قرصان كما يصفه فيرتو"
+  },
+  "year_overlay": {
+    "S1": "1531"
+  },
+  "end_card": [
+    "الحلقة القادمة: ثأر تاجوراء",
+    "دم زوارة لن يذهب هدراً.",
+    "تابعنا لتعرف كيف ردّ قائد تاجوراء"
+  ],
+  "end_card_teaser": "دم زوارة لن يذهب هدراً.",
+  "end_card_teaser_diacritized": "دَمُ زُوَارَةَ لَنْ يَذْهَبَ هَدْرًا.",
+  "lines": [
+    {
+      "shot": "H",
+      "speaker": "narrator",
+      "text": "مطاردة بحرية... ونهاية عند زوارة!",
+      "text_diacritized": "مُطَارَدَةٌ بَحْرِيَّةٌ... وَنِهَايَةٌ عِنْدَ زُوَارَةَ!",
+      "caption": "مطاردة بحرية... ونهاية عند زوارة",
+      "caption_words": [
+        "مطاردة",
+        "بحرية...",
+        "ونهاية",
+        "عند",
+        "زوارة!"
+      ],
+      "words": 5,
+      "est_seconds": 2.4
+    },
+    {
+      "shot": "S1",
+      "speaker": "narrator",
+      "text": "يسجل فيرتو مطاردة قادس سْكَنْدَر نحو زوارة.",
+      "text_diacritized": "يُسَجِّلُ فِيرْتُو مُطَارَدَةَ قَادِسِ سْكَنْدَر نَحْوَ زُوَارَةَ.",
+      "caption": "1531: مطاردة قادس سْكَنْدَر",
+      "caption_words": [
+        "1531:",
+        "مطاردة",
+        "قادس",
+        "سْكَنْدَر"
+      ],
+      "words": 7,
+      "est_seconds": 3.2
+    },
+    {
+      "shot": "S2",
+      "speaker": "narrator",
+      "text": "والفرسان يحكمون طرابلس... على مرمى البصر.",
+      "text_diacritized": "وَالْفُرْسَانُ يَحْكُمُونَ طَرَابُلُسَ... عَلَى مَرْمَى الْبَصَرِ.",
+      "caption": "فرسان القديس يوحنا يحكمون طرابلس",
+      "caption_words": [
+        "فرسان",
+        "مالطا",
+        "يحكمون",
+        "طرابلس"
+      ],
+      "words": 6,
+      "est_seconds": 2.8
+    },
+    {
+      "shot": "S3",
+      "speaker": "hero",
+      "text": "طرابلس لن تبقى لهم... أقسم بالله!",
+      "text_diacritized": "طَرَابُلُسُ لَنْ تَبْقَى لَهُمْ... أُقْسِمُ بِاللَّهِ!",
+      "caption": "طرابلس لن تبقى لهم!",
+      "caption_words": [
+        "طرابلس",
+        "لن",
+        "تبقى",
+        "لهم!"
+      ],
+      "words": 6,
+      "est_seconds": 2.8,
+      "evidence_status": "DRAMATIC_RECONSTRUCTION"
+    },
+    {
+      "shot": "S4",
+      "speaker": "narrator",
+      "text": "وتتكرر المواجهات البحرية بين الطرفين.",
+      "text_diacritized": "وَتَتَكَرَّرُ الْمُوَاجَهَاتُ الْبَحْرِيَّةُ بَيْنَ الطَّرَفَيْنِ.",
+      "caption": "تتكرر المواجهات البحرية",
+      "caption_words": [
+        "تتكرر",
+        "المواجهات",
+        "البحرية"
+      ],
+      "words": 5,
+      "est_seconds": 2.7,
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "shot": "S5",
+      "speaker": "narrator",
+      "text": "ويذكر فيرتو سْكَنْدَر وريساً آخر نحو زوارة.",
+      "text_diacritized": "وَيَذْكُرُ فِيرْتُو سْكَنْدَر وَرَيِّسًا آخَرَ نَحْوَ زُوَارَةَ.",
+      "caption": "سْكَنْدَر وريس آخر نحو زوارة",
+      "caption_words": [
+        "سْكَنْدَر",
+        "وريس",
+        "آخر",
+        "نحو",
+        "زوارة"
+      ],
+      "words": 7,
+      "est_seconds": 3
+    },
+    {
+      "shot": "S6",
+      "speaker": "narrator",
+      "text": "يطاردهما باريسو دو لا فاليت.",
+      "text_diacritized": "يُطَارِدُهُمَا بَارِيسُو دُو لَا فَالِيت.",
+      "caption": "لا فاليت يطارد القادس",
+      "caption_words": [
+        "لا",
+        "فاليت",
+        "يطارد",
+        "القادس"
+      ],
+      "words": 5,
+      "est_seconds": 2.4
+    },
+    {
+      "shot": "S7",
+      "speaker": "narrator",
+      "text": "تتكرر المواجهة... ويُصاب لا فاليت.",
+      "text_diacritized": "تَتَكَرَّرُ الْمُوَاجَهَةُ... وَيُصَابُ لَا فَالِيت.",
+      "caption": "اشتباكات وإصابة لا فاليت",
+      "caption_words": [
+        "اشتباكات",
+        "وإصابة",
+        "لا",
+        "فاليت"
+      ],
+      "words": 5,
+      "est_seconds": 2.5
+    },
+    {
+      "shot": "S8",
+      "speaker": "iskender",
+      "text": "لن نسلّم البحر... ولو متنا عليه!",
+      "text_diacritized": "لَنْ نُسَلِّمَ الْبَحْرَ... وَلَوْ مُتْنَا عَلَيْهِ!",
+      "caption": "لن نسلم البحر ولو متنا!",
+      "caption_words": [
+        "لن",
+        "نسلم",
+        "البحر",
+        "ولو",
+        "متنا!"
+      ],
+      "words": 6,
+      "est_seconds": 2.8,
+      "evidence_status": "DRAMATIC_RECONSTRUCTION"
+    },
+    {
+      "shot": "S9",
+      "speaker": "narrator",
+      "text": "غرق الريّسان وهما يحاولان بلوغ الساحل.",
+      "text_diacritized": "غَرِقَ الرَّيِّسَانِ وَهُمَا يُحَاوِلَانِ بُلُوغَ السَّاحِلِ.",
+      "caption": "غرق الريّسين عند الساحل",
+      "caption_words": [
+        "غرق",
+        "الريّسين",
+        "عند",
+        "الساحل"
+      ],
+      "words": 6,
+      "est_seconds": 2.8,
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "shot": "S10",
+      "speaker": "hero",
+      "text": "أنا لم أنسَ زوارة... والثأر قادم.",
+      "text_diacritized": "أَنَا لَمْ أَنْسَ زُوَارَةَ... وَالثَّأْرُ قَادِمٌ.",
+      "caption": "قائد تاجوراء لم ينس... الثأر قادم",
+      "caption_words": [
+        "قائد",
+        "تاجوراء",
+        "لم",
+        "ينس...",
+        "الثأر",
+        "قادم"
+      ],
+      "words": 6,
+      "est_seconds": 2.8,
+      "evidence_status": "DRAMATIC_RECONSTRUCTION"
+    }
+  ],
+  "self_review": {
+    "hook_spoken_words": 5,
+    "hook_spoken_seconds": 2.4,
+    "hook_text_words": 5,
+    "max_words": 7,
+    "max_est_seconds": 3.2,
+    "s10_words": 6,
+    "max_caption_words": 6,
+    "total_spoken_words": 64,
+    "dialogue_lines": 3,
+    "dialogue_shots": [
+      "S3",
+      "S8",
+      "S10"
+    ],
+    "all_within_limits": true,
+    "hook_strength": "مطاردة بحرية يصفها فيرتو، مع سؤال بصري عن نهايتها عند زوارة.",
+    "open_loop": "H يفتتح بالمطاردة؛ S1-S7 تعرض تسلسل المطاردة والاشتباكات؛ S9 يكشف نهاية الريّسين.",
+    "structure": "مطاردة (H-S1) ← تعقيد واشتباكات (S2-S7) ← حوار درامي (S8) ← غرق الريّسين وفق فيرتو (S9) ← معلّق متخيّل (S10).",
+    "cliffhanger": "S10 على لسان البطل: لم أنسَ زوارة والثأر قادم؛ بطاقة النهاية «ثأر تاجوراء» وسؤال كيف ردّ القائد يدفعان للمتابعة دون وعد مبالغ.",
+    "notes": "مصدر فيرتو فُحص من النسخة الرقمية الأصلية: ج3، الكتاب العاشر، ص169–170. لا يوجد في هذا الموضع ما يثبت إرسال بربروس لخير الدين القرماني إلى تاجوراء. مطابقة Scander بإسكندر ريس تحتاج تحقيقاً. الحوار الشخصي ورد فعل قائد تاجوراء [DRAMATIC_RECONSTRUCTION]."
+  },
+  "source": "Vertot, Histoire des Chevaliers Hospitaliers..., édition Paris, 1726, Tome III, Livre X, pp. 169–170 (e-rara digital copy): Scander, described as a famous corsair, and another Rais attempt to reach Zoara; Parisot de la Valette pursues them; after repeated engagements, the two Rais drown while trying to reach shore. The source does not identify the second Rais by name and does not independently establish that Scander is the local Iskender Reis.",
+  "end_card_citation_pending": {
+    "text": [
+      "فيرتو، ج3، الكتاب العاشر، ص169–170 (طبعة 1726)"
+    ],
+    "status": "[VERIFY] hidden from screen by director decision 2026-12-09 until page image checked (conflict: Tome III pp.169-170 vs X pp.93-94)"
+  }
+}

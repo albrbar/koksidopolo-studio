@@ -1,0 +1,164 @@
+{
+  "title": "كوكسيدوبولو: شيطان تاجوراء — الحلقة الثانية: رواية زوارة",
+  "output": "ep02-zuwara-v2.mp4",
+  "assembler": "production/ep02/assemble.py",
+  "spec": "1080x1920, 30fps, 60s, Amiri, CC0 SFX, © line",
+  "copyright": "جميع الحقوق محفوظة © مؤسسة قمت – د. رجب البربار",
+  "shots": [
+    {
+      "id": "H",
+      "start": 0,
+      "dur": 3,
+      "anim": "production/ep02/anim/H.mp4",
+      "master": "production/ep02/frames/H.jpg",
+      "source_upload": "fef78d10-image.jpg",
+      "beat": "HOOK: معركة بحرية منسية أمام زوارة",
+      "asset_status": "missing_in_repo",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "S1",
+      "start": 3,
+      "dur": 5,
+      "anim": "production/ep02/anim/S1.mp4",
+      "master": "production/ep02/frames/S1.jpg",
+      "source_upload": "f77053a6-image.jpg",
+      "beat": "1531: رواية فيرتو عن مطاردة قادس سْكَنْدَر نحو زوارة",
+      "asset_status": "missing_in_repo",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "S2",
+      "start": 8,
+      "dur": 5,
+      "anim": "production/ep02/anim/S2.mp4",
+      "master": "production/ep02/frames/S2.jpg",
+      "source_upload": "8d30678a-image.jpg",
+      "beat": "قائد تاجوراء، والفرسان على مرمى البصر في طرابلس",
+      "asset_status": "missing_in_repo",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "S3",
+      "start": 13,
+      "dur": 5,
+      "anim": "production/ep02/anim/S3.mp4",
+      "master": "production/ep02/frames/S3.jpg",
+      "source_upload": "68393698-image.jpg",
+      "beat": "يراقب قلعة طرابلس في يد الفرسان",
+      "asset_status": "missing_in_repo",
+      "evidence_status": "DRAMATIC_RECONSTRUCTION"
+    },
+    {
+      "id": "S4",
+      "start": 18,
+      "dur": 5,
+      "anim": "production/ep02/anim/S4.mp4",
+      "master": "production/ep02/frames/S4.jpg",
+      "source_upload": "5196317c-image.jpg",
+      "beat": "قوادس تاجوراء تغير على سفن الفرسان",
+      "asset_status": "missing_in_repo",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "S5",
+      "start": 23,
+      "dur": 5,
+      "anim": "production/ep02/anim/S5.mp4",
+      "master": "production/ep02/frames/S5.jpg",
+      "source_upload": "990753a1-image.jpg",
+      "beat": "سْكَنْدَر وريس آخر كما يسميهما فيرتو؛ مطابقتهما بالرواية المحلية [VERIFY]",
+      "asset_status": "missing_in_repo",
+      "evidence_status": "VERIFY"
+    },
+    {
+      "id": "S6",
+      "start": 28,
+      "dur": 5,
+      "anim": "production/ep02/anim/S6.mp4",
+      "master": "production/ep02/frames/S6.jpg",
+      "source_upload": "b2f9458b-image.jpg",
+      "beat": "مطاردة باريسو دو لا فاليت لقادس سْكَنْدَر",
+      "asset_status": "missing_in_repo",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "S7",
+      "start": 33,
+      "dur": 5,
+      "anim": "production/ep02/anim/S7.mp4",
+      "master": "production/ep02/frames/S7.jpg",
+      "source_upload": "fef78d10-image.jpg",
+      "beat": "اشتباكات متكررة وإصابة لا فاليت",
+      "asset_status": "missing_in_repo",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "S8",
+      "start": 38,
+      "dur": 5,
+      "anim": "production/ep02/anim/S8.mp4",
+      "master": "production/ep02/frames/S8.jpg",
+      "source_upload": "e3bc5565-image.jpg",
+      "beat": "إسكندر: لن نسلّم البحر ولو متنا عليه",
+      "asset_status": "missing_in_repo",
+      "evidence_status": "DRAMATIC_RECONSTRUCTION"
+    },
+    {
+      "id": "S9",
+      "start": 43,
+      "dur": 5,
+      "anim": "production/ep02/anim/S9.mp4",
+      "master": "production/ep02/frames/S9.jpg",
+      "source_upload": "cbed3b8c-image.jpg",
+      "beat": "غرق الريّسين عند محاولة بلوغ الساحل وفق فيرتو",
+      "asset_status": "missing_in_repo",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "S10",
+      "start": 48,
+      "dur": 5,
+      "anim": "production/ep02/anim/S10.mp4",
+      "master": "production/ep02/frames/S10.jpg",
+      "source_upload": "cdc17908-image.jpg",
+      "beat": "CLIFFHANGER: قائد تاجوراء لم ينسَ... الثأر قادم",
+      "asset_status": "missing_in_repo",
+      "evidence_status": "DRAMATIC_RECONSTRUCTION"
+    }
+  ],
+  "end_card": {
+    "start": 53,
+    "dur": 7,
+    "lines": [
+      "الحلقة القادمة: ثأر تاجوراء",
+      "تابع لتعرف كيف ردّ قائد تاجوراء"
+    ]
+  },
+  "audio": {
+    "vo": "production/ep02/vo/<id>.wav + vo_manifest.json",
+    "bed": "production/ep02/agent2_sound_bed.wav",
+    "status": "missing_in_repo"
+  },
+  "production_status": {
+    "updated": "2026-12-09",
+    "code": "ready (assemble.py, make_masters.py, parallax_shots.py)",
+    "assets": "none in repo or Box: 10 source paintings were session uploads (gitignored media); frames/, anim/, vo/, sound bed not committed",
+    "blocked_on": "director re-upload of the 10 ep02 source paintings; separate verification of Scander = Iskender Reis and Qaraman appointment claim.",
+    "script_flags": [
+      "[SOURCE_VERIFIED] Vertot 1726, Tome III, Livre X, pp.169–170: Scander + another Rais, pursuit by Parisot de la Valette, and drowning of both Rais while trying to reach shore.",
+      "[VERIFY] The source does not name the second Rais and does not conclusively identify Scander with the locally remembered Iskender Reis.",
+      "[VERIFY] The claim that Barbarossa sent Khayr al-Din Qaraman to Tajura is unsupported by the cited Vertot passage; remove as fact until a source is found.",
+      "[DRAMATIC_RECONSTRUCTION] Hero dialogue, personal confrontation, and Koksidopolo's response.",
+      "Visual H/S7: Order of St John emblem should be white cross on red field."
+    ],
+    "source_verified": "Vertot, 1726 edition, Tome III, Livre X, pp.169–170; digital copy at e-rara.ch."
+  },
+  "history_rules": [
+    "1531 chronology: cite the Vertot passage in Tome III, Livre X, pp.169–170 (1726 edition).",
+    "Vertot names Scander and another Rais; do not equate Scander with local Iskender Reis without corroboration.",
+    "Vertot describes pursuit by Parisot de la Valette and the drowning of the two Rais as they attempted to reach shore.",
+    "Do not claim Barbarossa dispatched Khayr al-Din Qaraman without independent evidence.",
+    "Any invented dialogue or reaction is tagged [DRAMATIC_RECONSTRUCTION]."
+  ]
+}

@@ -1,47 +1,237 @@
 {
   "title": "الحلقة 1 - البدايات (1510)",
-  "output": "ep01-bidayat.mp4",
+  "output": "ep01-bidayat-v5.mp4",
   "crossfade": 0,
   "transition": "fade",
   "open_card": {
     "dur": 5,
     "lines": [
-      ["كوكسيدوبولو: شيطان تاجوراء", 78],
-      ["الحلقة الأولى - البدايات", 52],
-      ["دراما تاريخية مستوحاة من أحداث حقيقية", 38],
-      ["هذه الشخصية مستوحاة من قائد تاجوراء الذي ذكرته المصادر (1531-1536)", 30],
-      ["وما عدا ذلك تصوّر فني", 30]
+      [
+        "كوكسيدوبولو: شيطان تاجوراء",
+        78
+      ],
+      [
+        "الحلقة الأولى - البدايات",
+        52
+      ],
+      [
+        "دراما تاريخية مستوحاة من أحداث حقيقية",
+        38
+      ],
+      [
+        "هذه الشخصية مستوحاة من قائد تاجوراء الذي ذكرته المصادر (1531–1536)، وما عدا ذلك تصوّر فني.",
+        30
+      ]
     ]
   },
   "voiceover": [
-    {"file": "vo/vo02.mp3", "at": 5.0, "vol": 1.0},
-    {"file": "vo/vo03.mp3", "at": 10.0, "vol": 1.0},
-    {"file": "vo/vo04.mp3", "at": 15.0, "vol": 1.0},
-    {"file": "vo/vo05.mp3", "at": 20.0, "vol": 1.0},
-    {"file": "vo/vo06.mp3", "at": 25.0, "vol": 1.0},
-    {"file": "vo/vo07.mp3", "at": 30.0, "vol": 1.0},
-    {"file": "vo/vo08.mp3", "at": 35.0, "vol": 1.0},
-    {"file": "vo/vo09.mp3", "at": 40.0, "vol": 1.0},
-    {"file": "vo/vo10.mp3", "at": 45.0, "vol": 1.0},
-    {"file": "vo/vo11.mp3", "at": 50.0, "vol": 1.0}
+    {
+      "file": "vo/vo_5-55.wav",
+      "at": 5,
+      "vol": 1
+    }
   ],
   "shots": [
-    {"src": "shots/1000164334_w_jygM.jpg", "dur": 5, "note": "02 hero"},
-    {"src": "shots/1000164335_H0EgzD.jpg", "dur": 5, "note": "03 Tripoli burning 1510"},
-    {"src": "shots/s336.jpg", "dur": 5, "note": "04 A: deck, captain at the rail (1000164336)"},
-    {"src": "shots/s337.jpg", "dur": 5, "note": "05 B: crew oath (1000164337 cropped from phone screenshot; stand-in)"},
-    {"src": "shots/1000164334_w_jygM.jpg", "dur": 5, "note": "06 hero at dawn (reused; no separate dawn image)"},
-    {"src": "shots/1000164341_ou_9f1.png", "dur": 5, "note": "07 C: map by lantern"},
-    {"src": "shots/1000164343_uPU9dQ.png", "dur": 5, "note": "08 knights ship boarding"},
-    {"src": "shots/1000164344_I2hmaA.png", "dur": 5, "note": "09 D: crescent flag"},
-    {"src": "shots/1000164342_-wjeKD.png", "dur": 5, "note": "10 E: return to harbor"},
-    {"src": "shots/1000164342_-wjeKD.png", "dur": 5, "note": "11 market walk (reused coast image; no market image yet)"}
+    {
+      "src": "shots/e01_02_seated_burning_city.jpg",
+      "dur": 5,
+      "note": "vo02 1510 Tripoli falls"
+    },
+    {
+      "src": "shots/e01_03_beach_burning_ships.jpg",
+      "dur": 5,
+      "note": "vo03 city burns, sea watches"
+    },
+    {
+      "src": "shots/e01_04_aruj_boat.jpg",
+      "dur": 5,
+      "note": "vo04 red-bearded captain (Aruj)"
+    },
+    {
+      "src": "shots/e01_05_camp_night.jpg",
+      "dur": 5,
+      "note": "vo05 oath by the fire"
+    },
+    {
+      "src": "shots/e01_06_cliff_sunset.jpg",
+      "dur": 5,
+      "note": "vo06 stands facing the sea"
+    },
+    {
+      "src": "shots/e01_07_storm_lanterns.jpg",
+      "dur": 5,
+      "note": "vo07 lantern light (no map image yet)"
+    },
+    {
+      "src": "shots/e01_08_boarding_shout.jpg",
+      "dur": 5,
+      "note": "vo08 attack on the knights' ship",
+      "sfx": [
+        {
+          "file": "audioldm/warcry.mp3",
+          "at": 0.3,
+          "vol": 0.5
+        },
+        {
+          "file": "audioldm/swords.mp3",
+          "at": 1.5,
+          "vol": 0.45
+        }
+      ]
+    },
+    {
+      "src": "shots/e01_09_galley_crescent.jpg",
+      "dur": 5,
+      "note": "vo09 crescent banner (landscape, blurred fill)"
+    },
+    {
+      "src": "shots/e01_10_fleet_command.jpg",
+      "dur": 5,
+      "note": "vo10 back with the fleet"
+    },
+    {
+      "src": "shots/e01_11_axe_raised.jpg",
+      "dur": 5,
+      "note": "vo11 walks as a leader"
+    }
   ],
   "end_card": {
     "dur": 5,
     "lines": [
-      ["الحلقة القادمة: الإغارة الأولى", 60],
-      ["تابعونا", 44]
+      [
+        "الحلقة القادمة: الإغارة الأولى",
+        60
+      ],
+      [
+        "عرفوا اسمه... وغدًا يعرفون غضبه.",
+        44
+      ],
+      [
+        "تابعونا",
+        44
+      ]
     ]
+  },
+  "ambience": [
+    {
+      "file": "audioldm/waves.mp3",
+      "vol": 0.22
+    }
+  ],
+  "production_status": {
+    "updated": "2026-12-09",
+    "current_build": "ep01-bidayat-v4.mp4 (موجود محلياً حسب تقرير الوكيل؛ لم يُفحص الملف هنا)",
+    "target": "ep01-bidayat-v5.mp4",
+    "spec": "1080x1920, 30fps, 60s, © line",
+    "gaps": [
+      {
+        "id": "G1",
+        "shots": "10-11 (45-55s)",
+        "issue": "e01_10/e01_11 duplicated and off-period (Tajura notables painting)",
+        "fix": "replace with Canva MAHcpt7I_8U, MAHcpiUi1G8, MAHcpjq5Hrc, MAHcpsC4ZOQ / VAHcporJSWg, VAHcphCvB3k",
+        "blocked_on": "export/retrieval of the four original Canva images and two 5-second videos into the local production workspace; Canva metadata access verified, binary retrieval not available through current action"
+      },
+      {
+        "id": "G2",
+        "shots": "06 (25-30s)",
+        "issue": "repeats shot 02",
+        "fix": "recrop + reverse move, or Canva replacement",
+        "blocked_on": "none if recrop; asset if replacement"
+      },
+      {
+        "id": "G3",
+        "shots": "open_card",
+        "issue": "نص بطاقة U2 مثبت في STATUS.md والسيناريو؛ يلزم التحقق من ظهوره في الرندر",
+        "blocked_on": "فحص الرندر بعد توفر الأصول"
+      }
+    ],
+    "history_rules": [
+      "pre-1530: Knights of St John / Rhodes only, never Malta",
+      "Aruj allowed in 1510",
+      "Koksidopolo = dramatic name inspired by Cacciadiabolo"
+    ],
+    "notes": [
+      "لا يُنسب اسم كوكسيدوبولو إلى الفرسان؛ الاسم فني مستوحى من Cacciadiabolo.",
+      "الشاب ذو القلنسوة والحوار واللقاء والقتال إعادة بناء درامية.",
+      "1510: فرسان القديس يوحنا/رودس، لا فرسان مالطا.",
+      "المخرج لم يعتمد الحلقة نهائياً؛ v5 هدف إنتاج لا ملف منجز."
+    ],
+    "canva_assets": {
+      "status": "verified_in_connected_canva_account_not_retrieved_to_local_pipeline",
+      "images": [
+        {
+          "id": "MAHcpt7I_8U",
+          "width": 944,
+          "height": 1680,
+          "tags": [
+            "ship",
+            "sea",
+            "boat",
+            "ocean",
+            "historic",
+            "sunset",
+            "vessel"
+          ]
+        },
+        {
+          "id": "MAHcpiUi1G8",
+          "width": 944,
+          "height": 1680,
+          "tags": [
+            "boat",
+            "sword",
+            "ship",
+            "historic",
+            "battle",
+            "sea"
+          ]
+        },
+        {
+          "id": "MAHcpjq5Hrc",
+          "width": 944,
+          "height": 1680,
+          "tags": [
+            "sea",
+            "historic",
+            "sword",
+            "boat",
+            "ancient",
+            "ship",
+            "painted"
+          ]
+        },
+        {
+          "id": "MAHcpsC4ZOQ",
+          "width": 944,
+          "height": 1680,
+          "tags": [
+            "boat",
+            "historic",
+            "sea",
+            "tradition",
+            "ship",
+            "travel",
+            "ancient"
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "id": "VAHcporJSWg",
+          "name": "Koksidopolo 01 harbor.mp4",
+          "width": 768,
+          "height": 1344,
+          "duration_seconds": 5
+        },
+        {
+          "id": "VAHcphCvB3k",
+          "name": "Koksidopolo 02 galley dawn.mp4",
+          "width": 768,
+          "height": 1344,
+          "duration_seconds": 5
+        }
+      ]
+    },
+    "canonical_renderer": "production/ep01/assemble.py (reads agent1_script.json); this manifest drives legacy pipeline/episode.py only — shot notes vo02..vo11 are v3-era and do not match script S1..S10"
   }
 }

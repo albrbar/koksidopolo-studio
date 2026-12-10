@@ -13,7 +13,7 @@ H.264/AAC MP4 ready for TikTok / Reels / Shorts.
 Manifest keys used here: title, output, crossfade (0 = hard cuts), transition,
 open_card, shots[], voiceover[] ({file, at, vol}), ambience[], end_card.
 
-All rights reserved (c) Qumt Foundation - Dr. Rajab Al-Barbar
+All rights reserved © Qumt Foundation - Dr. Rajab Al-Barbar
 """
 import json, os, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFont
@@ -21,7 +21,7 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 W, H, FPS = 1080, 1920, 30
 FONT = os.path.join(ROOT, 'assets/fonts/Amiri-Bold.ttf')
-COPYRIGHT = 'جميع الحقوق محفوظة (c) مؤسسة قمت - د. رجب البربار'
+COPYRIGHT = 'جميع الحقوق محفوظة © مؤسسة قمت – د. رجب البربار'  # Amiri renders ©; never replace with (c)
 IMG_EXT = ('.jpg', '.jpeg', '.png', '.webp')
 
 
@@ -39,6 +39,8 @@ def text_png(path, lines, bg=(8, 6, 5, 255), size=(W, H), bottom=False):
     y = (size[1] - sum(gap)) / 2 + gap[0] / 2 if not bottom else size[1] - sum(gap) - 40
     for (t, s, c), g in zip(lines, gap):
         f = ImageFont.truetype(FONT, s)
+        while s > 18 and d.textlength(t, font=f, direction='rtl', language='ar') > size[0] - 80:
+            s -= 2; f = ImageFont.truetype(FONT, s)  # auto-fit long lines
         d.text((size[0] / 2, y), t, font=f, fill=c, anchor='mm',
                direction='rtl', language='ar', stroke_width=2 if bottom else 0,
                stroke_fill=(0, 0, 0))
@@ -51,6 +53,19 @@ def card_clip(out, lines, dur):
     text_png(png, lines)
     run(['ffmpeg', '-y', '-loop', '1', '-i', png, '-t', str(dur), '-r', str(FPS),
          '-vf', f'fade=in:0:{FPS//2},format=yuv420p', '-c:v', 'libx264', '-crf', '18', out])
+
+
+def card_over_clip(out, lines, dur, bg_img, sigma=28, brightness=-0.28):
+    """Card text over a blurred, darkened, slowly moving painting (no black screen, motion from frame 0)."""
+    png = out + '.png'
+    text_png(png, lines, bg=(0, 0, 0, 0))
+    n = int(round(dur * FPS))
+    vf = (f'[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},'
+          f"zoompan=z='1.04+0.06*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s={W}x{H}:fps={FPS},"
+          f'gblur=sigma={sigma},eq=brightness={brightness}:saturation=0.8,setsar=1[b];'
+          f'[b][1:v]overlay=0:0,format=yuv420p[v]')
+    run(['ffmpeg', '-y', '-loop', '1', '-i', bg_img, '-loop', '1', '-i', png, '-t', str(dur),
+         '-filter_complex', vf, '-map', '[v]', '-r', str(FPS), '-c:v', 'libx264', '-crf', '18', out])
 
 
 def shot_clip(src, out, dur):

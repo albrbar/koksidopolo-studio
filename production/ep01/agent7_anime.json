@@ -1,0 +1,108 @@
+{
+ "copyright": "جميع الحقوق محفوظة © مؤسسة قمت – د. رجب البربار",
+ "agent": "Agent 7 - anime/manga director",
+ "critique": "Strong three-act arc (fall, gathering, assault, naming) but S1-S6 are all slow stills with similar Ken Burns motion and the cast is never identified on screen, so a viewer cannot tell Aruj from Khayr al-Din. Treatment: name plates on each character's first appearance (S3, S4, S5) so the audience is oriented before the action; keep S1, S2, S6, S9, S10 clean (S10 already carries the title reveal in its caption, a card there would step on it). Spend the anime energy only on the climax: focus lines on the hero's battle cry (S7) and one impact frame on the iron-meets-iron clash (S8 @2.0 s, synced with Agent 3's lightning + impact shake). 5 treatments total; no freeze or panel split (S6 blurred-fill and short shots would make a split look cramped).",
+ "treatments_per_shot": {
+  "S1": "none",
+  "S2": "none",
+  "S3": "name card",
+  "S4": "name card",
+  "S5": "name card",
+  "S6": "none",
+  "S7": "focus/speed lines",
+  "S8": "impact frame",
+  "S9": "none",
+  "S10": "none (caption reveals the name)"
+ },
+ "overlays": [
+  {
+   "shot": "S3",
+   "type": "name_card",
+   "asset": "production/ep01/anime/namecard_S3.png",
+   "start_in_shot_s": 0.6,
+   "end_in_shot_s": 3.4,
+   "x": 0,
+   "y": 0,
+   "global_s": [
+    15.6,
+    18.4
+   ],
+   "note": "band y~725-875 under the beard: face spans y~140-680 so the 180-700 zone was impossible without covering the face"
+  },
+  {
+   "shot": "S4",
+   "type": "name_card",
+   "asset": "production/ep01/anime/namecard_S4.png",
+   "start_in_shot_s": 0.8,
+   "end_in_shot_s": 3.6,
+   "x": 0,
+   "y": 0,
+   "global_s": [
+    20.8,
+    23.6
+   ],
+   "note": "band from left edge y~325-475, clear of face (y~698) and the flag"
+  },
+  {
+   "shot": "S5",
+   "type": "name_card",
+   "asset": "production/ep01/anime/namecard_S5.png",
+   "start_in_shot_s": 0.6,
+   "end_in_shot_s": 3.4,
+   "x": 0,
+   "y": 0,
+   "global_s": [
+    25.6,
+    28.4
+   ],
+   "note": "band from right edge y~395-545, right of the face (x~278,y~261), above the sailor's head"
+  },
+  {
+   "shot": "S7",
+   "type": "speed_lines",
+   "asset": "production/ep01/anime/speed_S7/speed_%02d.png",
+   "frames": 16,
+   "fps": 30,
+   "loop": true,
+   "start_in_shot_s": 0.5,
+   "end_in_shot_s": 2.2,
+   "x": 0,
+   "y": 0,
+   "global_s": [
+    35.5,
+    37.2
+   ],
+   "center_px": [
+    471,
+    589
+   ],
+   "note": "radiates from the shouting face; clear ellipse keeps face visible; alpha fades to 0 above y=1500"
+  },
+  {
+   "shot": "S8",
+   "type": "impact",
+   "asset": null,
+   "start_in_shot_s": 2.0,
+   "end_in_shot_s": 2.1,
+   "x": 0,
+   "y": 0,
+   "global_s": [
+    42.0,
+    42.1
+   ],
+   "n_frames": 3,
+   "ffmpeg_filter": "hue=s=0:enable='between(t,41.9850,42.0150)',lutrgb=r='if(gt(val,110),0,255)':g='if(gt(val,110),0,255)':b='if(gt(val,110),0,255)':enable='between(t,41.9850,42.0150)',eq=contrast=2.2:saturation=1.6:enable='between(t,42.0183,42.0483)',lutrgb=r='trunc(val/64)*85':g='trunc(val/64)*85':b='trunc(val/64)*85':enable='between(t,42.0183,42.0483)',hue=s=0:enable='between(t,42.0517,42.0817)',lutrgb=r='if(gt(val,110),0,255)':g='if(gt(val,110),0,255)':b='if(gt(val,110),0,255)':enable='between(t,42.0517,42.0817)'",
+   "ffmpeg_filter_shot_local": "hue=s=0:enable='between(t,1.9850,2.0150)',lutrgb=r='if(gt(val,110),0,255)':g='if(gt(val,110),0,255)':b='if(gt(val,110),0,255)':enable='between(t,1.9850,2.0150)',eq=contrast=2.2:saturation=1.6:enable='between(t,2.0183,2.0483)',lutrgb=r='trunc(val/64)*85':g='trunc(val/64)*85':b='trunc(val/64)*85':enable='between(t,2.0183,2.0483)',hue=s=0:enable='between(t,2.0517,2.0817)',lutrgb=r='if(gt(val,110),0,255)':g='if(gt(val,110),0,255)':b='if(gt(val,110),0,255)':enable='between(t,2.0517,2.0817)'",
+   "note": "apply to the picture BEFORE caption/copyright overlays so text is never inverted; global_s assumes the S8 clip starts at 40 s on the master timeline (use the shot_local version on the per-shot clip)"
+  }
+ ],
+ "notes": [
+  "All PNGs are 1080x1920 RGBA, overlay at 0:0 with enable='between(t,A,B)' using global_s.",
+  "Speed lines input: -framerate 30 -stream_loop -1 -i speed_S7/speed_%02d.png, then overlay=0:0:shortest=0:enable=...; or overlay with -itsoffset 35.5.",
+  "Optional 6-frame fade on cards: [n]format=rgba,fade=in:st=A:d=0.2:alpha=1,fade=out:st=B-0.2:d=0.2:alpha=1.",
+  "Nothing below y=1500 (captions 1520-1720, copyright >=1770). Arabic shaped via raqm, verified connected RTL in preview_S3/S4/S5.jpg.",
+  "Generic anime language only: no reference to any existing series, studio, character or logo.",
+  "Previews: preview_S3/S4/S5 (cards), preview_S7 (speed frame 00), preview_S8 (impact frames 1-3 + return frame).",
+  "Generator: pipeline/anime.py (name_card, speed_lines, impact_filter, composite_preview)."
+ ]
+}

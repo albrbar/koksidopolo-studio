@@ -1,0 +1,27 @@
+{
+ "agent": "Agent 3 - VISUAL EFFECTS",
+ "copyright": "All rights reserved © Qumt Foundation - Dr. Rajab Al-Barbar",
+ "usage": "pipeline/fx.py: still_cmd(src, out, 5.0, **shots[i]) or build_still_vf(n, W, H, fps, motion, focus, effects, grade, src_size=img.size). Times are seconds from shot start. focus is normalised in the source image (for S6 in the 9:16 plate).",
+ "shots": [
+  {"id": "S1", "motion": "push_in", "focus": [0.45, 0.32], "grade": "fire_warm",
+   "effects": [{"type": "fire_flicker", "strength": 0.03}, "vignette", "grain"]},
+  {"id": "S2", "motion": "pan_left", "focus": [0.4, 0.4], "grade": "fire_warm",
+   "effects": [{"type": "fire_flicker", "strength": 0.04}, {"type": "embers", "density": 0.0008, "opacity": 0.7}, "vignette", "grain"]},
+  {"id": "S3", "motion": "push_in", "focus": [0.5, 0.28], "grade": "night_blue",
+   "effects": [{"type": "fire_flicker", "strength": 0.025}, "vignette", "grain"]},
+  {"id": "S4", "motion": "pull_out", "focus": [0.48, 0.4], "grade": "night_blue",
+   "effects": [{"type": "fire_flicker", "strength": 0.035}, {"type": "shake", "mode": "handheld", "start": 0, "end": 5, "amp": 6}, "vignette", "grain"]},
+  {"id": "S5", "motion": "pan_right", "focus": [0.5, 0.3], "grade": "teal_orange",
+   "effects": ["vignette", "grain"]},
+  {"id": "S6", "landscape_fill": true, "motion": "push_in", "focus": [0.5, 0.5], "grade": "storm_cold",
+   "effects": [{"type": "lightning", "times": [1.4, 3.8]}, {"type": "shake", "mode": "handheld", "start": 0, "end": 5, "amp": 8}, {"type": "rain", "opacity": 0.25}, "vignette", "grain"]},
+  {"id": "S7", "motion": "push_in_fast", "focus": [0.52, 0.3], "grade": "storm_cold",
+   "effects": [{"type": "flash_cut", "dur": 0.3}, {"type": "lightning", "times": [0.6, 3.2]}, {"type": "shake", "mode": "impact", "start": 0.6, "end": 1.8}, {"type": "shake", "mode": "impact", "start": 3.2, "end": 4.4, "amp": 18}, {"type": "rain", "opacity": 0.22}, "vignette", "grain"]},
+  {"id": "S8", "motion": "push_in", "focus": [0.43, 0.38], "grade": "storm_cold",
+   "effects": [{"type": "shake", "mode": "handheld", "start": 0, "end": 5, "amp": 10}, {"type": "lightning", "times": [2.0], "strength": 0.45}, {"type": "shake", "mode": "impact", "start": 2.0, "end": 3.0, "amp": 22}, "vignette", "grain"]},
+  {"id": "S9", "motion": "pan_up", "focus": [0.5, 0.5], "grade": "fire_warm",
+   "effects": [{"type": "fire_flicker", "strength": 0.04}, {"type": "embers", "density": 0.0018}, "vignette", "grain"]},
+  {"id": "S10", "motion": "push_in", "focus": [0.6, 0.3], "grade": "golden_hour",
+   "effects": [{"type": "embers", "density": 0.0004, "opacity": 0.5}, "vignette", "grain"]}
+ ]
+}

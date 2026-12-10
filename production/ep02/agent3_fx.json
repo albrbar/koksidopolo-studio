@@ -1,0 +1,289 @@
+{
+ "agent": "Agent 3 - VISUAL EFFECTS (ep02, combined cinematographer/animator/VFX)",
+ "copyright": "All rights reserved © Qumt Foundation - Dr. Rajab Al-Barbar",
+ "usage": "Apply on top of the parallax clip: vf = fx.build_video_vf(1080, 1920, 30, effects, grade, dur); ffmpeg -i anim/<id>.mp4 -vf \"$vf\" -c:v libx264 -crf 18 -an out.mp4. dur = clip length (H 3.0, others 5.0). Times are seconds from shot start. No 'shake' effect on H, S4, S6, S7, S8: their parallax clips already shake (parallax_shake_px). motion/focus are informational (the move is baked into the parallax clip). NOTE: graphs with embers/rain (split+blend) emit one frame less (H 89, S3/S4/S6/S7/S8/S9 149); pad with ',tpad=stop_mode=clone:stop=2' appended to vf and cap with -frames:v 90/150.",
+ "shots": [
+  {
+   "id": "H",
+   "dur": 3.0,
+   "motion": "parallax dolly_in fast (ease-out, 20% zoom)",
+   "parallax_shake_px": 5.0,
+   "focus": [
+    0.555,
+    0.31
+   ],
+   "grade": "fire_warm",
+   "effects": [
+    {
+     "type": "fire_flicker",
+     "strength": 0.045
+    },
+    {
+     "type": "embers",
+     "density": 0.0016,
+     "opacity": 0.85
+    },
+    {
+     "type": "lightning",
+     "times": [
+      1.6
+     ],
+     "strength": 0.4
+    },
+    {
+     "type": "vignette",
+     "angle": 0.6
+    },
+    {
+     "type": "grain",
+     "strength": 10
+    }
+   ]
+  },
+  {
+   "id": "S1",
+   "dur": 5.0,
+   "motion": "parallax orbit_right",
+   "parallax_shake_px": 0,
+   "focus": [
+    0.28,
+    0.255
+   ],
+   "grade": "golden_hour",
+   "effects": [
+    "vignette",
+    "grain"
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 5.0,
+   "motion": "parallax dolly_in",
+   "parallax_shake_px": 0,
+   "focus": [
+    0.44,
+    0.27
+   ],
+   "grade": "teal_orange",
+   "effects": [
+    {
+     "type": "fire_flicker",
+     "strength": 0.025
+    },
+    {
+     "type": "vignette",
+     "angle": 0.4
+    },
+    "grain"
+   ],
+   "note": "dark source: lighter vignette"
+  },
+  {
+   "id": "S3",
+   "dur": 5.0,
+   "motion": "parallax orbit_left",
+   "parallax_shake_px": 0,
+   "focus": [
+    0.43,
+    0.245
+   ],
+   "grade": "golden_hour",
+   "effects": [
+    {
+     "type": "embers",
+     "density": 0.0005,
+     "opacity": 0.55
+    },
+    "vignette",
+    "grain"
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 5.0,
+   "motion": "parallax dolly_in storm",
+   "parallax_shake_px": 3.0,
+   "focus": [
+    0.55,
+    0.3
+   ],
+   "grade": "storm_cold",
+   "landscape_fill": true,
+   "effects": [
+    {
+     "type": "lightning",
+     "times": [
+      1.0,
+      3.4
+     ]
+    },
+    {
+     "type": "rain",
+     "opacity": 0.25
+    },
+    "vignette",
+    "grain"
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 5.0,
+   "motion": "parallax dolly_in",
+   "parallax_shake_px": 0,
+   "focus": [
+    0.48,
+    0.31
+   ],
+   "grade": "night_blue",
+   "note": "Iskender name card shot; dark source: lighter vignette",
+   "effects": [
+    {
+     "type": "fire_flicker",
+     "strength": 0.02
+    },
+    {
+     "type": "shake",
+     "mode": "impact",
+     "start": 0.0,
+     "end": 0.6,
+     "amp": 10
+    },
+    {
+     "type": "vignette",
+     "angle": 0.4
+    },
+    "grain"
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 5.0,
+   "motion": "parallax orbit_right storm",
+   "parallax_shake_px": 2.5,
+   "focus": [
+    0.46,
+    0.355
+   ],
+   "grade": "storm_cold",
+   "effects": [
+    {
+     "type": "lightning",
+     "times": [
+      0.7,
+      2.9
+     ]
+    },
+    {
+     "type": "rain",
+     "opacity": 0.22
+    },
+    "vignette",
+    "grain"
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 5.0,
+   "motion": "parallax dolly_in (payoff of H, wider/right side)",
+   "parallax_shake_px": 3.5,
+   "focus": [
+    0.72,
+    0.4
+   ],
+   "grade": "fire_warm",
+   "landscape_fill": true,
+   "effects": [
+    {
+     "type": "flash_cut",
+     "dur": 0.3
+    },
+    {
+     "type": "lightning",
+     "times": [
+      2.4
+     ],
+     "strength": 0.45
+    },
+    {
+     "type": "fire_flicker",
+     "strength": 0.04
+    },
+    {
+     "type": "embers",
+     "density": 0.0015
+    },
+    "vignette",
+    "grain"
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 5.0,
+   "motion": "parallax crane_up",
+   "parallax_shake_px": 1.2,
+   "focus": [
+    0.35,
+    0.385
+   ],
+   "grade": "golden_hour",
+   "effects": [
+    {
+     "type": "embers",
+     "density": 0.0006,
+     "opacity": 0.6
+    },
+    "vignette",
+    "grain"
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 5.0,
+   "motion": "parallax dolly_out slow (mourning), no shake",
+   "parallax_shake_px": 0,
+   "focus": [
+    0.32,
+    0.3
+   ],
+   "grade": "night_blue",
+   "effects": [
+    {
+     "type": "fire_flicker",
+     "strength": 0.035
+    },
+    {
+     "type": "embers",
+     "density": 0.0005,
+     "opacity": 0.5
+    },
+    {
+     "type": "vignette",
+     "angle": 0.65
+    },
+    "grain"
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 5.0,
+   "motion": "parallax dolly_in slow ominous (7%, linear)",
+   "parallax_shake_px": 0,
+   "focus": [
+    0.44,
+    0.3
+   ],
+   "grade": "night_blue",
+   "note": "cold, desaturated night_blue (sat 0.85); no warm FX",
+   "effects": [
+    {
+     "type": "vignette",
+     "angle": 0.65
+    },
+    {
+     "type": "grain",
+     "strength": 8
+    }
+   ]
+  }
+ ]
+}
