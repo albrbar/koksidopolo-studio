@@ -23,7 +23,8 @@ PORTRAIT = {   # (director change 2: 1531 story, no Aruj)
     "S3": c916(0.60 * 1078, 0, 1466, 1078),     # hero on cliff, burning fort right
     "S5": c916(0.50 * 1080, 280, 1580, 1080),   # Iskender close-up (phone crop)
     "S6": c916(0.50 * 1080, 0, 1522, 1080),     # Iskender in storm
-    "S8": c916(0.52 * 1080, 0, 1537, 1080),     # Iskender axe raised
+    "S8": [300, 200, 1031, 1500],               # Iskender axe raised. 06_fixed (2026-12-10): tight crop keeps the
+                                                # left flag group (single crescent, modern style) out of frame
     "S10": c916(0.55 * 1051, 0, 1494, 1051),    # hero camp night
 }
 # Short sources whose face sits high: full-height crop fills the lower 90 % of the
