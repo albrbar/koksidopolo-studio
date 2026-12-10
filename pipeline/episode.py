@@ -55,6 +55,19 @@ def card_clip(out, lines, dur):
          '-vf', f'fade=in:0:{FPS//2},format=yuv420p', '-c:v', 'libx264', '-crf', '18', out])
 
 
+def card_over_clip(out, lines, dur, bg_img, sigma=28, brightness=-0.28):
+    """Card text over a blurred, darkened, slowly moving painting (no black screen, motion from frame 0)."""
+    png = out + '.png'
+    text_png(png, lines, bg=(0, 0, 0, 0))
+    n = int(round(dur * FPS))
+    vf = (f'[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},'
+          f"zoompan=z='1.04+0.06*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s={W}x{H}:fps={FPS},"
+          f'gblur=sigma={sigma},eq=brightness={brightness}:saturation=0.8,setsar=1[b];'
+          f'[b][1:v]overlay=0:0,format=yuv420p[v]')
+    run(['ffmpeg', '-y', '-loop', '1', '-i', bg_img, '-loop', '1', '-i', png, '-t', str(dur),
+         '-filter_complex', vf, '-map', '[v]', '-r', str(FPS), '-c:v', 'libx264', '-crf', '18', out])
+
+
 def shot_clip(src, out, dur):
     fit = (f'scale={W}:{H}:force_original_aspect_ratio=increase,'
            f'crop={W}:{H},setsar=1,fps={FPS},format=yuv420p')

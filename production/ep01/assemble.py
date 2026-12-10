@@ -18,7 +18,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(ROOT, 'pipeline'))
 import fx                                        # noqa: E402
-from episode import text_png, card_clip, run, W, H, FPS, COPYRIGHT  # noqa: E402
+from episode import text_png, card_over_clip, run, W, H, FPS, COPYRIGHT  # noqa: E402
 
 P = lambda *a: os.path.join(HERE, *a)
 SPK = {'hero': 'كوكسيدوبولو', 'aruj': 'عروج', 'hayreddin': 'خضر (بربروس)'}  # 1510: Hizir, not yet 'Khayr al-Din'; never Qaraman
@@ -37,12 +37,26 @@ def main(out):
     G, C = (214, 180, 110), (240, 228, 200)
 
     parts = []
+    # v5 (2026-12-10): no black open card. 0-2.5 s fleet off Tripoli, 2.5-5 s defence council, both moving
+    # from frame 0; title + U2 disclaimer sit in a dark band at the top.
     oc = os.path.join(tmp, 'open.mp4')
-    sizes = [78, 52, 38, 30]
+    sizes = [64, 44, 32, 26]
     oc_lines = []
     for t in script['open_card']:
         oc_lines += [x.strip() for x in t.split('،')] if len(t) > 45 else [t]
-    card_clip(oc, [(t, sizes[min(i, 3)], G if i == 0 else C) for i, t in enumerate(oc_lines)], 5)
+    title = os.path.join(tmp, 'open_title.png')
+    text_png(title, [(t, sizes[min(i, 3)], (232, 200, 130, 255) if i == 0 else (240, 228, 200, 255))
+                     for i, t in enumerate(oc_lines)], bg=(0, 0, 0, 120), size=(W, 420))
+    halves = []
+    for j, (fid, mv) in enumerate((('OPEN_A', 'push_in'), ('OPEN_B', 'pan_right'))):
+        hv = os.path.join(tmp, f'open_{j}.mp4')
+        vf = fx.build_still_vf(int(2.5 * FPS), W, H, FPS, mv, (0.5, 0.45), (), None)
+        run(['ffmpeg', '-y', '-loop', '1', '-framerate', str(FPS), '-i', P('frames', f'{fid}.jpg'), '-vf', vf,
+             '-t', '2.5', '-an', '-r', str(FPS), '-pix_fmt', 'yuv420p', '-c:v', 'libx264', '-crf', '18', hv])
+        halves.append(hv)
+    run(['ffmpeg', '-y', '-i', halves[0], '-i', halves[1], '-loop', '1', '-i', title, '-filter_complex',
+         '[0:v][1:v]concat=n=2:v=1:a=0[c];[c][2:v]overlay=0:150:shortest=1,format=yuv420p[v]', '-map', '[v]',
+         '-t', '5', '-r', str(FPS), '-c:v', 'libx264', '-crf', '18', oc])
     parts.append(oc)
 
     used = []
@@ -85,7 +99,8 @@ def main(out):
         parts.append(o)
 
     ec = os.path.join(tmp, 'end.mp4')
-    card_clip(ec, [(t, 60 if i == 0 else 44, G if i == 0 else C) for i, t in enumerate(script['end_card'])], 5)
+    card_over_clip(ec, [(t, 60 if i == 0 else 44, G if i == 0 else C) for i, t in enumerate(script['end_card'])], 5,
+                   P('frames', 'S10.jpg'))   # v5: no black end card
     parts.append(ec)
     total = 5 + 10 * SHOT + 5
 
@@ -96,7 +111,7 @@ def main(out):
     fc.append(''.join(f'[{i}:v]' for i in range(len(parts))) + f'concat=n={len(parts)}:v=1:a=0[v0]')
     k, last = len(parts), '[v0]'
     for i, ln in enumerate(script['lines']):
-        cap = ln['caption'] if ln['speaker'] == 'narrator' else f"{SPK[ln['speaker']]}: {ln['caption']}"
+        cap = ln['text'] if ln['speaker'] == 'narrator' else f"{SPK[ln['speaker']]}: {ln['text']}"   # v5: = spoken line
         png = os.path.join(tmp, f'cap{i}.png')
         text_png(png, [(cap, 50, (255, 244, 220, 255) if ln['speaker'] == 'narrator' else (255, 214, 120, 255))],
                  bg=(0, 0, 0, 0), size=(W, 200), bottom=True)
@@ -111,24 +126,30 @@ def main(out):
     k += 1
 
     # audio: VO chain (no overlaps) + bed ducked under VO
-    vo = json.load(open(P('vo', 'vo_manifest.json')))
-    secs = {v['shot']: v['seconds'] for v in vo}
-    ain, labs, prev_end, timing = [], [], 0.0, []
-    for i in range(1, 11):
-        sid = f'S{i}'
-        st = max(5 + (i - 1) * SHOT + 0.15, prev_end + 0.12)
-        prev_end = st + secs[sid]
-        timing.append((sid, round(st, 2), round(prev_end, 2)))
-        ain += ['-i', P('vo', f'{sid}.wav')]
-        ms = int(st * 1000)
-        fc.append(f'[{k}:a]adelay={ms}|{ms},apad[vo{i}]')
-        labs.append(f'[vo{i}]'); k += 1
-    fc.append(''.join(labs) + f'amix=inputs={len(labs)}:normalize=0:duration=longest,'
-              f'atrim=0:{total},asplit[vom][vosc]')
-    ain += ['-i', P('agent2_sound_bed.wav')]
-    fc.append(f'[{k}:a]atrim=0:{total}[bed]')
-    fc.append('[bed][vosc]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=350:makeup=1[bedd]')
-    fc.append(f'[bedd][vom]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[aout]')
+    novo = not os.path.exists(P('vo', 'vo_manifest.json'))   # v5 preview: no narration stems available
+    if novo:
+        ain = ['-i', P('agent2_sound_bed.wav')]
+        fc.append(f'[{k}:a]atrim=0:{total},loudnorm=I=-14:TP=-1.5:LRA=11[aout]')
+        timing = 'NO_VO'
+    else:
+        vo = json.load(open(P('vo', 'vo_manifest.json')))
+        secs = {v['shot']: v['seconds'] for v in vo}
+        ain, labs, prev_end, timing = [], [], 0.0, []
+        for i in range(1, 11):
+            sid = f'S{i}'
+            st = max(5 + (i - 1) * SHOT + 0.15, prev_end + 0.12)
+            prev_end = st + secs[sid]
+            timing.append((sid, round(st, 2), round(prev_end, 2)))
+            ain += ['-i', P('vo', f'{sid}.wav')]
+            ms = int(st * 1000)
+            fc.append(f'[{k}:a]adelay={ms}|{ms},apad[vo{i}]')
+            labs.append(f'[vo{i}]'); k += 1
+        fc.append(''.join(labs) + f'amix=inputs={len(labs)}:normalize=0:duration=longest,'
+                  f'atrim=0:{total},asplit[vom][vosc]')
+        ain += ['-i', P('agent2_sound_bed.wav')]
+        fc.append(f'[{k}:a]atrim=0:{total}[bed]')
+        fc.append('[bed][vosc]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=350:makeup=1[bedd]')
+        fc.append(f'[bedd][vom]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[aout]')
 
     run(['ffmpeg', '-y', *ins, *ain, '-filter_complex', ';'.join(fc),
          '-map', '[vout]', '-map', '[aout]', '-c:v', 'libx264', '-preset', 'medium', '-crf', '20',

@@ -14,7 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(ROOT, 'pipeline'))
 import fx, anime                                                     # noqa: E402
-from episode import text_png, card_clip, run, W, H, FPS, COPYRIGHT  # noqa: E402
+from episode import text_png, card_over_clip, run, W, H, FPS, COPYRIGHT  # noqa: E402
 
 P = lambda *a: os.path.join(HERE, *a)
 SPK = {'hero': 'كوكسيدوبولو', 'aruj': 'عروج', 'iskender': 'سْكَنْدَر', 'hayreddin': 'خير الدين'}  # Scander != Iskender Reis [VERIFY]
@@ -78,12 +78,14 @@ def main(out):
         if sid in NAMECARDS:
             nm, sub, col = NAMECARDS[sid]
             fc_ = frames.get(sid, {}).get('face_center_norm', [0.5, 0.3])
-            yc = 1280 if fc_[1] < 0.45 else 420   # Gemini 2026-12-09: keep the card below the painting's centre (S5)
+            # v4 (2026-12-10): card in the upper band, on the subject's side, away from the painting's centre;
+            # it appears after the title overlay has faded (title ends at 4.0 s global).
+            yc = 300
             png = os.path.join(tmp, f'name_{sid}.png')
-            anime.name_card(nm, sub, png, band_color=col, y_center=yc)
+            anime.name_card(nm, sub, png, band_color=col, y_center=yc, side='right')
             xin += ['-loop', '1', '-framerate', str(FPS), '-i', png]
-            g += (f";[1:v]format=rgba,fade=in:st=0.6:d=0.2:alpha=1,fade=out:st=3.2:d=0.25:alpha=1[n1]"
-                  f";{lab}[n1]overlay=0:0:enable='between(t,0.6,3.45)'[b1]")
+            g += (f";[1:v]format=rgba,fade=in:st=1.15:d=0.2:alpha=1,fade=out:st=4.2:d=0.25:alpha=1[n1]"
+                  f";{lab}[n1]overlay=0:0:enable='between(t,1.15,4.45)'[b1]")
             lab = '[b1]'
         run(['ffmpeg', '-y', *src, *xin, '-filter_complex', g, '-map', lab, '-t', str(dur), '-an',
              '-r', str(FPS), '-pix_fmt', 'yuv420p', '-c:v', 'libx264', '-crf', '18', '-preset', 'medium', o])
@@ -91,8 +93,9 @@ def main(out):
 
     end_a, end_b = tl['END']
     ec = os.path.join(tmp, 'end.mp4')
-    card_clip(ec, [(t, 60 if i == 0 else 44, G if i == 0 else C) for i, t in enumerate(sc['end_card'])],
-              end_b - end_a)
+    # v4: no black end card; text over the blurred last painting
+    card_over_clip(ec, [(t, 60 if i == 0 else 44, G if i == 0 else C) for i, t in enumerate(sc['end_card'])],
+                   end_b - end_a, P('frames', f'{ids[-1]}.jpg'))
     parts.append(ec)
     total = end_b
 
@@ -135,7 +138,7 @@ def main(out):
         prev_end = st + vo[sid]
     for ln in sc['lines']:
         sid = ln['shot']
-        words = ln.get('caption_words') or ln['caption'].split()
+        words = ln['text'].split()   # v4: on-screen text = spoken line, word for word (director rule: 100% match)
         if sid == 'H':
             continue                                   # hook text already on screen
         tag = '' if ln['speaker'] == 'narrator' else SPK.get(ln['speaker'], '') + ': '

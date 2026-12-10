@@ -4,46 +4,46 @@
  "shots": [
   {
    "id": "S1",
-   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/51fbd109-image.jpg",
+   "src": "production/ep01/src/N3_assault.jpg",
    "crop": [
-    140,
+    195,
     0,
-    858,
-    1526
+    1014,
+    756
    ],
-   "master": "/home/user/koksidopolo-studio/production/ep01/frames/S1.jpg",
+   "master": "production/ep01/frames/S1.jpg",
    "face_center_norm": [
-    0.408,
-    0.393
+    0.5,
+    0.42
    ],
-   "notes": "Khayr al-Din seated; burning city in doorway kept on right. Full height used. Warm lantern key from upper-left. Safe-area check: face at y=755/1920 -> OK."
+   "notes": "v5 2026-12-10: landscape blurred-fill from N3_assault.jpg. New 1510 panel (Drive, Gemini)."
   },
   {
    "id": "S2",
-   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/cbed3b8c-image.jpg",
+   "src": "production/ep01/src/N4_tajura.jpg",
    "crop": [
-    170,
+    424,
     0,
-    663,
-    1179
+    1242,
+    756
    ],
-   "master": "/home/user/koksidopolo-studio/production/ep01/frames/S2.jpg",
+   "master": "production/ep01/frames/S2.jpg",
    "face_center_norm": [
-    0.309,
-    0.246
+    0.5,
+    0.42
    ],
-   "notes": "Khayr al-Din profile facing right; burning ships give lead room on right. Source only 1179 px tall: 3.26x upscale, softest of the set; keep Ken Burns zoom gentle. Safe-area check: face at y=472/1920 -> OK."
+   "notes": "v5 2026-12-10: landscape blurred-fill from N4_tajura.jpg. New 1510 panel (Drive, Gemini)."
   },
   {
    "id": "S3",
-   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/cdc17908-image.jpg",
+   "src": "production/ep01/src/07.jpg",
    "crop": [
     80,
     0,
     840,
     1494
    ],
-   "master": "/home/user/koksidopolo-studio/production/ep01/frames/S3.jpg",
+   "master": "production/ep01/frames/S3.jpg",
    "face_center_norm": [
     0.5,
     0.268
@@ -52,14 +52,14 @@
   },
   {
    "id": "S4",
-   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/dbafea04-image.jpg",
+   "src": "production/ep01/src/15.jpg",
    "crop": [
     96,
     0,
     867,
     1541
    ],
-   "master": "/home/user/koksidopolo-studio/production/ep01/frames/S4.jpg",
+   "master": "production/ep01/frames/S4.jpg",
    "face_center_norm": [
     0.501,
     0.363
@@ -68,14 +68,14 @@
   },
   {
    "id": "S5",
-   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/f77053a6-image.jpg",
+   "src": "production/ep01/src/18.jpg",
    "crop": [
     290,
     0,
     682,
     1212
    ],
-   "master": "/home/user/koksidopolo-studio/production/ep01/frames/S5.jpg",
+   "master": "production/ep01/frames/S5.jpg",
    "face_center_norm": [
     0.257,
     0.136
@@ -84,30 +84,30 @@
   },
   {
    "id": "S6",
-   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/5196317c-image.jpg",
+   "src": "production/ep01/src/04.jpg",
    "crop": [
-    20,
+    141,
     0,
-    740,
+    766,
     612
    ],
-   "master": "/home/user/koksidopolo-studio/production/ep01/frames/S6.jpg",
+   "master": "production/ep01/frames/S6.jpg",
    "face_center_norm": [
-    0.649,
-    0.293
+    0.5,
+    0.42
    ],
-   "notes": "LANDSCAPE: blurred-fill composite. Background = centre 9:16 slice of source blurred(60)+darkened 45%; foreground = source crop [20,0,740,612] (ship+three-crescent flag+sunset) scaled to 2160x1786, feathered top (40px) / bottom (160px), centred at 45% height (y 835-2621). No face; focal point = flag. Alternative tight crop [368,0,344,612] would need 6.3x upscale - rejected as too soft. Safe-area check: face at y=563/1920 -> OK."
+   "notes": "v5 2026-12-10: landscape blurred-fill from 04.jpg. "
   },
   {
    "id": "S7",
-   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/8b17f586-image.jpg",
+   "src": "production/ep01/src/08.jpg",
    "crop": [
     230,
     0,
     825,
     1466
    ],
-   "master": "/home/user/koksidopolo-studio/production/ep01/frames/S7.jpg",
+   "master": "production/ep01/frames/S7.jpg",
    "face_center_norm": [
     0.436,
     0.307
@@ -116,14 +116,14 @@
   },
   {
    "id": "S8",
-   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/f9229fd8-image.jpg",
+   "src": "production/ep01/src/13.jpg",
    "crop": [
     110,
     0,
     866,
     1539
    ],
-   "master": "/home/user/koksidopolo-studio/production/ep01/frames/S8.jpg",
+   "master": "production/ep01/frames/S8.jpg",
    "face_center_norm": [
     0.45,
     0.364
@@ -132,14 +132,14 @@
   },
   {
    "id": "S9",
-   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/1aeec3a7-image.jpg",
+   "src": "production/ep01/src/12.jpg",
    "crop": [
     112,
     0,
     856,
     1522
    ],
-   "master": "/home/user/koksidopolo-studio/production/ep01/frames/S9.jpg",
+   "master": "production/ep01/frames/S9.jpg",
    "face_center_norm": [
     0.5,
     0.368
@@ -148,14 +148,14 @@
   },
   {
    "id": "S10",
-   "src": "/root/.claude/uploads/0f1bc5fd-070c-5eaa-8baa-cc886a68584b/68393698-image.jpg",
+   "src": "production/ep01/src/09.jpg",
    "crop": [
     180,
     0,
     825,
     1466
    ],
-   "master": "/home/user/koksidopolo-studio/production/ep01/frames/S10.jpg",
+   "master": "production/ep01/frames/S10.jpg",
    "face_center_norm": [
     0.539,
     0.225
@@ -187,5 +187,6 @@
    "shot": "none",
    "suggestion": "iskender_storm and iskender_harbor_axe show a different white-turban man in grey robes and a red cape. Do not use them as Khayr al-Din (red kaftan) or as the hero."
   }
- ]
+ ],
+ "v5_note": "v5 (2026-12-10): panel map in production/ep01/make_masters_v5.py; 07/08/09/15/18 use ep_fixed."
 }
