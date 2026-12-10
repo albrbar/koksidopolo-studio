@@ -1,0 +1,271 @@
+{
+ "title": "كوكسيدوبولو: شيطان تاجوراء — الحلقة الثالثة: ثأر تاجوراء",
+ "copyright": "جميع الحقوق محفوظة © مؤسسة قمت – د. رجب البربار",
+ "operation_id": "AI-BRIDGE-HANDOFF-CLAUDE-20261210-02 / EP03-V1-CLAUDE-20261210",
+ "responsible_agent": "Claude Code",
+ "actual_executor": "Claude Code",
+ "execution_mode": "AGENT_DIRECT",
+ "status": "DRAFT_V1 — not approved; no merge to main; no publication; not sent to Timely AI",
+ "output": "ep03-thar-tajura-v1_1080p.mp4 (not committed; delivered to the project files)",
+ "renderer": "production/ep03/render.py",
+ "shotlist": "production/ep03/shotlist.json",
+ "script": "production/ep03/ep03_script.md",
+ "spec": "1080x1920, 30fps, 60.000s, H.264 + AAC 48 kHz, loudnorm I=-14 TP=-1.5, no black lead-in/tail",
+ "motion": "Ken Burns on stills (not AI animation)",
+ "voice": "none in v1 — BLOCKED_NETWORK: huggingface.co (Piper model) and speech.platform.bing.com (edge-tts) not reachable from the sandbox",
+ "shots": [
+  {
+   "id": "H",
+   "start": 0,
+   "dur": 3,
+   "src": "A_galley3crescent.jpg",
+   "caption": "أغسطس 1551... طرابلس تحت الحصار",
+   "tags": [
+    "VERIFIED_SOURCE: Vella 1975 (siege, Aug 1551)",
+    "DRAMATIC_RECONSTRUCTION: painting"
+   ]
+  },
+  {
+   "id": "S1",
+   "start": 3,
+   "dur": 5,
+   "src": "B_spanish_fleet_1510.jpg",
+   "caption": "1510: الإسبان يستولون على طرابلس",
+   "tags": [
+    "VERIFIED_SOURCE: Vella 1975 — Navarro takes Tripoli, 25 July 1510",
+    "DRAMATIC_RECONSTRUCTION: painting"
+   ]
+  },
+  {
+   "id": "S2",
+   "start": 8,
+   "dur": 5,
+   "src": "C_tajura_gathering_1510.jpg",
+   "caption": "فلجأ مقاتلوها إلى تاجوراء... وبقيت تاجوراء عصيّة",
+   "tags": [
+    "VERIFIED_SOURCE: Vella 1975 — those who fought Navarro fled to Tagiura in 1510; Tagiura remained implacably hostile",
+    "DRAMATIC_RECONSTRUCTION: painting"
+   ]
+  },
+  {
+   "id": "S3",
+   "start": 13,
+   "dur": 5,
+   "src": "D_hero_09fixed.png",
+   "caption": "خير الدين، نائب بربروس في تاجوراء... غاب اسمه عن سجلات الفرسان بعد 1536",
+   "tags": [
+    "VERIFIED_SOURCE: Vella 1975 — Kheyr-ud-Din's Kialya at Tagiura, 'Cacciadiabolo'; name disappears from the Order's records after the 1536 night attack",
+    "DRAMATIC_RECONSTRUCTION: hero image and name Koksidopolo"
+   ]
+  },
+  {
+   "id": "S4",
+   "start": 18,
+   "dur": 5,
+   "src": "E_piri_reis_europe.jpg",
+   "caption": "1539: قائد جديد في تاجوراء... مراد آغا",
+   "tags": [
+    "VERIFIED_SOURCE: Vella 1975 — 'in his place at Tagiura appears in 1539 Murad Agà'",
+    "VERIFIED_SOURCE: map caption on image (Istanbul University Library No. 6605, late-16th-c. copy)",
+    "SUPPORTED_INFERENCE: zoom target = Tripolitanian coast west of the Gulf of Sidra"
+   ]
+  },
+  {
+   "id": "S5",
+   "start": 23,
+   "dur": 5,
+   "src": "A_galley3crescent.jpg",
+   "caption": "صيف 1551: أسطول عثماني بقيادة سنان باشا... ومعه طُرغود (درغوت)",
+   "tags": [
+    "VERIFIED_SOURCE: Vella 1975 — armada commanded by Sinan Pasha, Dragut and Salih Pasha",
+    "VERIFIED_SOURCE: TDV 'Turgut Reis' (via research file 024)",
+    "DRAMATIC_RECONSTRUCTION: painting"
+   ]
+  },
+  {
+   "id": "S6",
+   "start": 28,
+   "dur": 5,
+   "src": "F_galley_woodcut.jpg",
+   "caption": "2 أغسطس: سفير فرنسا دارامون يبحر إلى طرابلس... فيجد العثمانيين في تاجوراء",
+   "tags": [
+    "VERIFIED_SOURCE: Vella 1975 — d'Aramont sailed 2 Aug, found the Turks already in Tagiura",
+    "VERIFY: provenance of the galley woodcut (Drive file, no source note)"
+   ]
+  },
+  {
+   "id": "S7",
+   "start": 33,
+   "dur": 5,
+   "src": "G_knights_vs_ottomans_03fixed.png",
+   "caption": "8 أغسطس: هجوم برّي من جهة تاجوراء على مؤخرة المدينة",
+   "tags": [
+    "VERIFIED_SOURCE: Vella 1975 — land attack from the rear, army reinforced by the people of Tagiura, 8 Aug",
+    "DRAMATIC_RECONSTRUCTION: painting shows a deck fight, not the land assault"
+   ]
+  },
+  {
+   "id": "S8",
+   "start": 38,
+   "dur": 5,
+   "src": "B_spanish_fleet_1510.jpg",
+   "caption": "13 أغسطس: الحاكم فالييه يطلب التفاوض... وسنان يشترط نفقات الحصار",
+   "tags": [
+    "VERIFIED_SOURCE: Vella 1975 — Vallier and council decide to negotiate 13 Aug; Sinan demands siege expenses",
+    "DRAMATIC_RECONSTRUCTION: castle detail from a 1510 painting"
+   ]
+  },
+  {
+   "id": "S9",
+   "start": 43,
+   "dur": 5,
+   "src": "H_council.jpg",
+   "caption": "مراد آغا يطلب من سنان تخفيف الشروط: يخرج 300 من الحامية سالمين",
+   "tags": [
+    "VERIFIED_SOURCE: Vella 1975 — Murad Agà asked Sinan to ease the terms; 300 of the garrison to go free",
+    "DRAMATIC_RECONSTRUCTION: council painting; persons not identified"
+   ]
+  },
+  {
+   "id": "S10",
+   "start": 48,
+   "dur": 5,
+   "src": "A_galley3crescent.jpg",
+   "caption": "14 أغسطس 1551: فُتحت طرابلس... ومراد آغا أول والٍ عليها",
+   "tags": [
+    "VERIFIED_SOURCE: Vella 1975 — 'Tripoli fell on August 14th'",
+    "VERIFIED_SOURCE: TDV 'Trablusgarp' — 15 Aug 1551 / 12 Shaban 958; Murad Agha first governor (via research files 024/025)",
+    "DRAMATIC_RECONSTRUCTION: painting"
+   ]
+  },
+  {
+   "id": "END",
+   "start": 53,
+   "dur": 7,
+   "src": "E_piri_reis_europe.jpg",
+   "caption": "ثأر تاجوراء / من لجوء 1510... إلى فتح 1551 / دراما تاريخية مستوحاة من أحداث حقيقية / تابعونا",
+   "tags": [
+    "SUPPORTED_INFERENCE: 'revenge' framing links the 1510 refuge (Vella) to the 1551 conquest"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "file": "A_galley3crescent.jpg",
+   "private_source": "Drive ep02 panel folder, 04.jpg",
+   "origin_licence": "AI-generated painting (project asset)",
+   "flag_audit": "three crescents only: PASS",
+   "size": [
+    1080,
+    612
+   ],
+   "sha256": "ecbdfecdf596f53783585d8b4c0ece7c086781abdb3d2a0af50e44d1aab2a6d3"
+  },
+  {
+   "file": "B_spanish_fleet_1510.jpg",
+   "private_source": "Drive, EP01_افتتاحية_الأسطول_الإسباني_طرابلس_1510.jpg",
+   "origin_licence": "AI-generated painting (project asset, Gemini delivery 2026-12-10)",
+   "flag_audit": "Spanish/crusader crosses, 1510 context: PASS",
+   "size": [
+    1344,
+    756
+   ],
+   "sha256": "c97d5d20be78970bf700bdb15fec18f61b5709f24d444a7fd162226ecf7f1a40"
+  },
+  {
+   "file": "C_tajura_gathering_1510.jpg",
+   "private_source": "Drive, EP01_التجمع_في_تاجوراء_1510.jpg",
+   "origin_licence": "AI-generated painting (project asset, Gemini delivery 2026-12-10)",
+   "flag_audit": "no flags: PASS",
+   "size": [
+    1344,
+    756
+   ],
+   "sha256": "5dde06072ba1f56d9641e2c595aa16bbc1e44d1b2ae4e37e0cfc1f5f12260d51"
+  },
+  {
+   "file": "D_hero_09fixed.png",
+   "private_source": "Drive ep_fixed folder, 09_fixed.png (1.9 MB version)",
+   "origin_licence": "AI-generated painting (project asset)",
+   "flag_audit": "source has two-crescent flags; S3 crop x300-700 excludes them: PASS after crop",
+   "size": [
+    880,
+    1197
+   ],
+   "sha256": "c1d7baae680f7fe9f92f5448ca03883b92538804c7ba74370b866fdc7064ba52"
+  },
+  {
+   "file": "E_piri_reis_europe.jpg",
+   "private_source": "Drive, خريطة بيري ريس للمتوسط.jpg",
+   "origin_licence": "Piri Reis, Kitab-ı Bahriye, Europe map; printed caption: Istanbul University Library No. 6605, late-16th-c. copy. Public domain (16th c.) [VERIFY file-level licence of the scan]",
+   "flag_audit": "no flags: PASS",
+   "size": [
+    1280,
+    880
+   ],
+   "sha256": "bba09319175ca36ae15e93052cefc1be277f278a7b6f4e9885d6e987cbff5811"
+  },
+  {
+   "file": "F_galley_woodcut.jpg",
+   "private_source": "Drive, رسم قادس من القرن السادس عشر.jpg",
+   "origin_licence": "16th-c. style galley woodcut, origin not recorded [VERIFY]",
+   "flag_audit": "ermine/heraldic pennants, no crescent: PASS",
+   "size": [
+    3520,
+    2064
+   ],
+   "sha256": "7e2eade5eee1702e80e82d99df26cba7d376292b5e0305c60220c3303299ccf1"
+  },
+  {
+   "file": "G_knights_vs_ottomans_03fixed.png",
+   "private_source": "Drive ep_fixed folder, 03_fixed.png (2.2 MB version)",
+   "origin_licence": "AI-generated painting (project asset)",
+   "flag_audit": "Order flag + three-crescent flag: PASS",
+   "size": [
+    1360,
+    768
+   ],
+   "sha256": "bf1aaa09724a00bc67edf8d7e7e55341869c93b410e0ed95524c4022a2add283"
+  },
+  {
+   "file": "H_council.jpg",
+   "private_source": "Drive, EP01_مجلس_الدفاع_السرايا_الحمراء_1510.jpg",
+   "origin_licence": "AI-generated painting (project asset, Gemini delivery 2026-12-10)",
+   "flag_audit": "no flags: PASS",
+   "size": [
+    1344,
+    756
+   ],
+   "sha256": "fe038024bfd102fa9adcccb689f15034c042be0921de5338bd1cb0f4c3d49c66"
+  }
+ ],
+ "rejected_assets": [
+  {
+   "file": "06_fixed.png",
+   "reason": "FAIL flag rule: red flags with single crescent (modern-flag style) left and right; not used in ep03"
+  },
+  {
+   "file": "08_fixed.png",
+   "reason": "FAIL flag rule: two-crescent pennant; not used in ep03"
+  }
+ ],
+ "sfx": [
+  "assets/sfx/audioldm/waves.mp3",
+  "assets/sfx/cc0/owner-continuous-20260922-ocean-arriving-ships-composite.mp3",
+  "assets/sfx/cc0/tension-drone-01.mp3",
+  "assets/sfx/cc0/cinematic-boom-01.mp3",
+  "assets/sfx/cc0/short-video-whoosh-01.mp3",
+  "assets/sfx/audioldm/naval.mp3",
+  "assets/sfx/cc0/rowing-oar-stroke-01.mp3",
+  "assets/sfx/cc0/war-drum-01.mp3",
+  "assets/sfx/audioldm/siege.mp3",
+  "assets/sfx/audioldm/swords.mp3",
+  "assets/sfx/cc0/hollow-metallic-dark-horror-drone-01.mp3",
+  "assets/sfx/cc0/busy-market-crowd-murmur-walla-01.mp3",
+  "assets/sfx/cc0/reveal-impact-01.mp3",
+  "assets/sfx/cc0/crowd-chant-01.mp3",
+  "assets/sfx/cc0/angelic-choir-01.mp3",
+  "assets/sfx/cc0/dun-dun-dun-01.mp3"
+ ],
+ "sfx_licence": "assets/sfx/cc0 (CC0, see catalog.csv) + assets/sfx/audioldm (project-generated)"
+}
